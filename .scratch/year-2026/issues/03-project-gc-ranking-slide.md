@@ -4,7 +4,7 @@
 
 **Blocked by:** 01.
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] Zweryfikowano poprawną odpowiedź z rzeczywistymi danymi rankingu, a nie tylko dostępność strony statystyk lub brak komunikatu o logowaniu.
 - [ ] Pobieranie korzysta z dostępnej zapisanej sesji, bez zapisywania do bazy GeoPulse, zmiany jego flag uwierzytelnienia i automatycznego odnawiania sesji.

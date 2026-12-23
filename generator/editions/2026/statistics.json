@@ -9,8 +9,9 @@
     },
     "display": {
       "title": "Znalezienia",
-      "unit": "Liczba znalezionych keszy",
-      "top": 10
+      "unit": "",
+      "top": 25,
+      "per_slide": 25
     }
   }
 }

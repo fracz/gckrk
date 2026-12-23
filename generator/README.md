@@ -39,7 +39,18 @@ php generator/cli.php build 2026
 
 Pierwsze polecenie odświeża wszystkie definicje, drugie tylko wskazane identyfikatory (można podać kilka). Opcja `--config=/ścieżka/config.php` wybiera konfigurację bazy. Polecenie czyta zapisaną sesję Project-GC w transakcji tylko do odczytu; nie odnawia jej i nie zmienia GeoPulse. W razie wygaśnięcia sesji odnów ją dostępnym tam sposobem. Błędy zachowują poprzedni snapshot; poszczególne statystyki są zapisywane niezależnie.
 
-W `editions/2026/statistics.json` część `source` definiuje ranking mieszkańców kraju i regionu oraz okres znalezień; `display` określa tytuł, jednostkę i Top (1–300). Zmiana wyglądu i ponowny `build` nie łączą się z Project-GC. Zwiększenie Top ponad pobrany zakres wymaga odświeżenia; do tego czasu build ostrzega i pokazuje dostępny fragment. Snapshoty w `editions/2026/snapshots/` są trwałymi danymi do wersjonowania. Zawierają datę wygenerowania, datę pobrania, filtry, liczbę pozycji w źródle i informację o częściowości. Wykres nie sumuje wyników jako wyniku społeczności. Brak snapshotu jest widoczny jako niedostępność.
+W `editions/2026/statistics.json` część `source` definiuje ranking mieszkańców kraju i regionu oraz okres znalezień; `display` określa tytuł, jednostkę, Top (1–300) i liczbę pozycji na slajdzie `per_slide` (1–30, domyślnie 20). Większy ranking jest dzielony na kolejne slajdy. Zmiana wyglądu i ponowny `build` nie łączą się z Project-GC. Zwiększenie Top ponad pobrany zakres wymaga odświeżenia; do tego czasu build ostrzega i pokazuje dostępny fragment. Snapshoty w `editions/2026/snapshots/` są trwałymi danymi do wersjonowania. Zawierają datę wygenerowania, datę pobrania, filtry, liczbę pozycji w źródle i informację o częściowości. Wykres nie sumuje wyników jako wyniku społeczności. Brak snapshotu jest widoczny jako niedostępność.
+
+### Avatary rankingu
+
+```sh
+php generator/cli.php refresh-avatars 2026
+php generator/cli.php build 2026
+```
+
+Pierwsze polecenie odczytuje adresy avatarów osób z wyświetlanego Top w `geopulse_user` (dopasowanie po dokładnym nicku), pobiera dostępne obrazy i zapisuje je w `editions/2026/media/avatars/` według identyfikatora profilu ze snapshotu. Opcjonalny argument po roku wskazuje plik konfiguracji bazy. Dane bazy są wyłącznie odczytywane, a błędne lub brakujące zdjęcie nie usuwa poprzedniej lokalnej kopii. Pliki avatarów należy wersjonować razem z edycją. Build korzysta tylko z lokalnych kopii i umieszcza obrazy w HTML; dla brakujących pokazuje neutralny symbol.
+
+Brakujące adresy można uzupełnić osobno w GeoPulse dla istniejących użytkowników, uruchamiając w katalogu GeoPulse `php cli geopulse:fetch-user-profile-details 'NICK'`, a następnie ponowić `refresh-avatars`. To polecenie aktualizuje bazę GeoPulse i może oznaczyć autoryzację Geocaching.com jako nieważną, jeśli sesja wygasła; generator nie uruchamia go automatycznie. Sprawdź prawa do wykorzystania i publikacji avatarów.
 
 ## Galeria wybranego eventu
 

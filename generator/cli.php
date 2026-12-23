@@ -5,6 +5,7 @@ declare(strict_types=1);
 const ROOT = __DIR__;
 require_once ROOT . '/gallery.php';
 require_once ROOT . '/statistics.php';
+require_once ROOT . '/avatars.php';
 
 function fail(string $message): never {
     throw new RuntimeException($message);
@@ -147,6 +148,7 @@ function build(string $year): void {
     foreach ($photos as $name => $source) if (!copy($source, "$release/media/$name")) fail("Nie można skopiować zdjęcia $name");
     foreach (['reveal.min.css', 'reveal.min.js'] as $asset) if (!copy(ROOT . "/vendor/reveal-6.0.2/$asset", "$release/$asset")) fail("Brak zasobu Reveal.js: $asset");
     $html = '<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Podsumowanie ' . $year . '</title><link rel="stylesheet" href="reveal.min.css"><style>body,.reveal-viewport{background:#121715;color:#fff;font-family:system-ui,sans-serif}.reveal{font-size:40px;color:#fff}.reveal .slides{text-align:left}.event{display:grid;grid-template-columns:55% 45%;height:650px;align-items:center}.event.no-photo{grid-template-columns:1fr}.event img{width:100%;height:650px;object-fit:cover}.copy{padding:1em}.copy h1{font-size:1.55em;line-height:1.1}.copy p,.copy li{font-size:.55em}.eyebrow{color:#e6c876;text-transform:uppercase}.ranking h2{font-size:1.1em;margin:0}.ranking p{font-size:.45em}.ranking ol{display:block;list-style:none;padding:0;margin:0}.ranking li{display:grid;grid-template-columns:30% 1fr 10%;gap:.5em;align-items:center;font-size:.42em;margin:.2em 0}.ranking li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ranking .bar{background:#303a35;height:1em}.ranking .bar i{display:block;height:100%;background:#e6c876}.ranking small{display:block;font-size:.3em;margin-top:1em}.ranking a{color:#e6c876}</style></head><body><div class="reveal"><div class="slides">' . implode("\n", $slides) . '</div></div><script src="reveal.min.js"></script><script>Reveal.initialize({hash:true});</script></body></html>';
+    $html = str_replace('</style></head>', '</style><style>@keyframes grow-ranking-bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}.ranking .bar i{transform-origin:left}.ranking.present .bar i{animation:grow-ranking-bar .25s ease-out both;animation-delay:calc(var(--bar-index) * .08s)}.ranking li .person{display:flex;align-items:center;gap:.35em;min-width:0}.ranking li .person-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ranking li .avatar{flex:0 0 1.1em;width:1.1em;height:1.1em;border-radius:50%;background:#68776e;overflow:hidden}.ranking li .avatar img{display:block;width:100%;height:100%;object-fit:cover}@media(prefers-reduced-motion:reduce){.ranking.present .bar i{animation:none}}</style></head>', $html);
     if (file_put_contents("$release/index.html", $html) === false) fail('Nie można zapisać prezentacji');
     $standaloneTemp = null;
     if ($year === '2026') {
@@ -175,13 +177,14 @@ function build(string $year): void {
 }
 
 function usage(): never {
-    fail("Użycie:\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php refresh-statistics ROK [ID ...] [--config=/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
+    fail("Użycie:\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php refresh-statistics ROK [ID ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
 }
 
 try {
     $command = $argv[1] ?? '';
     if ($command === 'collect' && ($argc === 4 || $argc === 5)) collect($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'gallery' && ($argc === 4 || $argc === 5)) collectGallery($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    elseif ($command === 'refresh-avatars' && ($argc === 3 || $argc === 4)) refreshAvatars($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'refresh-statistics' && $argc >= 3) {
         $ids = array_slice($argv, 3);
         $config = dirname(ROOT, 2) . '/geopulse/config.php';

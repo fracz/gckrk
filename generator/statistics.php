@@ -17,8 +17,10 @@ function statisticsDefinitions(string $dir): array {
         }
         if ($source['from'] > $source['to']) fail("Niepoprawny okres statystyki $id");
         text($display['title'] ?? null, "$id.display.title");
-        text($display['unit'] ?? null, "$id.display.unit");
+        text($display['unit'] ?? null, "$id.display.unit", false);
         if (!is_int($display['top'] ?? null) || $display['top'] < 1 || $display['top'] > 300) fail("Top statystyki $id musi wynosić od 1 do 300");
+        $perSlide = $display['per_slide'] ?? 20;
+        if (!is_int($perSlide) || $perSlide < 1 || $perSlide > 30) fail("Liczba pozycji na slajdzie $id musi wynosić od 1 do 30");
     }
     return $definitions;
 }
@@ -129,13 +131,14 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     $selected = array_slice($rows, 0, $definition['display']['top']);
     if (count($selected) < min($definition['display']['top'], $snapshot['total'])) fwrite(STDERR, "$id: snapshot zawiera za mało pozycji dla wybranego Top; odśwież statystykę\n");
     $max = max(1, max(array_column($selected, 'value')));
-    $coverage = count($rows) . ' z ' . $snapshot['total'] . ($snapshot['partial'] ? ' pozycji źródła (fragment)' : ' pozycji źródła');
+    $perSlide = $definition['display']['per_slide'] ?? 20;
     $slides = '';
-    foreach (array_chunk($selected, 10) as $page => $chunk) {
+    foreach (array_chunk($selected, $perSlide) as $page => $chunk) {
         $bars = '';
-        foreach ($chunk as $row) $bars .= '<li><span>' . escape($row['name']) . '</span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%"></i></div><b>' . $row['value'] . '</b></li>';
-        $range = count($selected) > 10 ? ' · ' . ($page * 10 + 1) . '–' . ($page * 10 + count($chunk)) : '';
-        $slides .= '<section class="ranking"><h2>' . $title . $range . '</h2><p>' . escape($definition['display']['unit']) . '</p><ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . ' · ' . escape($coverage) . '</small></section>';
+        foreach ($chunk as $index => $row) $bars .= '<li><span class="person">' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b>' . $row['value'] . '</b></li>';
+        $range = count($selected) > $perSlide ? ' · ' . ($page * $perSlide + 1) . '–' . ($page * $perSlide + count($chunk)) : '';
+        $unit = $definition['display']['unit'] !== '' ? '<p>' . escape($definition['display']['unit']) . '</p>' : '';
+        $slides .= '<section class="ranking"><h2>' . $title . $range . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . '</small></section>';
     }
     return $slides;
 }
