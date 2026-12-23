@@ -25,7 +25,7 @@
     },
     "display": {
       "title": "Eventy w Małopolsce",
-      "unit": "eventów typu Event Cache, łącznie z archiwalnymi"
+      "unit": "eventów, bez CITO"
     }
   }
 }

@@ -213,7 +213,7 @@ function statisticSlide(string $dir, string $id, array $definition): string {
         }
     }
     if ($source['kind'] !== 'project-gc-area-count') $reference = escape($reference);
-    return '<section class="numeric"><h2>' . $title . '</h2><p style="font-size:2.5em;color:#e6c876;margin:.2em 0">' . $value . '</p><p>' . escape($definition['display']['unit']) . '</p><small>' . $reference . ' · ' . escape($date) . '</small></section>';
+    return '<section class="numeric"><h2>' . $title . '</h2><p class="numeric-value fragment custom">' . $value . '</p><p class="numeric-unit">' . escape($definition['display']['unit']) . '</p><small class="numeric-source">' . $reference . ' · ' . escape($date) . '</small></section>';
 }
 
 function rankingSlide(string $dir, string $id, array $definition): string {

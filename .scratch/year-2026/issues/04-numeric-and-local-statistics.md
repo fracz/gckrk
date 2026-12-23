@@ -4,7 +4,7 @@
 
 **Blocked by:** 03.
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] Rzeczywiście pobrano przynajmniej jedno podsumowanie liczbowe Project-GC, np. liczbę eventów dla określonego obszaru i okresu.
 - [ ] Definicja podsumowania zachowuje filtry miejsca, dat i typów keszy; wyświetlana liczba odpowiada właśnie tym filtrom.
@@ -23,4 +23,4 @@ Akceptacja jest ręczna. Zestaw testów automatycznych nie jest wymagany. Automa
 - 2026-12-23: rzeczywiste odświeżenie `eventy-region` zwróciło 254 kesze typu Event Cache w Małopolsce według dat ukrycia w 2026 r.; snapshot zachowuje filtry i datę danych.
 - W tymczasowej edycji sprawdzono ręczną wartość 145 i lokalny import przygotowanych wyników `2025/stats/ploteczki.json` (8733 wiadomości). Selektywny import zadziałał bez konfiguracji bazy; wygenerowano prezentację offline z obu liczb.
 - Sprawdzono zachowanie poprzedniego snapshotu po usunięciu lokalnego wejścia oraz po błędzie konfiguracji bazy; błąd zdalny nie zablokował importu lokalnego ani wartości ręcznej.
-- Przegląd slajdów w przeglądarce i akceptacja organizatora pozostają do wykonania.
+- Organizator zdecydował o oznaczeniu zadania jako gotowego; przegląd slajdów w przeglądarce nie został odnotowany w tej weryfikacji.
