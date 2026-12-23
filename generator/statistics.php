@@ -9,20 +9,84 @@ function statisticsDefinitions(string $dir): array {
         if (!is_string($id) || !preg_match('/^[a-z0-9][a-z0-9-]*$/D', $id) || !is_array($definition)) fail('Niepoprawny identyfikator statystyki');
         $source = $definition['source'] ?? null;
         $display = $definition['display'] ?? null;
-        if (!is_array($source) || ($source['kind'] ?? null) !== 'project-gc-top-finders' || !is_array($display)) fail("Niepoprawna definicja statystyki $id");
+        if (!is_array($source) || !is_array($display)) fail("Niepoprawna definicja statystyki $id");
+        $kind = $source['kind'] ?? null;
+        text($display['title'] ?? null, "$id.display.title");
+        text($display['unit'] ?? null, "$id.display.unit", false);
+        if ($kind === 'manual') {
+            if (!is_int($source['value'] ?? null) || $source['value'] < 0) fail("Niepoprawna wartość $id");
+            text($source['reference'] ?? null, "$id.source.reference");
+            text($source['as_of'] ?? null, "$id.source.as_of");
+            continue;
+        }
+        if ($kind === 'local-ploteczki') {
+            text($source['path'] ?? null, "$id.source.path");
+            text($source['reference'] ?? null, "$id.source.reference");
+            text($source['as_of'] ?? null, "$id.source.as_of");
+            continue;
+        }
+        if (!in_array($kind, ['project-gc-top-finders', 'project-gc-area-count'], true)) fail("Nieznany rodzaj statystyki $id");
         foreach (['country', 'region', 'from', 'to'] as $key) text($source[$key] ?? null, "$id.source.$key");
         foreach (['from', 'to'] as $key) {
             $date = DateTimeImmutable::createFromFormat('!Y-m-d', $source[$key]);
             if (!$date || $date->format('Y-m-d') !== $source[$key]) fail("Niepoprawna data $id.source.$key");
         }
         if ($source['from'] > $source['to']) fail("Niepoprawny okres statystyki $id");
-        text($display['title'] ?? null, "$id.display.title");
-        text($display['unit'] ?? null, "$id.display.unit", false);
+        if ($kind === 'project-gc-area-count') {
+            if (!is_array($source['types'] ?? null) || !array_is_list($source['types']) || !$source['types']) fail("Podaj typy keszy $id");
+            foreach ($source['types'] as $type) text($type, "$id.source.types");
+            continue;
+        }
         if (!is_int($display['top'] ?? null) || $display['top'] < 1 || $display['top'] > 300) fail("Top statystyki $id musi wynosić od 1 do 300");
         $perSlide = $display['per_slide'] ?? 20;
         if (!is_int($perSlide) || $perSlide < 1 || $perSlide > 30) fail("Liczba pozycji na slajdzie $id musi wynosić od 1 do 30");
     }
     return $definitions;
+}
+
+function fetchAreaCount(array $source, string $session): array {
+    $filters = ['filter_crc_country' => $source['country'], 'filter_crc_region' => $source['region'], 'filter_ts_type' => $source['types'], 'filter_hd_fromDate' => $source['from'], 'filter_hd_toDate' => $source['to'], 'filter_dae_archived' => 'on', 'filter_dae_pastEvents' => 'on', 'submit' => 'Filter'];
+    $query = http_build_query($filters);
+    $created = pgcRequest('https://project-gc.com/ajax/top-lists.php', $session, ['baseType' => 'GeocachesPerArea', 'args' => $query]);
+    $datasetId = $created['id'] ?? null;
+    if (!is_string($datasetId) && !is_int($datasetId)) fail('Brak identyfikatora danych Project-GC');
+    $size = null;
+    $generated = null;
+    $seen = [];
+    $value = 0;
+    do {
+        $skip = count($seen);
+        $page = pgcRequest('https://project-gc.com/ajax/top-lists.php?' . http_build_query(['datasetId' => $datasetId, 'skip' => $skip, 'take' => 50]), $session);
+        $meta = $page['metadata'] ?? null;
+        $rows = $page['data'] ?? null;
+        if (!is_array($meta) || ($meta['baseType'] ?? null) !== 'GeocachesPerArea' || !is_int($meta['size'] ?? null) || $meta['size'] < 0 || !is_int($meta['generatedAt'] ?? null) || ($meta['skip'] ?? null) !== $skip || !is_array($rows) || !array_is_list($rows)) fail('Niepoprawna strona danych Project-GC');
+        $args = $meta['args'] ?? [];
+        if (($args['filter_crc']['country'] ?? null) !== $source['country'] || ($args['filter_crc']['region'] ?? null) !== $source['region'] || ($args['filter_ts']['type'] ?? null) !== $source['types'] || ($args['filter_hd']['fromDate'] ?? null) !== $source['from'] || ($args['filter_hd']['toDate'] ?? null) !== $source['to'] || ($args['filter_dae']['archived'] ?? null) !== 'on' || ($args['filter_dae']['pastEvents'] ?? null) !== 'on') fail('Zakres odpowiedzi Project-GC nie odpowiada definicji');
+        if ($size !== null && ($size !== $meta['size'] || $generated !== $meta['generatedAt'])) fail('Dane Project-GC zmieniły się podczas pobierania');
+        $size = $meta['size'];
+        $generated = $meta['generatedAt'];
+        if (count($rows) !== min(50, $size - $skip)) fail('Niekompletna strona danych Project-GC');
+        foreach ($rows as $row) {
+            if (!is_array($row) || !is_string($row['key'] ?? null) || !str_starts_with($row['key'], $source['region'] . ' / ') || isset($seen[$row['key']]) || !is_int($row['cnt'] ?? null) || $row['cnt'] < 0) fail('Niepoprawny obszar w danych Project-GC');
+            $seen[$row['key']] = true;
+            $value += $row['cnt'];
+        }
+    } while (count($seen) < $size);
+    return ['source' => $source, 'value' => $value, 'url' => 'https://project-gc.com/Statistics/GeocachesPerArea?' . $query, 'generated_at' => gmdate('c', $generated), 'fetched_at' => gmdate('c')];
+}
+
+function importPloteczki(array $source): array {
+    $path = $source['path'];
+    if (str_starts_with($path, '/') || str_contains($path, '..')) fail('Ścieżka importu musi być względna względem repozytorium');
+    $data = jsonFile(dirname(ROOT) . '/' . $path);
+    $rows = $data['data'] ?? null;
+    if (!is_array($rows) || !array_is_list($rows) || !$rows) fail('Brak przygotowanych wyników Ploteczek');
+    $value = 0;
+    foreach ($rows as $row) {
+        if (!is_array($row) || !is_string($row['profile']['username'] ?? null) || trim($row['profile']['username']) === '' || !is_int($row['cnt'] ?? null) || $row['cnt'] < 0) fail('Niepoprawny wynik Ploteczek');
+        $value += $row['cnt'];
+    }
+    return ['source' => $source, 'value' => $value, 'fetched_at' => gmdate('c')];
 }
 
 function pgcRequest(string $url, string $session, ?array $payload = null): array {
@@ -86,17 +150,27 @@ function refreshStatistics(string $year, array $ids, string $config): void {
     if (!$definitions) fail('Brak zdefiniowanych statystyk');
     if (!$ids) $ids = array_keys($definitions);
     foreach ($ids as $id) if (!isset($definitions[$id])) fail("Nieznana statystyka: $id");
-    $pdo = db($config);
-    try {
-        $session = $pdo->query("SELECT value FROM geopulse_config WHERE name = 'PGC_PHPSESSID'")->fetchColumn();
-        $pdo->rollBack();
-    } catch (Throwable $e) { fail('Nie udało się odczytać sesji Project-GC z bazy'); }
-    if (!is_string($session) || !preg_match('/^[a-zA-Z0-9,-]+$/D', $session)) fail('Brak poprawnej zapisanej sesji Project-GC');
     $failed = false;
     foreach (array_unique($ids) as $id) {
         $path = "$dir/snapshots/$id.json";
         try {
-            $snapshot = fetchRanking($definitions[$id], $session);
+            $source = $definitions[$id]['source'];
+            $kind = $source['kind'];
+            if ($kind === 'manual') {
+                echo "$id: wartość ręczna pozostaje w konfiguracji\n";
+                continue;
+            }
+            if ($kind === 'local-ploteczki') {
+                $snapshot = importPloteczki($source);
+            } else {
+                $pdo = db($config);
+                try {
+                    $session = $pdo->query("SELECT value FROM geopulse_config WHERE name = 'PGC_PHPSESSID'")->fetchColumn();
+                    $pdo->rollBack();
+                } catch (Throwable $e) { fail('Nie udało się odczytać sesji Project-GC z bazy'); }
+                if (!is_string($session) || !preg_match('/^[a-zA-Z0-9,-]+$/D', $session)) fail('Brak poprawnej zapisanej sesji Project-GC');
+                $snapshot = $kind === 'project-gc-area-count' ? fetchAreaCount($source, $session) : fetchRanking($definitions[$id], $session);
+            }
             if (!is_dir("$dir/snapshots") && !mkdir("$dir/snapshots", 0775, true) && !is_dir("$dir/snapshots")) fail('Nie można utworzyć katalogu snapshotów');
             $tmp = tempnam("$dir/snapshots", '.ranking-');
             if ($tmp === false) fail('Nie można przygotować snapshotu');
@@ -104,13 +178,42 @@ function refreshStatistics(string $year, array $ids, string $config): void {
                 $json = json_encode($snapshot, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";
                 if (file_put_contents($tmp, $json) !== strlen($json) || !rename($tmp, $path)) fail('Nie można zapisać snapshotu');
             } finally { if (is_file($tmp)) unlink($tmp); }
-            echo "$id: zaktualizowano " . count($snapshot['rows']) . " z {$snapshot['total']} pozycji\n";
+            echo "$id: zaktualizowano " . (isset($snapshot['rows']) ? count($snapshot['rows']) . " z {$snapshot['total']} pozycji" : 'wartość ' . $snapshot['value']) . "\n";
         } catch (Throwable $e) {
             $failed = true;
             fwrite(STDERR, "$id: " . (is_file($path) ? 'zachowano poprzednie dane' : 'dane niedostępne') . " — {$e->getMessage()}\n");
         }
     }
     if ($failed) fail('Nie wszystkie statystyki zostały odświeżone');
+}
+
+function statisticSlide(string $dir, string $id, array $definition): string {
+    $source = $definition['source'];
+    if ($source['kind'] === 'project-gc-top-finders') return rankingSlide($dir, $id, $definition);
+    $title = escape($definition['display']['title']);
+    if ($source['kind'] === 'manual') {
+        $value = $source['value'];
+        $reference = $source['reference'];
+        $date = $source['as_of'];
+    } else {
+        $path = "$dir/snapshots/$id.json";
+        if (!is_file($path)) {
+            fwrite(STDERR, "$id: dane niedostępne; uruchom odświeżanie\n");
+            return "<section><h2>$title</h2><p>Dane niedostępne</p></section>";
+        }
+        $snapshot = jsonFile($path);
+        if (($snapshot['source'] ?? null) !== $source || !is_int($snapshot['value'] ?? null) || $snapshot['value'] < 0) fail("Niepoprawny lub nieaktualny snapshot $id");
+        $value = $snapshot['value'];
+        $reference = $source['kind'] === 'local-ploteczki' ? $source['reference'] : 'Project-GC';
+        $date = $source['kind'] === 'local-ploteczki' ? $source['as_of'] : text($snapshot['generated_at'] ?? null, "$id.generated_at");
+        if ($source['kind'] === 'project-gc-area-count') {
+            $url = text($snapshot['url'] ?? null, "$id.url");
+            if (!str_starts_with($url, 'https://project-gc.com/Statistics/GeocachesPerArea?')) fail("Niepoprawne źródło $id");
+            $reference = '<a href="' . escape($url) . '">Project-GC</a>';
+        }
+    }
+    if ($source['kind'] !== 'project-gc-area-count') $reference = escape($reference);
+    return '<section class="numeric"><h2>' . $title . '</h2><p style="font-size:2.5em;color:#e6c876;margin:.2em 0">' . $value . '</p><p>' . escape($definition['display']['unit']) . '</p><small>' . $reference . ' · ' . escape($date) . '</small></section>';
 }
 
 function rankingSlide(string $dir, string $id, array $definition): string {

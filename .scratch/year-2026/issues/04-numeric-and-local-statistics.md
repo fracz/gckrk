@@ -17,3 +17,10 @@
 - [ ] Ręcznie pokazano licznik Project-GC, liczbę ręczną, lokalny import i niezależną aktualizację wskazanej pozycji.
 
 Akceptacja jest ręczna. Zestaw testów automatycznych nie jest wymagany. Automatyczna integracja z WhatsApp i roczne porównania nie należą do tego ticketu.
+
+## Weryfikacja implementacji
+
+- 2026-12-23: rzeczywiste odświeżenie `eventy-region` zwróciło 254 kesze typu Event Cache w Małopolsce według dat ukrycia w 2026 r.; snapshot zachowuje filtry i datę danych.
+- W tymczasowej edycji sprawdzono ręczną wartość 145 i lokalny import przygotowanych wyników `2025/stats/ploteczki.json` (8733 wiadomości). Selektywny import zadziałał bez konfiguracji bazy; wygenerowano prezentację offline z obu liczb.
+- Sprawdzono zachowanie poprzedniego snapshotu po usunięciu lokalnego wejścia oraz po błędzie konfiguracji bazy; błąd zdalny nie zablokował importu lokalnego ani wartości ręcznej.
+- Przegląd slajdów w przeglądarce i akceptacja organizatora pozostają do wykonania.

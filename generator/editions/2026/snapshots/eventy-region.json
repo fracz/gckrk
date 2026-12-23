@@ -1,0 +1,16 @@
+{
+    "source": {
+        "kind": "project-gc-area-count",
+        "country": "Poland",
+        "region": "Małopolskie",
+        "types": [
+            "Event Cache"
+        ],
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+    },
+    "value": 254,
+    "url": "https://project-gc.com/Statistics/GeocachesPerArea?filter_crc_country=Poland&filter_crc_region=Ma%C5%82opolskie&filter_ts_type%5B0%5D=Event+Cache&filter_hd_fromDate=2026-01-01&filter_hd_toDate=2026-12-31&filter_dae_archived=on&filter_dae_pastEvents=on&submit=Filter",
+    "generated_at": "2026-12-23T12:03:52+00:00",
+    "fetched_at": "2026-12-23T12:03:52+00:00"
+}

@@ -40,6 +40,7 @@ function refreshAvatars(string $year, string $config): void {
     [$dir] = edition($year);
     $people = [];
     foreach (statisticsDefinitions($dir) as $id => $definition) {
+        if ($definition['source']['kind'] !== 'project-gc-top-finders') continue;
         $path = "$dir/snapshots/$id.json";
         if (!is_file($path)) {
             fwrite(STDERR, "$id: brak snapshotu rankingu\n");

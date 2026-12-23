@@ -41,6 +41,25 @@ Pierwsze polecenie odświeża wszystkie definicje, drugie tylko wskazane identyf
 
 W `editions/2026/statistics.json` część `source` definiuje ranking mieszkańców kraju i regionu oraz okres znalezień; `display` określa tytuł, jednostkę, Top (1–300) i liczbę pozycji na slajdzie `per_slide` (1–30, domyślnie 20). Większy ranking jest dzielony na kolejne slajdy. Zmiana wyglądu i ponowny `build` nie łączą się z Project-GC. Zwiększenie Top ponad pobrany zakres wymaga odświeżenia; do tego czasu build ostrzega i pokazuje dostępny fragment. Snapshoty w `editions/2026/snapshots/` są trwałymi danymi do wersjonowania. Zawierają datę wygenerowania, datę pobrania, filtry, liczbę pozycji w źródle i informację o częściowości. Wykres nie sumuje wyników jako wyniku społeczności. Brak snapshotu jest widoczny jako niedostępność.
 
+### Liczby i import lokalny
+
+`project-gc-area-count` (przykład `eventy-region`) liczy wszystkie obszary odpowiedzi GeocachesPerArea dla kraju, regionu, typów i przedziału **dat ukrycia**. Uwzględnia archiwalne kesze i minione eventy; pobiera wszystkie strony, nie sumuje Top N. Data na slajdzie jest datą wygenerowania danych Project-GC. Po zmianie filtrów wymagane jest ponowne odświeżenie.
+
+Przykładowe dodatkowe wpisy w `statistics.json`:
+
+```json
+"liczba-reczna": {
+  "source": {"kind": "manual", "value": 145, "reference": "Podsumowanie 2025, liczba eventów w Krakowie", "as_of": "2025-12-27"},
+  "display": {"title": "Eventy w Krakowie w 2025", "unit": "eventów"}
+},
+"ploteczki": {
+  "source": {"kind": "local-ploteczki", "path": "2025/stats/ploteczki.json", "reference": "Przygotowane wyniki Ploteczek 2025", "as_of": "2025"},
+  "display": {"title": "Ploteczki 2025", "unit": "wiadomości w przygotowanym zestawieniu"}
+}
+```
+
+Wartość ręczną edytuje się w konfiguracji; odświeżanie jej nie zmienia. Import przyjmuje przygotowany JSON w dotychczasowym formacie `data` z `profile.username` i `cnt`; sumuje wszystkie podane liczniki wiadomości, bez przetwarzania surowej rozmowy. Ścieżka jest względna względem katalogu repozytorium. Snapshot zawiera tylko sumę i metadane, bez nazw użytkowników czy rozmowy. Sprawdź datę i znaczenie źródła przed publikacją. Brak lub błąd pliku zachowuje poprzedni snapshot. Odświeżanie pozycji lokalnych i ręcznych nie wymaga bazy; błąd sesji lub bazy dla jednej pozycji zdalnej nie blokuje pozostałych.
+
 ### Avatary rankingu
 
 ```sh

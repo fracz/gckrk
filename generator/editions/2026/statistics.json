@@ -13,5 +13,19 @@
       "top": 25,
       "per_slide": 25
     }
+  },
+  "eventy-region": {
+    "source": {
+      "kind": "project-gc-area-count",
+      "country": "Poland",
+      "region": "Małopolskie",
+      "types": ["Event Cache"],
+      "from": "2026-01-01",
+      "to": "2026-12-31"
+    },
+    "display": {
+      "title": "Eventy w Małopolsce",
+      "unit": "eventów typu Event Cache, łącznie z archiwalnymi"
+    }
   }
 }

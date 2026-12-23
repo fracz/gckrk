@@ -141,7 +141,7 @@ function build(string $year): void {
         $items = implode('', array_map(fn($point) => '<li>' . escape($point) . '</li>', $points));
         $slides[] = '<section><div class="event' . ($imageHtml === '' ? ' no-photo' : '') . '">' . $imageHtml . '<div class="copy"><p class="eyebrow">' . escape($date) . ' · ' . escape($gc) . '</p><h1>' . escape($title) . '</h1><p>' . escape(implode(', ', $organizers)) . '</p><p>' . nl2br(escape($description)) . '</p><ul>' . $items . '</ul></div></div></section>';
     }
-    foreach (statisticsDefinitions($dir) as $id => $definition) $slides[] = rankingSlide($dir, $id, $definition);
+    foreach (statisticsDefinitions($dir) as $id => $definition) $slides[] = statisticSlide($dir, $id, $definition);
     $base = ROOT . "/output/$year";
     $release = "$base/releases/" . bin2hex(random_bytes(12));
     if (!mkdir("$release/media", 0775, true)) fail('Nie można utworzyć katalogu wyniku');
