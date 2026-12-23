@@ -27,7 +27,7 @@ function statisticsDefinitions(string $dir): array {
             text($source['as_of'] ?? null, "$id.source.as_of");
             continue;
         }
-        if (!in_array($kind, ['project-gc-top-finders', 'project-gc-area-count'], true)) fail("Nieznany rodzaj statystyki $id");
+        if (!in_array($kind, ['project-gc-top-finders', 'project-gc-profile-ranking', 'project-gc-area-count'], true)) fail("Nieznany rodzaj statystyki $id");
         foreach (['country', 'region', 'from', 'to'] as $key) text($source[$key] ?? null, "$id.source.$key");
         foreach (['from', 'to'] as $key) {
             $date = DateTimeImmutable::createFromFormat('!Y-m-d', $source[$key]);
@@ -40,6 +40,24 @@ function statisticsDefinitions(string $dir): array {
             if (array_key_exists('county', $source)) text($source['county'], "$id.source.county");
             continue;
         }
+        if ($kind === 'project-gc-profile-ranking') {
+            if (!in_array($source['base_type'] ?? null, ['TopFinders', 'TopHidden', 'TopFTF'], true)) fail("Nieznana rodzina rankingu $id");
+            $period = ['TopFinders' => 'log', 'TopHidden' => 'hidden', 'TopFTF' => 'published'][$source['base_type']];
+            if (($source['period_semantics'] ?? null) !== $period || !is_bool($source['comparable'] ?? null)) fail("Niepoprawne metadane okresu rankingu $id");
+            $filters = $source['filters'] ?? [];
+            if (!is_array($filters)) fail("Niepoprawne filtry $id");
+            $allowed = ['filter_crc_country', 'filter_crc_region', 'filter_crc_county', 'filter_ts_type', 'filter_ts_size', 'filter_hd_fromDate', 'filter_hd_toDate', 'filter_cf_customFilter'];
+            foreach ($filters as $key => $value) {
+                if (!in_array($key, $allowed, true)) fail("Nieznany filtr $id: $key");
+                if (in_array($key, ['filter_ts_type', 'filter_ts_size'], true)) {
+                    if (!is_array($value) || !array_is_list($value) || !$value) fail("Niepoprawna lista filtra $id: $key");
+                    foreach ($value as $item) text($item, "$id.$key");
+                } else text($value, "$id.$key");
+            }
+            if (isset($filters['filter_crc_region']) && !isset($filters['filter_crc_country']) || isset($filters['filter_crc_county']) && !isset($filters['filter_crc_region'])) fail("Niepełny obszar kesza $id");
+            if ($source['base_type'] === 'TopHidden' && (isset($filters['filter_hd_fromDate']) || isset($filters['filter_hd_toDate']))) fail("Powielony okres ukrycia $id");
+        }
+        if (isset($display['reveal_labels']) && !is_bool($display['reveal_labels'])) fail("Niepoprawne odsłanianie etykiet $id");
         if (!is_int($display['top'] ?? null) || $display['top'] < 1 || $display['top'] > 300) fail("Top statystyki $id musi wynosić od 1 do 300");
         $perSlide = $display['per_slide'] ?? 20;
         if (!is_int($perSlide) || $perSlide < 1 || $perSlide > 30) fail("Liczba pozycji na slajdzie $id musi wynosić od 1 do 30");
@@ -109,6 +127,7 @@ function pgcRequest(string $url, string $session, ?array $payload = null): array
     $body = curl_exec($curl);
     $status = curl_getinfo($curl, CURLINFO_HTTP_CODE);
     curl_close($curl);
+    if ($status === 400 || $status === 403) fail("Project-GC odrzucił żądanie (HTTP $status); sprawdź dostępność i wartości filtrów oraz sesję");
     if (!is_string($body) || $status !== 200) fail('Project-GC jest niedostępny lub odrzucił żądanie; sprawdź sesję i połączenie');
     try { $response = json_decode($body, true, 512, JSON_THROW_ON_ERROR); }
     catch (JsonException $e) { fail('Project-GC zwrócił niepoprawną odpowiedź; sprawdź sesję'); }
@@ -118,23 +137,33 @@ function pgcRequest(string $url, string $session, ?array $payload = null): array
 
 function fetchRanking(array $definition, string $session): array {
     $source = $definition['source'];
-    $filters = ['filter_prr_country' => $source['country'], 'filter_prr_region' => $source['region'], 'filter_ld_fromDate' => $source['from'], 'filter_ld_toDate' => $source['to'], 'submit' => 'Filter'];
+    $base = $source['base_type'] ?? 'TopFinders';
+    $period = ['TopFinders' => 'ld', 'TopHidden' => 'hd', 'TopFTF' => 'pd'][$base];
+    $filters = ['filter_prr_country' => $source['country'], 'filter_prr_region' => $source['region'], "filter_{$period}_fromDate" => $source['from'], "filter_{$period}_toDate" => $source['to']] + ($source['filters'] ?? []) + ['submit' => 'Filter'];
+    $expected = [];
+    foreach ($filters as $key => $value) {
+        if (!str_starts_with($key, 'filter_')) continue;
+        [, $group, $field] = explode('_', $key, 3);
+        if ($key === 'filter_cf_customFilter') $field = 'customFilterId';
+        $expected["filter_$group"][$field] = $value;
+    }
     $query = http_build_query($filters);
-    $dataset = pgcRequest('https://project-gc.com/ajax/top-lists.php', $session, ['baseType' => 'TopFinders', 'args' => $query]);
+    $dataset = pgcRequest('https://project-gc.com/ajax/top-lists.php', $session, ['baseType' => $base, 'args' => $query]);
     $datasetId = $dataset['id'] ?? null;
     if (!is_string($datasetId) && !is_int($datasetId)) fail('Project-GC nie zwrócił identyfikatora rankingu');
     $rows = [];
     $size = null;
     $generated = null;
     $previousRank = null;
-    $needed = $definition['display']['top'];
+    $needed = 300;
     do {
         $skip = count($rows);
         $page = pgcRequest('https://project-gc.com/ajax/top-lists.php?' . http_build_query(['datasetId' => $datasetId, 'skip' => $skip, 'take' => 30]), $session);
         $meta = $page['metadata'] ?? null;
         $data = $page['data'] ?? null;
-        if (!is_array($meta) || ($meta['baseType'] ?? null) !== 'TopFinders' || !is_int($meta['size'] ?? null) || $meta['size'] < 0 || !is_int($meta['generatedAt'] ?? null) || ($meta['skip'] ?? null) !== $skip || !is_array($data) || !array_is_list($data)) fail('Niepoprawna strona rankingu Project-GC');
-        if (($meta['args']['filter_prr']['country'] ?? null) !== $source['country'] || ($meta['args']['filter_prr']['region'] ?? null) !== $source['region'] || ($meta['args']['filter_ld']['fromDate'] ?? null) !== $source['from'] || ($meta['args']['filter_ld']['toDate'] ?? null) !== $source['to']) fail('Zakres odpowiedzi Project-GC nie odpowiada definicji');
+        if (!is_array($meta) || ($meta['baseType'] ?? null) !== $base || !is_int($meta['size'] ?? null) || $meta['size'] < 0 || !is_int($meta['generatedAt'] ?? null) || ($meta['skip'] ?? null) !== $skip || !is_array($data) || !array_is_list($data)) fail('Niepoprawna strona rankingu Project-GC');
+        $actual = array_filter($meta['args'] ?? [], fn($key) => str_starts_with((string)$key, 'filter_'), ARRAY_FILTER_USE_KEY);
+        if ($actual != $expected) fail('Zakres odpowiedzi Project-GC nie odpowiada definicji');
         if ($size !== null && ($size !== $meta['size'] || $generated !== $meta['generatedAt'])) fail('Ranking zmienił się podczas pobierania');
         $size = $meta['size'];
         $generated = $meta['generatedAt'];
@@ -150,7 +179,7 @@ function fetchRanking(array $definition, string $session): array {
     } while (count($rows) < $needed && count($rows) < $size);
     if (!$rows) fail('Ranking jest pusty; nie zastąpiono poprzednich danych');
     if (count(array_unique(array_column($rows, 'id'))) !== count($rows)) fail('Powtórzony profil w rankingu');
-    return ['source' => $source, 'url' => 'https://project-gc.com/Statistics/TopFinders?' . $query, 'generated_at' => gmdate('c', $generated), 'fetched_at' => gmdate('c'), 'total' => $size, 'partial' => count($rows) < $size, 'rows' => $rows];
+    return ['source' => $source, 'url' => 'https://project-gc.com/Statistics/' . $base . '?' . $query, 'generated_at' => gmdate('c', $generated), 'fetched_at' => gmdate('c'), 'total' => $size, 'partial' => count($rows) < $size, 'rows' => $rows];
 }
 
 function previousYearSource(array $source): array {
@@ -268,7 +297,7 @@ function refreshStatistics(string $year, array $ids, string $config): void {
 function statisticSlide(string $dir, string $id, array $definition): string {
     validateComparison($definition, $id, basename($dir));
     $source = $definition['source'];
-    if ($source['kind'] === 'project-gc-top-finders') return rankingSlide($dir, $id, $definition);
+    if (in_array($source['kind'], ['project-gc-top-finders', 'project-gc-profile-ranking'], true)) return rankingSlide($dir, $id, $definition);
     $title = escape($definition['display']['title']);
     if ($source['kind'] === 'manual') {
         $value = $source['value'];
@@ -323,7 +352,8 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) fail("Niepoprawny snapshot $id");
     foreach ($rows as $row) if (!is_array($row) || !is_int($row['id'] ?? null) || !is_string($row['name'] ?? null) || !is_int($row['value'] ?? null) || $row['value'] < 0) fail("Niepoprawny wiersz snapshotu $id");
     $url = text($snapshot['url'] ?? null, "$id.url");
-    if (!str_starts_with($url, 'https://project-gc.com/Statistics/TopFinders?')) fail("Niepoprawne źródło snapshotu $id");
+    $base = $definition['source']['base_type'] ?? 'TopFinders';
+    if (!str_starts_with($url, 'https://project-gc.com/Statistics/' . $base . '?')) fail("Niepoprawne źródło snapshotu $id");
     $date = text($snapshot['generated_at'] ?? null, "$id.generated_at");
     $selected = array_slice($rows, 0, $definition['display']['top']);
     $currentPositions = rankingPositions($rows);
@@ -356,7 +386,9 @@ function rankingSlide(string $dir, string $id, array $definition): string {
                         $comparison = '<span class="comparison"> · <span class="' . $deltaClass . '">' . ($delta > 0 ? '+' : '') . $delta . '</span> · <span class="' . $moveClass . '">' . $arrow . abs($move) . '</span></span>';
                     }
                 }
-                $bars .= '<li><span class="person">' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b>' . $row['value'] . $comparison . '</b></li>';
+                $reveal = ($definition['display']['reveal_labels'] ?? false) ? ' class="fragment" data-fragment-index="' . $index . '"' : '';
+                $person = ($definition['display']['reveal_labels'] ?? false) ? ' class="person fragment" data-fragment-index="' . $index . '"' : ' class="person"';
+                $bars .= '<li><span' . $person . '>' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b' . $reveal . '>' . $row['value'] . $comparison . '</b></li>';
             }
             $compared = $mode !== 'plain';
             $legend = $mode === 'inline' ? ' · w nawiasie poprzedni rok' : '';

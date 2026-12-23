@@ -1,0 +1,134 @@
+{
+    "source": {
+        "kind": "project-gc-profile-ranking",
+        "base_type": "TopHidden",
+        "country": "Poland",
+        "region": "Małopolskie",
+        "from": "2026-01-01",
+        "to": "2026-12-31",
+        "period_semantics": "hidden",
+        "comparable": true,
+        "filters": {
+            "filter_ts_type": [
+                "Multi-Cache"
+            ]
+        }
+    },
+    "url": "https://project-gc.com/Statistics/TopHidden?filter_prr_country=Poland&filter_prr_region=Ma%C5%82opolskie&filter_hd_fromDate=2026-01-01&filter_hd_toDate=2026-12-31&filter_ts_type%5B0%5D=Multi-Cache&submit=Filter",
+    "generated_at": "2026-12-23T18:48:41+00:00",
+    "fetched_at": "2026-12-23T18:48:41+00:00",
+    "total": 22,
+    "partial": false,
+    "rows": [
+        {
+            "id": 13788563,
+            "name": "Dominisia_krk",
+            "value": 17
+        },
+        {
+            "id": 43307145,
+            "name": "jjacek_kaczmarczyk",
+            "value": 5
+        },
+        {
+            "id": 20058795,
+            "name": "pocztapp",
+            "value": 4
+        },
+        {
+            "id": 19088073,
+            "name": "xMt",
+            "value": 4
+        },
+        {
+            "id": 43056734,
+            "name": "TomekS1976",
+            "value": 3
+        },
+        {
+            "id": 12854605,
+            "name": "EbebPL",
+            "value": 3
+        },
+        {
+            "id": 44605457,
+            "name": "Milk_Bandit",
+            "value": 3
+        },
+        {
+            "id": 21708295,
+            "name": "Prezes201",
+            "value": 2
+        },
+        {
+            "id": 8923978,
+            "name": "seba54",
+            "value": 2
+        },
+        {
+            "id": 7233462,
+            "name": "DESANTZŁY",
+            "value": 2
+        },
+        {
+            "id": 35134436,
+            "name": "i85q",
+            "value": 2
+        },
+        {
+            "id": 30953662,
+            "name": "1990ds",
+            "value": 1
+        },
+        {
+            "id": 8084766,
+            "name": "Svarträv",
+            "value": 1
+        },
+        {
+            "id": 49007154,
+            "name": "GhostDiamond",
+            "value": 1
+        },
+        {
+            "id": 13141528,
+            "name": "Einsztein27",
+            "value": 1
+        },
+        {
+            "id": 38845452,
+            "name": "udar2",
+            "value": 1
+        },
+        {
+            "id": 49826702,
+            "name": "wojtekm462",
+            "value": 1
+        },
+        {
+            "id": 794494,
+            "name": "elales",
+            "value": 1
+        },
+        {
+            "id": 36284827,
+            "name": "Dominik_112",
+            "value": 1
+        },
+        {
+            "id": 40977333,
+            "name": "wiewiórka500",
+            "value": 1
+        },
+        {
+            "id": 54366615,
+            "name": "kacperglowacz",
+            "value": 1
+        },
+        {
+            "id": 55742675,
+            "name": "husiaxx",
+            "value": 1
+        }
+    ]
+}

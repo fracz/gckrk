@@ -16,6 +16,82 @@
       "comparison_style": "movement"
     }
   },
+  "zalozone-eventy": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopHidden","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"hidden","comparable":true,"filters":{"filter_ts_type":["Cache In Trash Out Event","Event Cache","Community Celebration Event"]}},
+    "display": {"title":"Założone eventy","unit":"","top":10}
+  },
+  "zalozone-eventy-krakow": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopHidden","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"hidden","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków","filter_ts_type":["Cache In Trash Out Event","Event Cache","Community Celebration Event"]}},
+    "display": {"title":"Założone eventy (Kraków)","unit":"","top":10}
+  },
+  "ftf": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFTF","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"published","comparable":true},
+    "display": {"title":"FTFy","unit":"kesze opublikowane w 2026","top":10}
+  },
+  "ftf-malopolska": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFTF","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"published","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie"}},
+    "display": {"title":"FTFy w Małopolsce","unit":"kesze opublikowane w 2026","top":10}
+  },
+  "ftf-krakow": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFTF","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"published","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków"}},
+    "display": {"title":"FTFy w Krakowie","unit":"kesze opublikowane w 2026","top":10}
+  },
+  "zalozone-kesze": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopHidden","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"hidden","comparable":true,"filters":{"filter_ts_type":["EarthCache","Letterbox Hybrid","Multi-Cache","Traditional Cache","Mystery Cache","Virtual Cache","Wherigo Cache"]}},
+    "display": {"title":"Założone kesze","unit":"","top":10}
+  },
+  "zalozone-kesze-krakow": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopHidden","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"hidden","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków","filter_ts_type":["EarthCache","Letterbox Hybrid","Multi-Cache","Traditional Cache","Mystery Cache","Virtual Cache","Wherigo Cache"]}},
+    "display": {"title":"Założone kesze (Kraków)","unit":"","top":10}
+  },
+  "zalozone-multi": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopHidden","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"hidden","comparable":true,"filters":{"filter_ts_type":["Multi-Cache"]}},
+    "display": {"title":"Założone kesze (multi)","unit":"","top":10}
+  },
+  "attendy": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_type":["Cache In Trash Out Event","Event Cache","Geocaching HQ Block Party","Community Celebration Event","Mega-Event Cache"]}},
+    "display": {"title":"Attendy","unit":"","top":10}
+  },
+  "attendy-krakow": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków","filter_ts_type":["Cache In Trash Out Event","Event Cache","Geocaching HQ Block Party","Community Celebration Event","Mega-Event Cache"]}},
+    "display": {"title":"Attendy (Kraków)","unit":"","top":10}
+  },
+  "attendy-block-party": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_type":["Geocaching HQ Block Party"]}},
+    "display": {"title":"Attendy (Block Party)","unit":"","top":10}
+  },
+  "attendy-cce": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_type":["Community Celebration Event"]}},
+    "display": {"title":"Attendy (CCE)","unit":"","top":10}
+  },
+  "stare-kesze": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_hd_toDate":"2005-01-01"}},
+    "display": {"title":"Znalezione stare kesze","unit":"ukryte do 1 stycznia 2005","top":10}
+  },
+  "znalezienia-malopolska": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie"}},
+    "display": {"title":"Znalezienia w Małopolsce","unit":"","top":10}
+  },
+  "znalezienia-krakow": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków"}},
+    "display": {"title":"Znalezienia w Krakowie","unit":"","top":10}
+  },
+  "znalezienia-multi": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_type":["Multi-Cache"]}},
+    "display": {"title":"Znalezienia — Multi","unit":"","top":10}
+  },
+  "znalezienia-large": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_size":["Large"]}},
+    "display": {"title":"Znalezienia — Large","unit":"","top":10}
+  },
+  "znalezienia-earthcache": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_type":["EarthCache"]}},
+    "display": {"title":"Znalezienia — EarthCache","unit":"","top":10}
+  },
+  "znalezienia-krowy": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":false,"filters":{"filter_cf_customFilter":"4"}},
+    "display": {"title":"Znalezienia — filtr własny 4","unit":"Sprawdź zawartość filtra własnego Project-GC (dawniej Krowy)","top":10}
+  },
   "eventy-region": {
     "comparison": true,
     "source": {

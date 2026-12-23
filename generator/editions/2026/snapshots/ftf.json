@@ -1,0 +1,679 @@
+{
+    "source": {
+        "kind": "project-gc-profile-ranking",
+        "base_type": "TopFTF",
+        "country": "Poland",
+        "region": "Małopolskie",
+        "from": "2026-01-01",
+        "to": "2026-12-31",
+        "period_semantics": "published",
+        "comparable": true
+    },
+    "url": "https://project-gc.com/Statistics/TopFTF?filter_prr_country=Poland&filter_prr_region=Ma%C5%82opolskie&filter_pd_fromDate=2026-01-01&filter_pd_toDate=2026-12-31&submit=Filter",
+    "generated_at": "2026-12-23T18:53:10+00:00",
+    "fetched_at": "2026-12-23T18:53:11+00:00",
+    "total": 132,
+    "partial": false,
+    "rows": [
+        {
+            "id": 16651545,
+            "name": "Sandra_Piotr_BUKOWNO",
+            "value": 890
+        },
+        {
+            "id": 10141683,
+            "name": "karmati",
+            "value": 341
+        },
+        {
+            "id": 18560658,
+            "name": "Cysiek1991",
+            "value": 222
+        },
+        {
+            "id": 8298144,
+            "name": "Q_inka",
+            "value": 186
+        },
+        {
+            "id": 4506711,
+            "name": "Fishu",
+            "value": 185
+        },
+        {
+            "id": 3994479,
+            "name": "m2mPL",
+            "value": 173
+        },
+        {
+            "id": 47297082,
+            "name": "kluczdoskarbu",
+            "value": 172
+        },
+        {
+            "id": 35530131,
+            "name": "kranfagel",
+            "value": 166
+        },
+        {
+            "id": 14249978,
+            "name": "Naphilim",
+            "value": 148
+        },
+        {
+            "id": 6150310,
+            "name": "dadoskawina",
+            "value": 147
+        },
+        {
+            "id": 18454930,
+            "name": "marcin3243",
+            "value": 142
+        },
+        {
+            "id": 3735368,
+            "name": "holdasy",
+            "value": 127
+        },
+        {
+            "id": 44605457,
+            "name": "Milk_Bandit",
+            "value": 125
+        },
+        {
+            "id": 16766587,
+            "name": "Kosoff",
+            "value": 107
+        },
+        {
+            "id": 21708295,
+            "name": "Prezes201",
+            "value": 103
+        },
+        {
+            "id": 26965268,
+            "name": "Amalteaa",
+            "value": 101
+        },
+        {
+            "id": 6096260,
+            "name": "holoskawina",
+            "value": 99
+        },
+        {
+            "id": 40977333,
+            "name": "wiewiórka500",
+            "value": 84
+        },
+        {
+            "id": 10123221,
+            "name": "macqu",
+            "value": 63
+        },
+        {
+            "id": 12854605,
+            "name": "EbebPL",
+            "value": 57
+        },
+        {
+            "id": 49007691,
+            "name": "Martynka371",
+            "value": 53
+        },
+        {
+            "id": 9675879,
+            "name": "najlepsi<3",
+            "value": 53
+        },
+        {
+            "id": 44144153,
+            "name": "Bogumilo",
+            "value": 52
+        },
+        {
+            "id": 38845452,
+            "name": "udar2",
+            "value": 49
+        },
+        {
+            "id": 38837582,
+            "name": "Quard32",
+            "value": 47
+        },
+        {
+            "id": 20516271,
+            "name": "daksya",
+            "value": 44
+        },
+        {
+            "id": 49007154,
+            "name": "GhostDiamond",
+            "value": 42
+        },
+        {
+            "id": 8923978,
+            "name": "seba54",
+            "value": 34
+        },
+        {
+            "id": 13141528,
+            "name": "Einsztein27",
+            "value": 33
+        },
+        {
+            "id": 22259005,
+            "name": "bojsiu17",
+            "value": 31
+        },
+        {
+            "id": 39065243,
+            "name": "Kasia_2014",
+            "value": 23
+        },
+        {
+            "id": 48740995,
+            "name": "EkaSyr_Mantis",
+            "value": 23
+        },
+        {
+            "id": 7512515,
+            "name": "Emson_",
+            "value": 23
+        },
+        {
+            "id": 26983367,
+            "name": "yuve",
+            "value": 22
+        },
+        {
+            "id": 1600615,
+            "name": "soratte",
+            "value": 22
+        },
+        {
+            "id": 19856658,
+            "name": "Krecik40",
+            "value": 20
+        },
+        {
+            "id": 43056734,
+            "name": "TomekS1976",
+            "value": 20
+        },
+        {
+            "id": 32621232,
+            "name": "ptaki_polski_13",
+            "value": 20
+        },
+        {
+            "id": 48730171,
+            "name": "Rysiu21",
+            "value": 19
+        },
+        {
+            "id": 7912685,
+            "name": "Krzosz",
+            "value": 19
+        },
+        {
+            "id": 10930738,
+            "name": "kretes",
+            "value": 17
+        },
+        {
+            "id": 7319698,
+            "name": "IzabelaiSzymon",
+            "value": 17
+        },
+        {
+            "id": 14963271,
+            "name": "Majki_Obbi",
+            "value": 17
+        },
+        {
+            "id": 54153240,
+            "name": "Bijuj",
+            "value": 16
+        },
+        {
+            "id": 13062746,
+            "name": "Geryint",
+            "value": 15
+        },
+        {
+            "id": 30953662,
+            "name": "1990ds",
+            "value": 15
+        },
+        {
+            "id": 10074438,
+            "name": "Pogliś",
+            "value": 15
+        },
+        {
+            "id": 14604865,
+            "name": "Abramelin",
+            "value": 15
+        },
+        {
+            "id": 48669136,
+            "name": "Asyafed",
+            "value": 13
+        },
+        {
+            "id": 13788563,
+            "name": "Dominisia_krk",
+            "value": 13
+        },
+        {
+            "id": 47249582,
+            "name": "Team_SirWonski",
+            "value": 13
+        },
+        {
+            "id": 36284827,
+            "name": "Dominik_112",
+            "value": 12
+        },
+        {
+            "id": 8981860,
+            "name": "Zator&Sak",
+            "value": 11
+        },
+        {
+            "id": 40793264,
+            "name": "Kocilapki",
+            "value": 11
+        },
+        {
+            "id": 35134436,
+            "name": "i85q",
+            "value": 11
+        },
+        {
+            "id": 23314834,
+            "name": "kingagren22",
+            "value": 11
+        },
+        {
+            "id": 46283861,
+            "name": "Gwiazdeczka_",
+            "value": 11
+        },
+        {
+            "id": 12554848,
+            "name": "Piętaszek",
+            "value": 9
+        },
+        {
+            "id": 19803411,
+            "name": "Perla09",
+            "value": 9
+        },
+        {
+            "id": 19088073,
+            "name": "xMt",
+            "value": 9
+        },
+        {
+            "id": 48746447,
+            "name": "falcon1984pl",
+            "value": 9
+        },
+        {
+            "id": 54514457,
+            "name": "szybki_J",
+            "value": 9
+        },
+        {
+            "id": 40866769,
+            "name": "HugeBeck",
+            "value": 8
+        },
+        {
+            "id": 8084766,
+            "name": "Svarträv",
+            "value": 8
+        },
+        {
+            "id": 45111298,
+            "name": "WUJCIAS",
+            "value": 8
+        },
+        {
+            "id": 3116573,
+            "name": "masaj",
+            "value": 7
+        },
+        {
+            "id": 8131598,
+            "name": "Zuśka_Kluśka",
+            "value": 7
+        },
+        {
+            "id": 46260652,
+            "name": "gutexy4",
+            "value": 6
+        },
+        {
+            "id": 17431497,
+            "name": "Radek06",
+            "value": 6
+        },
+        {
+            "id": 19536485,
+            "name": "dami70",
+            "value": 5
+        },
+        {
+            "id": 5745536,
+            "name": "apatyt",
+            "value": 5
+        },
+        {
+            "id": 12073211,
+            "name": "piechurek7",
+            "value": 5
+        },
+        {
+            "id": 49666927,
+            "name": "UnicornCacherPL",
+            "value": 5
+        },
+        {
+            "id": 46467782,
+            "name": "PL_MASA",
+            "value": 5
+        },
+        {
+            "id": 7922943,
+            "name": "kasmart@",
+            "value": 4
+        },
+        {
+            "id": 50609441,
+            "name": "Soniadora",
+            "value": 4
+        },
+        {
+            "id": 50668031,
+            "name": "Wagnies",
+            "value": 4
+        },
+        {
+            "id": 43979098,
+            "name": "leneia",
+            "value": 4
+        },
+        {
+            "id": 37780666,
+            "name": "stara_baba",
+            "value": 4
+        },
+        {
+            "id": 27769483,
+            "name": "gorgony",
+            "value": 4
+        },
+        {
+            "id": 37401602,
+            "name": "SiasiaUnicorn",
+            "value": 3
+        },
+        {
+            "id": 18222903,
+            "name": "janek45",
+            "value": 3
+        },
+        {
+            "id": 18450051,
+            "name": "jodelka",
+            "value": 3
+        },
+        {
+            "id": 11978777,
+            "name": "M&O&P",
+            "value": 3
+        },
+        {
+            "id": 30559776,
+            "name": "emode",
+            "value": 3
+        },
+        {
+            "id": 56143574,
+            "name": "Trusix",
+            "value": 3
+        },
+        {
+            "id": 31406838,
+            "name": "Bog_dan",
+            "value": 3
+        },
+        {
+            "id": 44107411,
+            "name": "MorowyDzik",
+            "value": 3
+        },
+        {
+            "id": 44133533,
+            "name": "Beata1988",
+            "value": 3
+        },
+        {
+            "id": 23571304,
+            "name": "wismamami",
+            "value": 3
+        },
+        {
+            "id": 7233462,
+            "name": "DESANTZŁY",
+            "value": 3
+        },
+        {
+            "id": 54349006,
+            "name": "Tassle_hoff",
+            "value": 2
+        },
+        {
+            "id": 21208180,
+            "name": "Iluminatornia",
+            "value": 2
+        },
+        {
+            "id": 794494,
+            "name": "elales",
+            "value": 2
+        },
+        {
+            "id": 7600723,
+            "name": "KingaP",
+            "value": 2
+        },
+        {
+            "id": 20058795,
+            "name": "pocztapp",
+            "value": 2
+        },
+        {
+            "id": 10740270,
+            "name": "Tomasz.B",
+            "value": 2
+        },
+        {
+            "id": 54915291,
+            "name": "LexCuber",
+            "value": 2
+        },
+        {
+            "id": 9910799,
+            "name": "Peter880",
+            "value": 2
+        },
+        {
+            "id": 18357547,
+            "name": "POKEMISTRZ",
+            "value": 2
+        },
+        {
+            "id": 46598171,
+            "name": "Anestezja",
+            "value": 1
+        },
+        {
+            "id": 46448496,
+            "name": "MinaShyn",
+            "value": 1
+        },
+        {
+            "id": 559245,
+            "name": "nemrodek",
+            "value": 1
+        },
+        {
+            "id": 52863741,
+            "name": "Hiszpania145",
+            "value": 1
+        },
+        {
+            "id": 8284223,
+            "name": "MrDeadhead",
+            "value": 1
+        },
+        {
+            "id": 26298415,
+            "name": "chest91",
+            "value": 1
+        },
+        {
+            "id": 11281612,
+            "name": "Ruda_Mała_Mi",
+            "value": 1
+        },
+        {
+            "id": 45771061,
+            "name": "driaNn_",
+            "value": 1
+        },
+        {
+            "id": 5875541,
+            "name": "alpateam",
+            "value": 1
+        },
+        {
+            "id": 13899645,
+            "name": "Voinaut",
+            "value": 1
+        },
+        {
+            "id": 37463581,
+            "name": "Kuleczek8",
+            "value": 1
+        },
+        {
+            "id": 35493359,
+            "name": "GuzikizPyzówki",
+            "value": 1
+        },
+        {
+            "id": 5464784,
+            "name": "Dr_Jeep",
+            "value": 1
+        },
+        {
+            "id": 7804778,
+            "name": "GoGacekGC",
+            "value": 1
+        },
+        {
+            "id": 34353277,
+            "name": "JanekDzbanek123",
+            "value": 1
+        },
+        {
+            "id": 8073038,
+            "name": "bezsenna",
+            "value": 1
+        },
+        {
+            "id": 23480683,
+            "name": "marcinrabiej",
+            "value": 1
+        },
+        {
+            "id": 15827354,
+            "name": "Kermi12",
+            "value": 1
+        },
+        {
+            "id": 11306245,
+            "name": "toporki",
+            "value": 1
+        },
+        {
+            "id": 55843297,
+            "name": "An1elc1a",
+            "value": 1
+        },
+        {
+            "id": 10317089,
+            "name": "Mom&Pat",
+            "value": 1
+        },
+        {
+            "id": 56043189,
+            "name": "Jan_DEV",
+            "value": 1
+        },
+        {
+            "id": 18322237,
+            "name": "Adimeros",
+            "value": 1
+        },
+        {
+            "id": 8777394,
+            "name": "barucci",
+            "value": 1
+        },
+        {
+            "id": 9146631,
+            "name": "Creyden",
+            "value": 1
+        },
+        {
+            "id": 5778054,
+            "name": "kamuś",
+            "value": 1
+        },
+        {
+            "id": 9037495,
+            "name": "Lamotrygina",
+            "value": 1
+        },
+        {
+            "id": 8950072,
+            "name": "M.K.844",
+            "value": 1
+        },
+        {
+            "id": 18522422,
+            "name": "Justyna94",
+            "value": 1
+        },
+        {
+            "id": 7798054,
+            "name": "Anderith",
+            "value": 1
+        },
+        {
+            "id": 52961571,
+            "name": "Tymek234",
+            "value": 1
+        },
+        {
+            "id": 3942659,
+            "name": "hedonic",
+            "value": 1
+        }
+    ]
+}

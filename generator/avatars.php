@@ -40,7 +40,7 @@ function refreshAvatars(string $year, string $config, bool $memoriesOnly = false
     [$dir] = edition($year);
     $people = [];
     foreach (($memoriesOnly || $eventCode !== null) ? [] : statisticsDefinitions($dir) as $id => $definition) {
-        if ($definition['source']['kind'] !== 'project-gc-top-finders') continue;
+        if (!in_array($definition['source']['kind'], ['project-gc-top-finders', 'project-gc-profile-ranking'], true)) continue;
         $path = "$dir/snapshots/$id.json";
         if (!is_file($path)) {
             fwrite(STDERR, "$id: brak snapshotu rankingu\n");
@@ -132,7 +132,7 @@ function memoryAvatarHtml(string $dir, string $nickname): string {
         return '<span class="avatar"><img src="data:' . $mime . ';base64,' . base64_encode($contents) . '" alt=""></span>';
     }
     foreach (statisticsDefinitions($dir) as $id => $definition) {
-        if ($definition['source']['kind'] !== 'project-gc-top-finders' || !is_file("$dir/snapshots/$id.json")) continue;
+        if (!in_array($definition['source']['kind'], ['project-gc-top-finders', 'project-gc-profile-ranking'], true) || !is_file("$dir/snapshots/$id.json")) continue;
         $snapshot = jsonFile("$dir/snapshots/$id.json");
         foreach (($snapshot['rows'] ?? []) as $row) {
             if (($row['name'] ?? null) === $nickname && is_int($row['id'] ?? null) && $row['id'] > 0) return avatarHtml($dir, $row['id']);
