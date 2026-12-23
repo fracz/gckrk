@@ -1,0 +1,16 @@
+{
+  "top-finders": {
+    "source": {
+      "kind": "project-gc-top-finders",
+      "country": "Poland",
+      "region": "Małopolskie",
+      "from": "2026-01-01",
+      "to": "2026-12-31"
+    },
+    "display": {
+      "title": "Znalezienia",
+      "unit": "Liczba znalezionych keszy",
+      "top": 10
+    }
+  }
+}

@@ -27,7 +27,19 @@ Polecenia poniżej uruchamiaj z katalogu repozytorium:
 
 Gotowy wynik to samodzielny plik `2026.html` w katalogu głównym repozytorium: zawiera lokalne zasoby i wybrane zdjęcia, więc można go otworzyć lub opublikować bez dodatkowych plików. Jest on zastępowany przy każdym poprawnym budowaniu edycji 2026. Alternatywny wynik to `generator/output/2026/current/`: otwórz `index.html` bezpośrednio lub opublikuj **zawartość** tego katalogu jako statyczną stronę. Budowanie nie łączy się z bazą ani siecią. Każdy poprawny build tworzy nową wersję i atomowo przełącza `current`; błędne dane nie zastępują poprzedniej wersji. Stare wersje i nieudane próby pozostają w ignorowanym katalogu `output/` i można je usuwać ręcznie.
 
-Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku. Nie ma jeszcze automatycznego pobierania statystyk ani wspomnień.
+Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku. Nie ma jeszcze automatycznego pobierania wspomnień.
+
+## Ranking Project-GC
+
+```sh
+php generator/cli.php refresh-statistics 2026
+php generator/cli.php refresh-statistics 2026 top-finders
+php generator/cli.php build 2026
+```
+
+Pierwsze polecenie odświeża wszystkie definicje, drugie tylko wskazane identyfikatory (można podać kilka). Opcja `--config=/ścieżka/config.php` wybiera konfigurację bazy. Polecenie czyta zapisaną sesję Project-GC w transakcji tylko do odczytu; nie odnawia jej i nie zmienia GeoPulse. W razie wygaśnięcia sesji odnów ją dostępnym tam sposobem. Błędy zachowują poprzedni snapshot; poszczególne statystyki są zapisywane niezależnie.
+
+W `editions/2026/statistics.json` część `source` definiuje ranking mieszkańców kraju i regionu oraz okres znalezień; `display` określa tytuł, jednostkę i Top (1–300). Zmiana wyglądu i ponowny `build` nie łączą się z Project-GC. Zwiększenie Top ponad pobrany zakres wymaga odświeżenia; do tego czasu build ostrzega i pokazuje dostępny fragment. Snapshoty w `editions/2026/snapshots/` są trwałymi danymi do wersjonowania. Zawierają datę wygenerowania, datę pobrania, filtry, liczbę pozycji w źródle i informację o częściowości. Wykres nie sumuje wyników jako wyniku społeczności. Brak snapshotu jest widoczny jako niedostępność.
 
 ## Galeria wybranego eventu
 
