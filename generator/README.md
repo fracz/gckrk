@@ -1,6 +1,6 @@
 # Generator prezentacji
 
-Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL i fileinfo. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
+Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL, fileinfo, cURL i DOM. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
 
 ## Jedno wydarzenie
 
@@ -27,4 +27,16 @@ Polecenia poniżej uruchamiaj z katalogu repozytorium:
 
 Gotowy wynik to samodzielny plik `2026.html` w katalogu głównym repozytorium: zawiera lokalne zasoby i wybrane zdjęcia, więc można go otworzyć lub opublikować bez dodatkowych plików. Jest on zastępowany przy każdym poprawnym budowaniu edycji 2026. Alternatywny wynik to `generator/output/2026/current/`: otwórz `index.html` bezpośrednio lub opublikuj **zawartość** tego katalogu jako statyczną stronę. Budowanie nie łączy się z bazą ani siecią. Każdy poprawny build tworzy nową wersję i atomowo przełącza `current`; błędne dane nie zastępują poprzedniej wersji. Stare wersje i nieudane próby pozostają w ignorowanym katalogu `output/` i można je usuwać ręcznie.
 
-Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku. W tym wycinku nie ma automatycznego pobierania galerii, statystyk ani wspomnień.
+Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku. Nie ma jeszcze automatycznego pobierania statystyk ani wspomnień.
+
+## Galeria wybranego eventu
+
+```sh
+php generator/cli.php gallery 2026 GCB2GBZ
+```
+
+Opcjonalny ostatni argument wskazuje plik konfiguracji bazy GeoPulse, tak jak w `collect`. Event musi istnieć w bazie. Polecenie odczytuje dostępną sesję Geocaching.com z `geopulse_config` w transakcji tylko do odczytu, bez logowania i bez modyfikowania GeoPulse. W razie wygaśnięcia sesji należy odnowić ją dostępnym tam sposobem.
+
+Otwórz `generator/cache/galleries/2026/GCB2GBZ/index.html` w przeglądarce. `manifest.json` zawiera identyfikatory zdjęć, adresy źródłowe, dostępne odnośniki do logów i sumy kontrolne; widok galerii nie udostępnia autorów. Komenda przechodzi przez strony galerii, która zawiera zdjęcia logów, i podaje liczbę zdjęć oraz stron. Dostęp jest ograniczony uprawnieniami użytej sesji; usunięte lub niedostępne materiały mogą nie pojawić się w źródle. W razie błędu raport oznacza wynik jako niepełny, a poprawnie pobrane zdjęcia pozostają w cache. Ponowienie sprawdza istniejące pliki i pobiera brakujące lub uszkodzone. Starsze pobrane materiały pozostają w cache także po zniknięciu ze źródła.
+
+Cache nie jest wersjonowany ani publikowany, a polecenie nie zmienia konfiguracji eventu i nie wybiera zdjęć do prezentacji. Przed wykorzystaniem zdjęć sprawdź prawa, zgodę na publikację i metadane; wybrane materiały należy zapisać osobno jako trwałe zasoby.

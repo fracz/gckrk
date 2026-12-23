@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 const ROOT = __DIR__;
+require_once ROOT . '/gallery.php';
 
 function fail(string $message): never {
     throw new RuntimeException($message);
@@ -172,12 +173,13 @@ function build(string $year): void {
 }
 
 function usage(): never {
-    fail("Użycie:\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
+    fail("Użycie:\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
 }
 
 try {
     $command = $argv[1] ?? '';
     if ($command === 'collect' && ($argc === 4 || $argc === 5)) collect($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    elseif ($command === 'gallery' && ($argc === 4 || $argc === 5)) collectGallery($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'build' && $argc === 3) build($argv[2]);
     elseif ($command === 'preview' && ($argc === 3 || $argc === 4)) {
         edition($argv[2]);
