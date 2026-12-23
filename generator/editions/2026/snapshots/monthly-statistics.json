@@ -1,0 +1,78 @@
+{
+    "year": 2026,
+    "fetched_at": "2026-12-23T22:47:13+00:00",
+    "months": [
+        {
+            "events_region": 25,
+            "events_krakow": 20,
+            "published": 57,
+            "archived": 38
+        },
+        {
+            "events_region": 17,
+            "events_krakow": 12,
+            "published": 11,
+            "archived": 10
+        },
+        {
+            "events_region": 19,
+            "events_krakow": 16,
+            "published": 34,
+            "archived": 28
+        },
+        {
+            "events_region": 29,
+            "events_krakow": 16,
+            "published": 152,
+            "archived": 40
+        },
+        {
+            "events_region": 16,
+            "events_krakow": 10,
+            "published": 204,
+            "archived": 34
+        },
+        {
+            "events_region": 21,
+            "events_krakow": 16,
+            "published": 84,
+            "archived": 39
+        },
+        {
+            "events_region": 14,
+            "events_krakow": 11,
+            "published": 54,
+            "archived": 42
+        },
+        {
+            "events_region": 46,
+            "events_krakow": 36,
+            "published": 96,
+            "archived": 41
+        },
+        {
+            "events_region": 25,
+            "events_krakow": 20,
+            "published": 48,
+            "archived": 47
+        },
+        {
+            "events_region": 23,
+            "events_krakow": 15,
+            "published": 46,
+            "archived": 46
+        },
+        {
+            "events_region": 20,
+            "events_krakow": 15,
+            "published": 67,
+            "archived": 46
+        },
+        {
+            "events_region": 18,
+            "events_krakow": 14,
+            "published": 12,
+            "archived": 22
+        }
+    ]
+}

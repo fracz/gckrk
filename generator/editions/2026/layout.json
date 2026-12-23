@@ -1,6 +1,7 @@
 {
   "blocks": [
     {"type":"intro"},
+    {"type":"credits"},
     {"type":"month","month":1,"events":["GCB2GBZ","GCBGBAT","GCBG386","GCBEYX1","GCBGFPX","GCBGQT5","GCBH1FJ","GCBAR0K","GCBH44G","GCBEJVP","GCBGY7H","GCBGZRD","GCBH2QF","GCBGZZG","GCBH6J4"]},
     {"type":"statistics","title":"Eventy","background":"events.gif","items":["eventy-region","eventy-krakow","cito-region","cito-krakow"]},
     {"type":"memories"},
