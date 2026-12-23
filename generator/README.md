@@ -121,6 +121,8 @@ Cache nie jest wersjonowany ani publikowany, a polecenie nie zmienia konfiguracj
 
 `editions/2026/series.json` zawiera jawne listy kodów `members`, tytuły, wyświetlane daty, organizatorów, opisy i punkty. Każdy kod musi występować w zachowanym `snapshots/series-events.json`; powtórzenie kodu w tej samej lub innej serii jest błędem. Członkowie serii nie są dodatkowo wyświetlani jako osobne eventy, nawet jeśli pozostają na liście `events`. Jawne ustawienie `"show_members": true` przywraca te osobne slajdy. `before` wskazuje kod eventu z tej listy, przed którym pojawia się seria; `null` umieszcza ją na końcu eventów. Serie wskazujące ten sam kod zachowują kolejność w pliku JSON. Zmiana składu lub pozycji wymaga jawnej edycji konfiguracji.
 
+W edycji 2026 pozycje ustawiono przy pierwszym wydarzeniu danej serii, wybierając najbliższy następujący po nim event z listy prezentacji. Po zmianie składu serii lub kolejności eventów sprawdź i w razie potrzeby popraw `before` oraz kolejność serii o tej samej pozycji: generator nie wylicza tych pozycji ponownie z dat.
+
 ```sh
 php generator/cli.php gallery-series 2026 quickmeet
 php generator/cli.php prepare-event-photo 2026 GCBGTM8 gallery ID_Z_MANIFESTU
