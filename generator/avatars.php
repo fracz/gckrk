@@ -36,10 +36,10 @@ function downloadAvatar(string $url): ?string {
     return null;
 }
 
-function refreshAvatars(string $year, string $config): void {
+function refreshAvatars(string $year, string $config, bool $memoriesOnly = false): void {
     [$dir] = edition($year);
     $people = [];
-    foreach (statisticsDefinitions($dir) as $id => $definition) {
+    foreach ($memoriesOnly ? [] : statisticsDefinitions($dir) as $id => $definition) {
         if ($definition['source']['kind'] !== 'project-gc-top-finders') continue;
         $path = "$dir/snapshots/$id.json";
         if (!is_file($path)) {
@@ -55,7 +55,10 @@ function refreshAvatars(string $year, string $config): void {
             $people[$row['id']] = $row['name'];
         }
     }
-    if (!$people) fail('Brak osób w zapisanych rankingach');
+    foreach (memorySnapshot($dir) as $memory) {
+        $people['memory-' . hash('sha256', $memory['nickname'])] = $memory['nickname'];
+    }
+    if (!$people) fail('Brak osób w zapisanych rankingach i wspomnieniach');
     $pdo = db($config);
     $urls = [];
     try {
@@ -67,6 +70,13 @@ function refreshAvatars(string $year, string $config): void {
         }
         $pdo->rollBack();
     } catch (Throwable $e) { fail('Nie udało się odczytać avatarów z GeoPulse'); }
+    $legacy = require dirname(ROOT) . '/user_avatars.php';
+    if (!is_array($legacy)) fail('Niepoprawny archiwalny spis avatarów');
+    foreach ($people as $id => $name) {
+        if (is_string($id) && str_starts_with($id, 'memory-') && !isset($urls[$id]) && is_string($legacy[$name] ?? null)) {
+            $urls[$id] = $legacy[$name];
+        }
+    }
     $avatarDir = "$dir/media/avatars";
     if (!is_dir($avatarDir) && !mkdir($avatarDir, 0775, true) && !is_dir($avatarDir)) fail('Nie można utworzyć katalogu avatarów');
     $saved = 0;
@@ -98,4 +108,22 @@ function avatarHtml(string $dir, int $id): string {
     $mime = is_string($contents) ? avatarMime($contents) : null;
     if ($mime === null) fail("Niepoprawny lokalny avatar profilu $id");
     return '<span class="avatar"><img src="data:' . $mime . ';base64,' . base64_encode($contents) . '" alt=""></span>';
+}
+
+function memoryAvatarHtml(string $dir, string $nickname): string {
+    $path = "$dir/media/avatars/memory-" . hash('sha256', $nickname) . '.img';
+    if (is_file($path)) {
+        $contents = file_get_contents($path);
+        $mime = is_string($contents) ? avatarMime($contents) : null;
+        if ($mime === null) fail('Niepoprawny lokalny avatar autora wspomnienia');
+        return '<span class="avatar"><img src="data:' . $mime . ';base64,' . base64_encode($contents) . '" alt=""></span>';
+    }
+    foreach (statisticsDefinitions($dir) as $id => $definition) {
+        if ($definition['source']['kind'] !== 'project-gc-top-finders' || !is_file("$dir/snapshots/$id.json")) continue;
+        $snapshot = jsonFile("$dir/snapshots/$id.json");
+        foreach (($snapshot['rows'] ?? []) as $row) {
+            if (($row['name'] ?? null) === $nickname && is_int($row['id'] ?? null) && $row['id'] > 0) return avatarHtml($dir, $row['id']);
+        }
+    }
+    return '<span class="avatar placeholder" aria-hidden="true"></span>';
 }

@@ -4,7 +4,7 @@
 
 **Blocked by:** 01.
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] CLI odczytuje rzeczywiste zgłoszenia i oba dostępne zdjęcia z konfigurowalnego rocznego źródła, początkowo z tabeli podsumowania za 2026.
 - [ ] Odczyt pozostaje bez zapisu do bazy; snapshoty i wynik zawierają wyłącznie pola potrzebne prezentacji, bez tokenów formularzy i pustych zaproszeń.

@@ -19,6 +19,60 @@ function memorySnapshot(string $dir): array {
     return $data['memories'];
 }
 
+function prepareMemoryPhoto(string $bytes): string {
+    $info = @getimagesizefromstring($bytes);
+    if (!$info || !in_array($info['mime'] ?? '', ['image/jpeg', 'image/png', 'image/gif', 'image/webp'], true)) fail('Nieobsługiwane lub uszkodzone zdjęcie wspomnienia');
+    if (!extension_loaded('gd') || !extension_loaded('exif')) fail('Przygotowanie zdjęć wymaga rozszerzeń PHP GD i EXIF');
+    $orientation = 1;
+    if ($info['mime'] === 'image/jpeg') {
+        $stream = fopen('php://temp', 'w+b');
+        if ($stream === false) fail('Nie można odczytać orientacji zdjęcia');
+        try {
+            if (fwrite($stream, $bytes) !== strlen($bytes) || !rewind($stream)) fail('Nie można odczytać orientacji zdjęcia');
+            $exif = @exif_read_data($stream);
+            $orientation = (int)($exif['Orientation'] ?? 1);
+        } finally {
+            fclose($stream);
+        }
+    }
+    $image = @imagecreatefromstring($bytes);
+    if ($image === false) fail('Nie można zdekodować zdjęcia wspomnienia');
+    try {
+        if (in_array($orientation, [2, 4, 5, 7], true) && !imageflip($image, IMG_FLIP_HORIZONTAL)) fail('Nie można poprawić orientacji zdjęcia');
+        $angle = match ($orientation) { 3, 4 => 180, 5, 8 => 90, 6, 7 => -90, default => 0 };
+        if ($angle !== 0) {
+            $rotated = imagerotate($image, $angle, 0);
+            if ($rotated === false) fail('Nie można obrócić zdjęcia');
+            imagedestroy($image);
+            $image = $rotated;
+        }
+        $width = imagesx($image);
+        $height = imagesy($image);
+        $scale = min(1, 2000 / max($width, $height));
+        $outWidth = max(1, (int)round($width * $scale));
+        $outHeight = max(1, (int)round($height * $scale));
+        $output = imagecreatetruecolor($outWidth, $outHeight);
+        if ($output === false) fail('Nie można przygotować zdjęcia');
+        try {
+            imagefill($output, 0, 0, imagecolorallocate($output, 255, 255, 255));
+            if (!imagecopyresampled($output, $image, 0, 0, 0, 0, $outWidth, $outHeight, $width, $height)) fail('Nie można zmniejszyć zdjęcia');
+            ob_start();
+            try {
+                if (!imagejpeg($output, null, 85)) fail('Nie można zapisać zdjęcia JPEG');
+                $jpeg = ob_get_contents();
+                if (!is_string($jpeg) || $jpeg === '') fail('Nie można zapisać zdjęcia JPEG');
+            } finally {
+                ob_end_clean();
+            }
+            return $jpeg;
+        } finally {
+            imagedestroy($output);
+        }
+    } finally {
+        imagedestroy($image);
+    }
+}
+
 function refreshMemories(string $year, array $targets, string $config): void {
     [$dir] = edition($year);
     $settings = jsonFile("$dir/edition.json");
@@ -61,10 +115,8 @@ function refreshMemories(string $year, array $targets, string $config): void {
             $bytes = $row[$field];
             if ($bytes === null || $bytes === '') continue;
             if (!is_string($bytes)) fail('Niepoprawne zdjęcie w źródle wspomnień');
-            $mime = (new finfo(FILEINFO_MIME_TYPE))->buffer($bytes);
-            $ext = ['image/jpeg' => 'jpg', 'image/png' => 'png', 'image/gif' => 'gif', 'image/webp' => 'webp'][$mime] ?? null;
-            if (!$ext || @getimagesizefromstring($bytes) === false) fail('Nieobsługiwane lub uszkodzone zdjęcie wspomnienia');
-            $path = 'media/memories/' . hash('sha256', $bytes) . ".$ext";
+            $bytes = prepareMemoryPhoto($bytes);
+            $path = 'media/memories/' . hash('sha256', $bytes) . '.jpg';
             $photos[] = $path;
             $assets[$path] = $bytes;
         }
@@ -89,34 +141,36 @@ function refreshMemories(string $year, array $targets, string $config): void {
 
 function memorySlides(string $dir, array &$photos): array {
     $slides = [];
-    foreach (memorySnapshot($dir) as $entry) {
-        $nick = escape($entry['nickname']);
-        $content = $entry['text'];
-        // Keep every character, including whitespace, while splitting at readable boundaries.
-        while ($content !== '' && trim($entry['text']) !== '') {
-            if (mb_strlen($content, 'UTF-8') <= 420) {
-                $part = $content;
-            } else {
-                $head = mb_substr($content, 0, 420, 'UTF-8');
-                preg_match_all('/\s+/u', $head, $matches, PREG_OFFSET_CAPTURE);
-                $boundary = $matches[0] ? end($matches[0])[1] : 0;
-                $part = $boundary > 100 ? substr($head, 0, $boundary) : $head;
-            }
-            $content = substr($content, strlen($part));
-            if (trim($content) === '') {
-                $part .= $content;
-                $content = '';
-            }
-            $slides[] = '<section class="memory"><h2>' . $nick . '</h2><p>' . escape($part) . '</p></section>';
+    $entries = memorySnapshot($dir);
+    $settings = jsonFile("$dir/edition.json");
+    $order = strings($settings['memory_order'] ?? [], 'memory_order');
+    if (count($order) !== count(array_unique($order))) fail('Powtórzony nick w memory_order');
+    $byNick = [];
+    foreach ($entries as $entry) $byNick[$entry['nickname']] = $entry;
+    $ordered = [];
+    foreach ($order as $nickname) {
+        if (isset($byNick[$nickname])) {
+            $ordered[] = $byNick[$nickname];
+            unset($byNick[$nickname]);
         }
+    }
+    foreach ($byNick as $entry) $ordered[] = $entry;
+    foreach ($ordered as $entry) {
+        $nick = escape($entry['nickname']);
+        $text = trim($entry['text']) === '' ? '' : '<div class="memory-text' . (mb_strlen($entry['text'], 'UTF-8') < 100 ? ' short' : '') . '"><p class="fragment memory-blur">' . escape($entry['text']) . '</p></div>';
+        $images = '';
         foreach ($entry['photos'] as $path) {
             $base = realpath("$dir/media/memories");
             $image = realpath("$dir/$path");
             if (!$base || !$image || !str_starts_with($image, $base . DIRECTORY_SEPARATOR) || !is_file($image) || !is_readable($image) || hash_file('sha256', $image) !== pathinfo($path, PATHINFO_FILENAME)) fail('Brak lub uszkodzone zdjęcie wspomnienia');
             $name = 'memory-' . basename($path);
             $photos[$name] = $image;
-            $slides[] = '<section class="memory"><h2>' . $nick . '</h2><img src="media/' . $name . '" alt=""></section>';
+            $images .= '<img src="media/' . $name . '" alt="">';
         }
+        $header = '<header data-id="memory-header">' . memoryAvatarHtml($dir, $entry['nickname']) . '<h2>' . $nick . '</h2></header>';
+        $animation = $text !== '' && $images !== '' ? ' data-auto-animate data-auto-animate-id="memory-' . hash('sha256', $entry['nickname']) . '"' : '';
+        if ($text !== '') $slides[] = '<section class="memory"' . $animation . '><div class="memory-layout">' . $header . $text . '</div></section>';
+        if ($images !== '') $slides[] = '<section class="memory"' . $animation . '><div class="memory-layout">' . $header . '<div class="memory-photos only">' . $images . '</div></div></section>';
     }
     return $slides;
 }

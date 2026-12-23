@@ -1,6 +1,6 @@
 # Generator prezentacji
 
-Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL, fileinfo, mbstring, cURL i DOM. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
+Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL, fileinfo, mbstring, GD, EXIF, cURL i DOM. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
 
 ## Jedno wydarzenie
 
@@ -39,7 +39,11 @@ php generator/cli.php build 2026
 
 Pierwsze polecenie odczytuje wszystkie zgłoszenia, drugie tylko zastępuje zapisane dane wskazanych nicków (można podać kilka, wielkość liter ma znaczenie). Wyczyszczone zgłoszenie usuwa wspomnienie; nieznany nick przerywa operację. Baza jest odczytywana w transakcji tylko do odczytu, bez tokenów formularzy. Tabelę można zmienić w `edition.json` przez `memories_table`; domyślnie jest to `podsumowanie` i wybrany rok. Źródło musi mieć kolumny `username`, `description`, `photo1`, `photo2`, a zdjęcia muszą być danymi JPEG, PNG, GIF lub WebP.
 
-Snapshot `snapshots/memories.json` i zdjęcia w `media/memories/` są trwałymi danymi do wersjonowania. Poprzedni snapshot pozostaje przy błędzie; stare zdjęcia mogą zostać w katalogu, ale build publikuje tylko aktualnie wskazane. Sprawdź zgodę i metadane przed publikacją. Build i podgląd używają wyłącznie zapisanego importu; tekst jest wyświetlany bez parafrazy, a wszystkie wspomnienia występują na razie w jednym bloku. Ustalanie kolejności i podział na bloki będzie osobną funkcją.
+Snapshot `snapshots/memories.json` i zdjęcia w `media/memories/` są trwałymi danymi do wersjonowania. Poprzedni snapshot pozostaje przy błędzie; stare zdjęcia mogą zostać w katalogu, ale build publikuje tylko aktualnie wskazane. Sprawdź zgodę i metadane przed publikacją. Build i podgląd używają wyłącznie zapisanego importu; tekst jest wyświetlany bez parafrazy, a wszystkie wspomnienia występują na razie w jednym bloku. Kolejność nicków można zmieniać w tablicy `memory_order` w `edition.json`. Autorzy, których jeszcze nie ma na liście, pojawiają się po wymienionych; nicki bez aktualnego wspomnienia są pomijane. Podział na bloki będzie osobną funkcją.
+
+Podczas odświeżania zdjęcia wspomnień są zapisywane jako JPEG, z dłuższym bokiem nie większym niż 2000 px, bez powiększania mniejszych. Orientacja EXIF jest uwzględniana, przezroczystość zastępuje białe tło, a animowany GIF zostaje zamieniony na pojedynczy obraz. Dane EXIF nie są kopiowane. Wcześniej zapisane zdjęcia zmienią format i rozmiar po ponownym odświeżeniu wspomnień.
+
+Każdy autor ma slajd z avatarem i pełnym tekstem, a jeśli dodał zdjęcia — kolejny slajd z tym samym nagłówkiem i wszystkimi zdjęciami. Wspomnienie zawierające tylko zdjęcia ma jeden slajd. Tekst jest początkowo rozmyty; kolejne kliknięcie go odsłania. Rozmiar tekstu dopasowuje się do dostępnego miejsca, więc bardzo długie wypowiedzi mogą wymagać szczególnej uwagi przy przeglądzie. Po imporcie uruchom `php generator/cli.php refresh-memory-avatars 2026`, aby pobrać avatary autorów wspomnień bez odświeżania rankingów. Jeśli adresu brak w GeoPulse, używany jest dostępny wpis z archiwalnego `user_avatars.php`; archiwalny adres może być nieaktualny. Do czasu pobrania używany jest dostępny lokalnie avatar z rankingu lub neutralny symbol.
 
 ## Ranking Project-GC
 
@@ -79,7 +83,7 @@ php generator/cli.php refresh-avatars 2026
 php generator/cli.php build 2026
 ```
 
-Pierwsze polecenie odczytuje adresy avatarów osób z wyświetlanego Top w `geopulse_user` (dopasowanie po dokładnym nicku), pobiera dostępne obrazy i zapisuje je w `editions/2026/media/avatars/` według identyfikatora profilu ze snapshotu. Opcjonalny argument po roku wskazuje plik konfiguracji bazy. Dane bazy są wyłącznie odczytywane, a błędne lub brakujące zdjęcie nie usuwa poprzedniej lokalnej kopii. Pliki avatarów należy wersjonować razem z edycją. Build korzysta tylko z lokalnych kopii i umieszcza obrazy w HTML; dla brakujących pokazuje neutralny symbol.
+Pierwsze polecenie odczytuje adresy avatarów osób z wyświetlanego Top oraz autorów zapisanych wspomnień w `geopulse_user` (dopasowanie po dokładnym nicku), pobiera dostępne obrazy i zapisuje je w `editions/2026/media/avatars/` według identyfikatora profilu ze snapshotu lub skrótu nicku autora. Opcjonalny argument po roku wskazuje plik konfiguracji bazy. Dane bazy są wyłącznie odczytywane, a błędne lub brakujące zdjęcie nie usuwa poprzedniej lokalnej kopii. Pliki avatarów należy wersjonować razem z edycją. Build korzysta tylko z lokalnych kopii i umieszcza obrazy w HTML; dla brakujących pokazuje neutralny symbol.
 
 Brakujące adresy można uzupełnić osobno w GeoPulse dla istniejących użytkowników, uruchamiając w katalogu GeoPulse `php cli geopulse:fetch-user-profile-details 'NICK'`, a następnie ponowić `refresh-avatars`. To polecenie aktualizuje bazę GeoPulse i może oznaczyć autoryzację Geocaching.com jako nieważną, jeśli sesja wygasła; generator nie uruchamia go automatycznie. Sprawdź prawa do wykorzystania i publikacji avatarów.
 
