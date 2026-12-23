@@ -1,6 +1,6 @@
 # Generator prezentacji
 
-Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL, fileinfo, cURL i DOM. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
+Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL, fileinfo, mbstring, cURL i DOM. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
 
 ## Jedno wydarzenie
 
@@ -27,7 +27,19 @@ Polecenia poniżej uruchamiaj z katalogu repozytorium:
 
 Gotowy wynik to samodzielny plik `2026.html` w katalogu głównym repozytorium: zawiera lokalne zasoby i wybrane zdjęcia, więc można go otworzyć lub opublikować bez dodatkowych plików. Jest on zastępowany przy każdym poprawnym budowaniu edycji 2026. Alternatywny wynik to `generator/output/2026/current/`: otwórz `index.html` bezpośrednio lub opublikuj **zawartość** tego katalogu jako statyczną stronę. Budowanie nie łączy się z bazą ani siecią. Każdy poprawny build tworzy nową wersję i atomowo przełącza `current`; błędne dane nie zastępują poprzedniej wersji. Stare wersje i nieudane próby pozostają w ignorowanym katalogu `output/` i można je usuwać ręcznie.
 
-Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku. Nie ma jeszcze automatycznego pobierania wspomnień.
+Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku.
+
+## Wspomnienia
+
+```sh
+php generator/cli.php refresh-memories 2026
+php generator/cli.php refresh-memories 2026 'Nick jednej osoby' [--config=/ścieżka/config.php]
+php generator/cli.php build 2026
+```
+
+Pierwsze polecenie odczytuje wszystkie zgłoszenia, drugie tylko zastępuje zapisane dane wskazanych nicków (można podać kilka, wielkość liter ma znaczenie). Wyczyszczone zgłoszenie usuwa wspomnienie; nieznany nick przerywa operację. Baza jest odczytywana w transakcji tylko do odczytu, bez tokenów formularzy. Tabelę można zmienić w `edition.json` przez `memories_table`; domyślnie jest to `podsumowanie` i wybrany rok. Źródło musi mieć kolumny `username`, `description`, `photo1`, `photo2`, a zdjęcia muszą być danymi JPEG, PNG, GIF lub WebP.
+
+Snapshot `snapshots/memories.json` i zdjęcia w `media/memories/` są trwałymi danymi do wersjonowania. Poprzedni snapshot pozostaje przy błędzie; stare zdjęcia mogą zostać w katalogu, ale build publikuje tylko aktualnie wskazane. Sprawdź zgodę i metadane przed publikacją. Build i podgląd używają wyłącznie zapisanego importu; tekst jest wyświetlany bez parafrazy, a wszystkie wspomnienia występują na razie w jednym bloku. Ustalanie kolejności i podział na bloki będzie osobną funkcją.
 
 ## Ranking Project-GC
 
