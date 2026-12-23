@@ -117,6 +117,20 @@ Otwórz `generator/cache/galleries/2026/GCB2GBZ/index.html` w przeglądarce. `ma
 
 Cache nie jest wersjonowany ani publikowany, a polecenie nie zmienia konfiguracji eventu i nie wybiera zdjęć do prezentacji. Pobierana jest dostępna większa wersja bez sufiksu miniatury; przy pierwszym ponowieniu starszy cache z pomniejszonymi obrazami zostanie odświeżony. Nie zmienia to już przygotowanych kopii w edycji: ich wymiana wymaga ponownego przygotowania i jawnej edycji JSON. Przed wykorzystaniem zdjęć sprawdź prawa, zgodę na publikację i metadane; wybrane materiały należy zapisać osobno jako trwałe zasoby.
 
+## Serie eventów
+
+`editions/2026/series.json` zawiera jawne listy kodów `members`, tytuły, wyświetlane daty, organizatorów, opisy i punkty. Każdy kod musi występować w zachowanym `snapshots/series-events.json`; powtórzenie kodu w tej samej lub innej serii jest błędem. Członkowie serii nie są dodatkowo wyświetlani jako osobne eventy, nawet jeśli pozostają na liście `events`. Jawne ustawienie `"show_members": true` przywraca te osobne slajdy. `before` wskazuje kod eventu z tej listy, przed którym pojawia się seria; `null` umieszcza ją na końcu eventów. Serie wskazujące ten sam kod zachowują kolejność w pliku JSON. Zmiana składu lub pozycji wymaga jawnej edycji konfiguracji.
+
+```sh
+php generator/cli.php gallery-series 2026 quickmeet
+php generator/cli.php prepare-event-photo 2026 GCBGTM8 gallery ID_Z_MANIFESTU
+php generator/cli.php build 2026
+```
+
+`gallery-series` zbiera galerie wszystkich wskazanych członków, ponownie wykorzystuje lokalne pliki i zgłasza błędy poszczególnych eventów. Nie zmienia składu ani wyboru zdjęć. W `series.json` pola `cover` i `photo_sequence` działają jak dla pojedynczego eventu; mogą łączyć przygotowane zdjęcia różnych członków i własne pliki. Ich identyfikatory, źródła i dostępne autorstwo pozostają w obiektach zdjęć. Bez okładki seria jest pokazywana tekstowo; sekwencja wymaga okładki. Wybór zdjęć i opis są trwałe i nie zmieniają się przy pobieraniu galerii.
+
+Podawaj liczby wraz z ich znaczeniem i zakresem źródła w opisie lub punktach; liczba niepełnych logów nie jest pełną frekwencją. Konfiguracja 2026 zawiera robocowe opisy i wybór zdjęć do redakcyjnej weryfikacji. Galeria źródłowa może nie podawać autorów; przed publikacją sprawdź prawa i zgody.
+
 ### Selekcja zdjęć z agentem
 
 1. Otwórz przegląd galerii lub poproś agenta o obejrzenie zdjęć w `cache/galleries/ROK/KOD/`; identyfikatory znajdują się w przeglądzie i `manifest.json`. Własne pliki można obejrzeć bezpośrednio. Agent proponuje różnorodną historię: ludzi, aktywność, miejsce i detal, uwzględnia jakość i unika identycznych lub podobnych kadrów. Nie identyfikuje osób. Organizator decyduje o wyborze, prawach i zgodach.

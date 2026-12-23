@@ -41,7 +41,7 @@ function galleryDocument(string $html): DOMDocument {
     return $doc;
 }
 
-function gallerySession(string $config, string $gc): string {
+function gallerySessions(string $config, string $gc): array {
     $pdo = db($config);
     try {
         $query = $pdo->prepare('SELECT cache_type FROM geopulse_cache WHERE gccode = ?');
@@ -53,10 +53,12 @@ function gallerySession(string $config, string $gc): string {
         fail('Nie można odczytać sesji GeoPulse; sprawdź uprawnienia bazy');
     }
     if ($type === false || !in_array((int)$type, [6, 13, 453, 3653, 1304], true)) fail("Nie znaleziono eventu $gc w bazie");
+    $sessions = [];
     foreach (['gspkauth_geopulse', 'gspkauth'] as $name) {
-        if (!empty($rows[$name . '_ok']) && !empty($rows[$name]) && !preg_match('/[\r\n;]/', $rows[$name])) return $rows[$name];
+        if (!empty($rows[$name . '_ok']) && !empty($rows[$name]) && !preg_match('/[\r\n;]/', $rows[$name])) $sessions[] = $rows[$name];
     }
-    fail('Brak aktywnej sesji Geocaching.com w GeoPulse; odśwież ją dostępnym tam sposobem');
+    if (!$sessions) fail('Brak aktywnej sesji Geocaching.com w GeoPulse; odśwież ją dostępnym tam sposobem');
+    return array_values(array_unique($sessions));
 }
 
 function gallerySave(string $dir, array $items, string $gc, bool $complete, string $message): void {
@@ -90,9 +92,15 @@ function collectGallery(string $year, string $gc, string $config, ?int $limit = 
     $seen = [];
     $errors = 0;
     try {
-        $cookie = gallerySession($config, $gc);
-        $listing = galleryRequest("https://www.geocaching.com/geocache/$gc", $cookie);
-        if (!str_contains($listing, '"isAuthenticated": true')) fail('Sesja Geocaching.com wygasła lub format odpowiedzi się zmienił');
+        $listing = '';
+        foreach (gallerySessions($config, $gc) as $candidate) {
+            $listing = galleryRequest("https://www.geocaching.com/geocache/$gc", $candidate);
+            if (str_contains($listing, '"isAuthenticated": true')) {
+                $cookie = $candidate;
+                break;
+            }
+        }
+        if (!isset($cookie)) fail('Sesja Geocaching.com wygasła lub format odpowiedzi się zmienił');
         if (!preg_match('~gallery\\.aspx\\?guid=([0-9a-f-]{36})~i', $listing, $match)) fail('Nie znaleziono odnośnika do galerii wybranego eventu');
         $url = 'https://www.geocaching.com/seek/gallery.aspx?guid=' . strtolower($match[1]);
         $html = galleryRequest($url, $cookie);

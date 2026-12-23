@@ -5,7 +5,14 @@ declare(strict_types=1);
 function prepareEventPhoto(string $year, string $gc, string $input, bool $local): void {
     [$dir] = edition($year);
     $gc = code($gc);
-    if (!is_file("$dir/events/$gc.json")) fail("Brak konfiguracji eventu $gc");
+    if (!is_file("$dir/events/$gc.json")) {
+        [, $events] = edition($year);
+        $found = false;
+        foreach (seriesDefinitions($dir, $events) as $series) {
+            if (in_array($gc, $series['members'], true)) $found = true;
+        }
+        if (!$found) fail("Brak konfiguracji eventu lub członkostwa w serii: $gc");
+    }
     $metadata = [];
     if ($local) {
         $source = $input;

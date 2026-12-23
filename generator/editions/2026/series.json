@@ -1,0 +1,594 @@
+{
+  "szopka": {
+    "title": "Ale Szopka",
+    "date_label": "styczeń i grudzień 2026",
+    "organizers": [
+      "Piętaszek",
+      "pocztapp"
+    ],
+    "description": "Spotkania wokół krakowskich szopek, obejmujące finał sezonu 2025/2026 oraz początek kolejnego sezonu. Grudniowe spotkania są planowane.",
+    "points": [],
+    "members": [
+      "GCBGP4C",
+      "GCBH1FJ",
+      "GCBH1J3",
+      "GCBH1JC",
+      "GCC1AZG",
+      "GCC1CBR",
+      "GCC1FJW"
+    ],
+    "before": "GCBGFPX",
+    "cover": {
+      "path": "media/events/GCBH1FJ/55f1bc607042b6cc1c5971530ac7f819dd5386cbf523b625376b811c534edd36.jpg",
+      "id": "31690fa3-ab2b-48e4-a37f-93939d4e5474",
+      "source": "https://img.geocaching.com/cache/log/large/31690fa3-ab2b-48e4-a37f-93939d4e5474.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=b691e5d0-b797-49a6-9990-63878e15d44a",
+      "description": "Szopka - krakowska czy wielicka?",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBH1FJ/999a38391605f1c1749b3621b223611ddb3d2310a1693adae09ce2c1f447549e.jpg",
+          "id": "2d847c41-a6d2-4ed1-a354-255c9892cb54",
+          "source": "https://img.geocaching.com/cache/log/large/2d847c41-a6d2-4ed1-a354-255c9892cb54.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=b691e5d0-b797-49a6-9990-63878e15d44a",
+          "description": "Eventowy krąg"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBH1JC/233241c5a1bfc3b74edc5caa7a5933d5a9277d5ab07881a607b734b7acb88801.jpg",
+          "id": "5fa7f074-ab72-4b24-b189-66a8bf3a70d9",
+          "source": "https://img.geocaching.com/cache/log/large/5fa7f074-ab72-4b24-b189-66a8bf3a70d9.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=b24e0caa-3896-470c-baef-9e0cb483d1aa",
+          "description": "Logbook / Majki_Obbi"
+        }
+      ]
+    ]
+  },
+  "quickmeet": {
+    "title": "QuickMeetGC",
+    "date_label": "styczeń–grudzień 2026",
+    "organizers": [
+      "Sandra_Piotr_BUKOWNO"
+    ],
+    "description": "Trzydzieści krótkich spotkań organizowanych w różnych miejscach, także poza Małopolską. Spotkania #29 i #30 są planowane.",
+    "points": [],
+    "members": [
+      "GCBGTM8",
+      "GCBGTMA",
+      "GCBGTMJ",
+      "GCBGVY5",
+      "GCBGVY8",
+      "GCBGVY6",
+      "GCBJFEZ",
+      "GCBJFDN",
+      "GCBKHPV",
+      "GCBKHPW",
+      "GCBKHPZ",
+      "GCBKHQ1",
+      "GCBNAMZ",
+      "GCBN3AJ",
+      "GCBQKNF",
+      "GCBRHVT",
+      "GCBV2Z1",
+      "GCBV2YE",
+      "GCBV2XQ",
+      "GCBV2XM",
+      "GCBV2XP",
+      "GCBV2XT",
+      "GCBV2YB",
+      "GCBY4B9",
+      "GCBY4BB",
+      "GCC0JRC",
+      "GCC0JR2",
+      "GCC0JRD",
+      "GCC1DGG",
+      "GCC0JR9"
+    ],
+    "before": "GCBGQT5",
+    "cover": {
+      "path": "media/events/GCBGTM8/99282901473f14cd82b514748b3469af92d208325a0ee3182627049d3cfc8148.jpg",
+      "id": "ddf33c14-b072-4dec-ad68-3bc48ad26e85",
+      "source": "https://img.geocaching.com/cache/log/large/ddf33c14-b072-4dec-ad68-3bc48ad26e85.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=e7d74686-8780-4282-a69b-213bf4de51b4",
+      "description": "Ekipa!",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBRHVT/93f527efea04421573e6461484d18d6e1474418a6c5ae487babc29cb5fc8cfca.jpg",
+          "id": "f5215006-4d7d-4b5a-a6e0-e8f2ce7086b4",
+          "source": "https://img.geocaching.com/cache/log/large/f5215006-4d7d-4b5a-a6e0-e8f2ce7086b4.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=9194b338-30ff-4222-bd1c-72b7620a8453",
+          "description": "Ekipa (bez fotografa :))"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBGTM8/883b70591d5d70c73c7a81d04aa20e2b289a121643f4be9245bb8e23092d89ed.jpg",
+          "id": "59884e44-d284-4234-94de-0b3c6c6eb373",
+          "source": "https://img.geocaching.com/cache/log/large/59884e44-d284-4234-94de-0b3c6c6eb373.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=b50bd25f-28b8-453e-8905-810b2ebda741",
+          "description": ""
+        }
+      ]
+    ]
+  },
+  "trening": {
+    "title": "Trening Keszera",
+    "date_label": "styczeń–listopad 2026",
+    "organizers": [
+      "Emson_",
+      "Fishu",
+      "kranfagel",
+      "Q_inka"
+    ],
+    "description": "Zimowe morsowania i trzeci sezon wspólnych treningów: od rozgrzewki po różnorodne dyscypliny sportowe.",
+    "points": [],
+    "members": [
+      "GCBG420",
+      "GCBHEK4",
+      "GCBQAHA",
+      "GCBQNBC",
+      "GCBEREK",
+      "GCBPARK",
+      "GCBKARA",
+      "GCBT5FF",
+      "GCBT5FM",
+      "GCBMETR",
+      "GCBHAFT",
+      "GCBVBY7",
+      "GCBMATA",
+      "GCBF0RM",
+      "GCBWZWD",
+      "GCBJ0GA",
+      "GCBX1NC",
+      "GCBXZN9",
+      "GCBXQJT",
+      "GCBXZN6",
+      "GCBMETA"
+    ],
+    "before": "GCBGQT5",
+    "cover": {
+      "path": "media/events/GCBHAFT/9b19931fabdf26e32c726ed548e61fea04b16965e7ca0f4f3773d8c411dee015.jpg",
+      "id": "1c66529a-fea1-4616-a55d-efc5c8ae9855",
+      "source": "https://img.geocaching.com/cache/log/large/1c66529a-fea1-4616-a55d-efc5c8ae9855.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=c2cca1d0-d3cf-492b-9855-92d7c93b7b8b",
+      "description": "fishu 1",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBG420/e8859f46c9254689f288896533c9baf3278cb1e3d6904fe971abc4c33a6abadf.jpg",
+          "id": "dbccac58-7a88-4bb9-adb7-7525f16ecf14",
+          "source": "https://img.geocaching.com/cache/log/large/dbccac58-7a88-4bb9-adb7-7525f16ecf14.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=bfdfa34a-c9df-41b5-bbf8-dc28d2141aa5",
+          "description": ""
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBHAFT/30c2a7d592a056821bdc1603551e281359f5e005331abd1238f091827203e35c.jpg",
+          "id": "58158f5f-b9db-41d6-a4c4-7831dd8d64e5",
+          "source": "https://img.geocaching.com/cache/log/large/58158f5f-b9db-41d6-a4c4-7831dd8d64e5.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=edeef3fa-69f7-410c-b647-e5a79b30bc26",
+          "description": "Zdjęcie 4"
+        }
+      ]
+    ]
+  },
+  "mendelejew": {
+    "title": "Śladami Mendelejewa",
+    "date_label": "styczeń–grudzień 2026",
+    "organizers": [
+      "Radek06"
+    ],
+    "description": "Podróż przez grupy układu okresowego: spotkania od litowców po gazy szlachetne, uzupełnione lantanowcami, aktynowcami i bonusem.",
+    "points": [],
+    "members": [
+      "GCBGXVY",
+      "GCBH5VW",
+      "GCBHWDZ",
+      "GCBJ98K",
+      "GCBJWBQ",
+      "GCBKKFA",
+      "GCBM982",
+      "GCBMW1J",
+      "GCBNN7R",
+      "GCBPY4D",
+      "GCBVDNF",
+      "GCBW8ED",
+      "GCBX526",
+      "GCBXC9N",
+      "GCBXCAB",
+      "GCBYPHT",
+      "GCBYPK2",
+      "GCBYPKJ",
+      "GCBZR5H",
+      "GCBZR5Q",
+      "GCC0YA6"
+    ],
+    "before": "GCBGQT5",
+    "cover": {
+      "path": "media/events/GCBVDNF/ea7a94b4210f507d0fd05776d7d08eb532d4f6f85d4baf44cd1a42178754c52b.jpg",
+      "id": "5f9ef327-d9d4-4549-95f9-cd93f609d8f2",
+      "source": "https://img.geocaching.com/cache/log/large/5f9ef327-d9d4-4549-95f9-cd93f609d8f2.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=851b7855-7127-4d9f-9ea0-fa90d082da7a",
+      "description": "Event / Majki_Obbi",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBGXVY/9475c63ab54c7d849a7519e68047b691916a76ba1f946251260ddd5954129a6f.jpg",
+          "id": "50180bbf-e4cf-4d3b-b67c-a3c78dc59617",
+          "source": "https://img.geocaching.com/cache/log/large/50180bbf-e4cf-4d3b-b67c-a3c78dc59617.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=5eb51476-84fa-4a48-8b3b-9b63356eee24",
+          "description": "fishu 4"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBGXVY/645f790488ec79ced780352ad235f50ada3e1a27c4a669575f2598c926f7f729.jpg",
+          "id": "719052d5-8185-41b1-aeef-a3b5040e8785",
+          "source": "https://img.geocaching.com/cache/log/large/719052d5-8185-41b1-aeef-a3b5040e8785.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=80e9b097-ca3f-41f0-a81c-e2e6b1a87425",
+          "description": "Zdjęcie"
+        }
+      ]
+    ]
+  },
+  "geopulse": {
+    "title": "GeoPulse – tu tętni małopolskie geożycie",
+    "date_label": "luty–grudzień 2026",
+    "organizers": [
+      "kranfagel"
+    ],
+    "description": "Regularne spotkania poświęcone GeoPulse i małopolskiemu geożyciu.",
+    "points": [],
+    "members": [
+      "GCBG00D",
+      "GCBHGE0",
+      "GCBJAJ0",
+      "GCBKGE0",
+      "GCB2345",
+      "GCBNERD",
+      "GCBRGE0",
+      "GCBVGE0",
+      "GCBTGE0",
+      "GCBWGE0",
+      "GCC0006"
+    ],
+    "before": "GCBHEED",
+    "cover": {
+      "path": "media/events/GCBG00D/190521f98040f14a2a222bb334bb09b15d54d5a3df8ebb341c5b72f95225ffef.jpg",
+      "id": "a1a88dad-5088-4961-a9f2-091dc10ccd07",
+      "source": "https://img.geocaching.com/cache/log/large/a1a88dad-5088-4961-a9f2-091dc10ccd07.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=fda16460-c0b2-4b18-a4d9-3724d6f9086a",
+      "description": "Zdjęcie",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBG00D/a8e7441e54fb142cbe244cca19f8ed52c4f830957e47ec3dc9dd0e7fa59b1ef9.jpg",
+          "id": "d037557c-c755-4c09-b0b0-29c6a30689bd",
+          "source": "https://img.geocaching.com/cache/log/large/d037557c-c755-4c09-b0b0-29c6a30689bd.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=40e7fded-5003-4932-bccb-a0793d425a24",
+          "description": "Image 1"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBNERD/1818f626a059a628f88d4b7019f212580eaa3d982b4f49713bef595140e8c81b.jpg",
+          "id": "56fe571a-832c-495f-9c3e-d019dc85e1dc",
+          "source": "https://img.geocaching.com/cache/log/large/56fe571a-832c-495f-9c3e-d019dc85e1dc.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=50635bb0-8a20-4a86-8dee-b6d16fe96107",
+          "description": "Image"
+        }
+      ]
+    ]
+  },
+  "geoswiat": {
+    "title": "Chodź, posprzątaj mój GeoŚwiat",
+    "date_label": "marzec–maj 2026",
+    "organizers": [
+      "1990ds",
+      "kranfagel",
+      "Quard32",
+      "udar2",
+      "holdasy",
+      "Q_inka",
+      "daksya",
+      "najlepsi<3",
+      "EkaSyr_Mantis",
+      "Radek06"
+    ],
+    "description": "Wspólne sprzątanie kolejnych miejsc w Krakowie i okolicach, organizowane przez różne osoby ze społeczności.",
+    "points": [],
+    "members": [
+      "GCBKHBA",
+      "GCBGNAT",
+      "GCBM2FW",
+      "GCBM1JP",
+      "GCBMXMY",
+      "GCBN60Q",
+      "GCBNBY3",
+      "GCBNZ9W",
+      "GCBNWPW",
+      "GCBPY3F"
+    ],
+    "before": "GCBJ28N",
+    "cover": {
+      "path": "media/events/GCBKHBA/7558ea9f43c4bc75641c859610ace6a77e2a166971d79d4ff43e1d96b6e7ae7b.jpg",
+      "id": "8cd30ece-cb8b-4d64-b3cd-46be7457ee83",
+      "source": "https://img.geocaching.com/cache/log/large/8cd30ece-cb8b-4d64-b3cd-46be7457ee83.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=e76e7ecf-f726-4559-baf7-a56c6563007b",
+      "description": "Image 2",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBN60Q/3da5a7598c12614b5d557be47a2e791ed2d6b851c295a4258f595c32967aaeb0.jpg",
+          "id": "73c7bc86-06e2-43c7-a026-9f097447bcce",
+          "source": "https://img.geocaching.com/cache/log/large/73c7bc86-06e2-43c7-a026-9f097447bcce.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=09d67ee6-4873-49bf-9339-7a792d00f312",
+          "description": "Event / Majki_Obbi"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBKHBA/d3131e91232a10223d5a59dea42eadcb5ca0d3a86b45131aa3416c67cd7938bf.jpg",
+          "id": "c31099ab-3779-4877-ba77-55e438e1de41",
+          "source": "https://img.geocaching.com/cache/log/large/c31099ab-3779-4877-ba77-55e438e1de41.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=d22cea91-fdf7-4f6c-bf3d-e2226b8371da",
+          "description": "Zdjęcie 1"
+        }
+      ]
+    ]
+  },
+  "tarnow": {
+    "title": "Święto Tarnowskiej Turystyki 2026",
+    "date_label": "17–19 kwietnia 2026",
+    "organizers": [
+      "Emson_",
+      "xMt"
+    ],
+    "description": "Weekend spotkań w ramach Święta Tarnowskiej Turystyki: od powitania po pożegnanie, z wyprawami i wspólnym sprzątaniem.",
+    "points": [],
+    "members": [
+      "GCBJWXR",
+      "GCBK88M",
+      "GCBHER0",
+      "GCBK2FZ",
+      "GCBCYDR",
+      "GCBJWZ7"
+    ],
+    "before": "GCBCYDR",
+    "cover": {
+      "path": "media/events/GCBCYDR/96cd4b342589ff94f1927aadeda4eee6d2be26ea66db0c695113619516139210.jpg",
+      "id": "006a0db9-1e94-4368-a07e-73a15cf0dced",
+      "source": "https://img.geocaching.com/cache/log/large/006a0db9-1e94-4368-a07e-73a15cf0dced.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=c51275b9-65ae-4b22-bee8-e7b9c4ee4f4e",
+      "description": "Event / Majki_Obbi",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBJWXR/06855fa4cea7b7bfac5caeaea49566213b0d64c4a853dbd8c9836a5393cc55b2.jpg",
+          "id": "34477b22-1f46-4d99-ba6a-9b681cd4107b",
+          "source": "https://img.geocaching.com/cache/log/large/34477b22-1f46-4d99-ba6a-9b681cd4107b.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=14818e42-e560-4495-bda5-cf71cbaf7c84",
+          "description": "fishu 1"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBCYDR/ff4935f67b51b786388e1ffcc2abf9c7bcdc3582b49523ec269914a0176d4716.jpg",
+          "id": "2c94f496-0048-43cb-bc19-042b4cff2119",
+          "source": "https://img.geocaching.com/cache/log/large/2c94f496-0048-43cb-bc19-042b4cff2119.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=9e5c88ce-1d72-4e6f-9570-b1102234a09f",
+          "description": "widać tatry?"
+        }
+      ]
+    ]
+  },
+  "holoskawina": {
+    "title": "Spotkania holoskawina",
+    "date_label": "lipiec–sierpień 2026",
+    "organizers": [
+      "holoskawina"
+    ],
+    "description": "Trzy spotkania nazwane dniami lipca. W przypadku „3 lipca” data w źródle to 3 sierpnia; wymaga to sprawdzenia.",
+    "points": [],
+    "members": [
+      "GCBRP5H",
+      "GCBRRN5",
+      "GCBRP4R"
+    ],
+    "before": "GCBRYM0",
+    "cover": {
+      "path": "media/events/GCBRRN5/a2e185dabff50f5d92485c28abe3a458217f6cabde6e2b8ee0d8db7b6f377c5e.jpg",
+      "id": "6173b889-f2a2-4c59-aa5f-474d8d99deb1",
+      "source": "https://img.geocaching.com/cache/log/large/6173b889-f2a2-4c59-aa5f-474d8d99deb1.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=ab9d914d-d6ab-4617-879d-2b4419d90261",
+      "description": "",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBRP5H/121f95fbb4b7b7795e1306211cd4439cb031a437e64eb4ef97033cce85238aa6.jpg",
+          "id": "4548f114-a234-4397-8e83-05103b9f1a07",
+          "source": "https://img.geocaching.com/cache/log/large/4548f114-a234-4397-8e83-05103b9f1a07.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=b1a97d60-84cd-4e72-893c-caff8b3cfd69",
+          "description": "Zdjęcie"
+        }
+      ]
+    ]
+  },
+  "log-roll": {
+    "title": "Log & Roll 2026",
+    "date_label": "14–15 sierpnia 2026",
+    "organizers": [
+      "kranfagel",
+      "marcin3243",
+      "Emson_",
+      "kingagren22",
+      "leneia"
+    ],
+    "description": "Wspólny weekend Log & Roll: event główny oraz cykl różnorodnych spotkań towarzyszących.",
+    "points": [],
+    "members": [
+      "GCBGRAM",
+      "GCBTXN3",
+      "GCBTXKB",
+      "GCBTY0R",
+      "GCBJEEP",
+      "GCBTXNR",
+      "GCBTXKM",
+      "GCBTZ69",
+      "GCBJEDZ",
+      "GCBTXPR",
+      "GCBTXKQ",
+      "GCBTZ6R",
+      "GCBHHHH",
+      "GCBJEMY",
+      "GCBTXQZ",
+      "GCBTXKT",
+      "GCBGARY",
+      "GCBRYTM",
+      "GCBTY09",
+      "GCBRYZA",
+      "GCBTXM0",
+      "GCBTZ7N",
+      "GCBKAWY",
+      "GCBRAW0"
+    ],
+    "before": "GCBV89N",
+    "cover": {
+      "path": "media/events/GCBHHHH/b5e1fe4b1fb17bad5971705ec3f1f7f1ca9a9c140f51c19e56a29cc04c8a6dbb.jpg",
+      "id": "ad314433-f55e-45a0-b5bd-8a697d18636e",
+      "source": "https://img.geocaching.com/cache/log/large/ad314433-f55e-45a0-b5bd-8a697d18636e.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=eae387b3-1b04-4e6e-bbf7-416bb87cadf6",
+      "description": "",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBGRAM/0ce35b430928261f19971cf62a6d79a3eae7ebf3992e4b7a538edeab1e448b0c.jpg",
+          "id": "62132512-2279-48ba-9121-db624a8ab574",
+          "source": "https://img.geocaching.com/cache/log/large/62132512-2279-48ba-9121-db624a8ab574.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=5f583c1a-fa64-4f77-b3f7-b0ad1b817b18",
+          "description": ""
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBHHHH/18141b25d0e165dc436b9dccc12fdd497058a9f4523d7529a0a29bf5f39991aa.jpg",
+          "id": "6f92f1fc-1bae-44b9-889e-a0c92c752db5",
+          "source": "https://img.geocaching.com/cache/log/large/6f92f1fc-1bae-44b9-889e-a0c92c752db5.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=988d2e29-aa2c-4e79-ad46-1797b6777c8e",
+          "description": "Zdjęcie"
+        }
+      ]
+    ]
+  },
+  "parki": {
+    "title": "Odkrywaj Krakowskie Parki",
+    "date_label": "wrzesień–grudzień 2026",
+    "organizers": [
+      "1990ds",
+      "Majki_Obbi"
+    ],
+    "description": "Spotkania w kolejnych krakowskich parkach – okazja do wspólnego odkrywania mniej i bardziej znanych miejsc.",
+    "points": [],
+    "members": [
+      "GCBVCD7",
+      "GCBXNYM",
+      "GCBYK5B",
+      "GCBZ95G",
+      "GCC0X0H"
+    ],
+    "before": "GCBWEFD",
+    "cover": {
+      "path": "media/events/GCBYK5B/586de927b14d037edcb1b6e53b2d92a2f0716c76fca2d39b970b02ca42e1270e.jpg",
+      "id": "46497bb2-1d41-409c-bcac-ea824bbffb4c",
+      "source": "https://img.geocaching.com/cache/log/large/46497bb2-1d41-409c-bcac-ea824bbffb4c.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=83822b22-61c5-4388-9f3d-a9ac0c89d2b2",
+      "description": "Event / Majki_Obbi",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBVCD7/00a05c3b4cd7a07c29363318fbfbbf5bd9052c6de43c6c7636a74f0718acb220.jpg",
+          "id": "e60e8727-00c5-4a08-81f1-48be5e2bdf1f",
+          "source": "https://img.geocaching.com/cache/log/large/e60e8727-00c5-4a08-81f1-48be5e2bdf1f.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=ce5d8c71-26b7-4c05-9ccd-8c139d7cbdf2",
+          "description": "Zdjęcie 1"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBYK5B/21d0901919659d1229a0bdcb79fd9eade5a83d64ded359d089bd5fcdb218b53a.jpg",
+          "id": "074794ef-0d74-4002-accc-3a18db43ac3e",
+          "source": "https://img.geocaching.com/cache/log/large/074794ef-0d74-4002-accc-3a18db43ac3e.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=83822b22-61c5-4388-9f3d-a9ac0c89d2b2",
+          "description": "W drodze na event / Majki_Obbi"
+        }
+      ]
+    ]
+  },
+  "kawa": {
+    "title": "Midday Coffee Express",
+    "date_label": "wrzesień–grudzień 2026",
+    "organizers": [
+      "soratte"
+    ],
+    "description": "Cztery kawowe spotkania w Krakowie, każde pod innym adresem i hasłem.",
+    "points": [],
+    "members": [
+      "GCBY2FN",
+      "GCBYND7",
+      "GCBZG6T",
+      "GCC0FPV"
+    ],
+    "before": "GCBXE28",
+    "cover": {
+      "path": "media/events/GCBZG6T/cfa4fdcc8627137f785debdf2dab657f4d82ae786b389d2ad6693da8f65c9bd2.jpg",
+      "id": "120e84a7-b487-4ddf-adcb-8aa20bf22675",
+      "source": "https://img.geocaching.com/cache/log/large/120e84a7-b487-4ddf-adcb-8aa20bf22675.jpg",
+      "log": "https://www.geocaching.com/seek/log.aspx?LUID=86960f57-9aa3-4be8-81d6-6d894f489e4f",
+      "description": "Image",
+      "fit": "cover"
+    },
+    "photo_sequence": [
+      [
+        {
+          "path": "media/events/GCBY2FN/d76ed537e5b776bd19dc954878aa7f0225605cf6c31664c4441e5d9173f0e720.jpg",
+          "id": "6e1c1f8a-4b24-4866-8cce-fa188df8dc47",
+          "source": "https://img.geocaching.com/cache/log/large/6e1c1f8a-4b24-4866-8cce-fa188df8dc47.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=62c0ac62-7fe3-4170-8e57-abcdc51271b7",
+          "description": "Logbook i preferencje kawowe ;)"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBY2FN/a3b60ddd2abea2702996faccec4a6f90b47f25a95932303cfdcd088238ff1b5e.jpg",
+          "id": "c25bb115-bcd2-4efb-9a9d-3cdcfaadd79a",
+          "source": "https://img.geocaching.com/cache/log/large/c25bb115-bcd2-4efb-9a9d-3cdcfaadd79a.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=6b6e703a-0afb-4806-8b55-bcc244ad6e05",
+          "description": "Zdjęcie"
+        }
+      ]
+    ]
+  }
+}

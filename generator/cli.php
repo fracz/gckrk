@@ -9,6 +9,7 @@ require_once ROOT . '/statistics.php';
 require_once ROOT . '/avatars.php';
 require_once ROOT . '/memories.php';
 require_once ROOT . '/event-photos.php';
+require_once ROOT . '/series.php';
 
 function fail(string $message): never {
     throw new RuntimeException($message);
@@ -221,7 +222,16 @@ function build(string $year): void {
     if (!$codes) fail('Dodaj co najmniej jeden kod do events w edition.json');
     $slides = [];
     $photos = [];
+    $series = seriesDefinitions($dir, $codes);
+    $hidden = [];
+    $before = [];
+    foreach ($series as $id => $item) {
+        if (!($item['show_members'] ?? false)) foreach ($item['members'] as $member) $hidden[$member] = true;
+        $before[$item['before'] ?? ''][] = $id;
+    }
     foreach ($codes as $gc) {
+        foreach ($before[$gc] ?? [] as $id) array_push($slides, ...seriesSlide($dir, $id, $series[$id], $photos));
+        if (isset($hidden[$gc])) continue;
         $event = jsonFile("$dir/events/$gc.json");
         if (($event['code'] ?? null) !== $gc) fail("Kod w $gc.json nie odpowiada nazwie pliku");
         $title = text($event['title'] ?? null, "$gc.title");
@@ -267,6 +277,7 @@ function build(string $year): void {
         }
         $slides[] = '<section><div class="event' . ($imageHtml === '' ? ' no-photo' : '') . '">' . $imageHtml . '<div class="copy"><p class="eyebrow">' . $eventMeta . '</p>' . $heading . '<p class="event-owners">' . $organizerHtml . '</p><p>' . nl2br(escape($description)) . '</p><ul>' . $items . '</ul></div></div></section>';
     }
+    foreach ($before[''] ?? [] as $id) array_push($slides, ...seriesSlide($dir, $id, $series[$id], $photos));
     foreach (statisticsDefinitions($dir) as $id => $definition) $slides[] = statisticSlide($dir, $id, $definition);
     array_push($slides, ...memorySlides($dir, $photos));
     $base = ROOT . "/output/$year";
@@ -313,7 +324,7 @@ function build(string $year): void {
 }
 
 function usage(): never {
-    fail("Użycie:\n  php generator/cli.php refresh-event-catalogue ROK [/ścieżka/config.php]\n  php generator/cli.php refresh-event-details ROK [/ścieżka/config.php]\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php prepare-event-photo ROK KOD_GC gallery ID\n  php generator/cli.php prepare-event-photo ROK KOD_GC local PLIK\n  php generator/cli.php refresh-event-avatars ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php refresh-memories ROK [NICK ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-statistics ROK [ID ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php refresh-memory-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
+    fail("Użycie:\n  php generator/cli.php refresh-event-catalogue ROK [/ścieżka/config.php]\n  php generator/cli.php refresh-event-details ROK [/ścieżka/config.php]\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery-series ROK ID_SERII [/ścieżka/config.php]\n  php generator/cli.php prepare-event-photo ROK KOD_GC gallery ID\n  php generator/cli.php prepare-event-photo ROK KOD_GC local PLIK\n  php generator/cli.php refresh-event-avatars ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php refresh-memories ROK [NICK ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-statistics ROK [ID ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php refresh-memory-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
 }
 
 try {
@@ -321,6 +332,7 @@ try {
     if ($command === 'refresh-event-catalogue' && ($argc === 3 || $argc === 4)) refreshEventCatalogue($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'refresh-event-details' && ($argc === 3 || $argc === 4)) refreshEventDetails($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'collect' && ($argc === 4 || $argc === 5)) collect($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    elseif ($command === 'gallery-series' && ($argc === 4 || $argc === 5)) collectSeriesGallery($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'gallery' && ($argc === 4 || $argc === 5)) {
         $option = $argv[4] ?? null;
         if ($option !== null && str_starts_with($option, '--limit=')) {
