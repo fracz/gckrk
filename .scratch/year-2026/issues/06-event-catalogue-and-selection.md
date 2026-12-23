@@ -4,7 +4,7 @@
 
 **Blocked by:** 01.
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] CLI odświeża kandydatów dla skonfigurowanego roku i Małopolski na podstawie dostępnych danych, uwzględniając właściwe typy eventów.
 - [ ] Przynależność do roku wynika z daty odbywania się eventu, nie z samej publikacji listingu. Braki dat są jawne i nie są po cichu zastępowane inną semantyką.
@@ -17,3 +17,7 @@
 - [ ] Ręcznie zademonstrowano wybór z rzeczywistego katalogu, dodanie wydarzenia spoza niego i ponowne odświeżenie po ręcznych zmianach konfiguracji.
 
 Akceptacja jest ręczna. Zestaw testów automatycznych nie jest wymagany. Opracowanie wszystkich kandydatów nie jest warunkiem ukończenia ticketu.
+
+## Comments
+
+- 2026-12-23: Organizator zaakceptował wybór 97 eventów, w tym dwóch mega spoza regionu, i zamknął zadanie. Układ miesięcy, statystyk i wspomnień pozostaje w zadaniu 13; serie w zadaniu 08. Wizualny przegląd prezentacji nie został przeprowadzony w ramach demonstracji CLI.
