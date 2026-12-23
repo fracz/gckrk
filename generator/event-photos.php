@@ -67,18 +67,20 @@ function eventPhotoHtml(string $dir, string $gc, mixed $entry, array &$photos): 
     return '<figure><img src="media/' . $name . '" alt="" style="object-fit:' . $fit . ';object-position:' . $position . '">' . $caption . '</figure>';
 }
 
-function eventPhotoSlides(string $dir, string $gc, array $event, array &$photos, string $coverCopy): array {
+function eventPhotoSlides(string $dir, string $gc, array $event, array &$photos, string $coverCopy, array $intros = []): array {
     $cover = eventPhotoHtml($dir, $gc, $event['cover'], $photos);
     $headerPosition = $event['header_position'] ?? 'top';
     if (!in_array($headerPosition, ['top', 'bottom'], true)) fail("$gc.header_position musi być top lub bottom");
     $groups = $event['photo_sequence'] ?? [];
     if (!is_array($groups) || !array_is_list($groups)) fail("$gc.photo_sequence musi być tablicą grup zdjęć");
+    $offset = count($intros);
     $sequence = '';
+    foreach ($intros as $index => $intro) $sequence .= '<div class="event-series-intro fragment" data-fragment-index="' . $index . '">' . $intro . '</div>';
     foreach ($groups as $index => $group) {
         if (!is_array($group) || !array_is_list($group) || count($group) < 1 || count($group) > 3) fail("Grupa zdjęć $gc musi zawierać od jednego do trzech zdjęć");
         $images = '';
         foreach ($group as $entry) $images .= eventPhotoHtml($dir, $gc, $entry, $photos);
-        $sequence .= '<div class="event-sequence fragment" data-fragment-index="' . $index . '">' . $images . '</div>';
+        $sequence .= '<div class="event-sequence fragment" data-fragment-index="' . ($index + $offset) . '">' . $images . '</div>';
     }
     $quotes = $event['quotes'] ?? [];
     if (!is_array($quotes) || !array_is_list($quotes)) fail("$gc.quotes musi być tablicą cytatów");
@@ -92,7 +94,7 @@ function eventPhotoSlides(string $dir, string $gc, array $event, array &$photos,
         $quoteCards[] = '<article class="event-quote-card"><blockquote>„' . nl2br(escape($body)) . '”</blockquote><a class="event-quote-author" href="' . escape($log) . '">' . memoryAvatarHtml($dir, $author) . '<span>' . escape($author) . '</span></a></article>';
     }
     foreach (array_chunk($quoteCards, 3) as $index => $cards) {
-        $sequence .= '<div class="event-quotes fragment" data-fragment-index="' . (count($groups) + $index) . '">' . implode('', $cards) . '</div>';
+        $sequence .= '<div class="event-quotes fragment" data-fragment-index="' . (count($groups) + $index + $offset) . '">' . implode('', $cards) . '</div>';
     }
     if (!preg_match('/src="(media\/[^"]+)"/', $cover, $match)) fail("Nie można przygotować okładki $gc");
     $fit = $event['cover']['fit'] ?? 'cover';

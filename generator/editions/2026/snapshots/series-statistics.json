@@ -1,0 +1,660 @@
+{
+    "szopka": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBGP4C",
+            "GCBH1FJ",
+            "GCBH1J3",
+            "GCBH1JC",
+            "GCC1AZG",
+            "GCC1CBR",
+            "GCC1FJW"
+        ],
+        "events_to_date": 4,
+        "events_later": 3,
+        "attended_logs": 73,
+        "top": [
+            {
+                "name": "Bogumilo",
+                "events": 4
+            },
+            {
+                "name": "Q_inka",
+                "events": 4
+            },
+            {
+                "name": "1990ds",
+                "events": 3
+            },
+            {
+                "name": "Dominik_112",
+                "events": 3
+            },
+            {
+                "name": "holdasy",
+                "events": 3
+            },
+            {
+                "name": "Majki_Obbi",
+                "events": 3
+            },
+            {
+                "name": "soratte",
+                "events": 3
+            },
+            {
+                "name": "Tassle_hoff",
+                "events": 3
+            }
+        ]
+    },
+    "quickmeet": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:38:54+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBGTM8",
+            "GCBGTMA",
+            "GCBGTMJ",
+            "GCBGVY5",
+            "GCBGVY8",
+            "GCBGVY6",
+            "GCBJFEZ",
+            "GCBJFDN",
+            "GCBKHPV",
+            "GCBKHPW",
+            "GCBKHPZ",
+            "GCBKHQ1",
+            "GCBNAMZ",
+            "GCBN3AJ",
+            "GCBQKNF",
+            "GCBRHVT",
+            "GCBV2Z1",
+            "GCBV2YE",
+            "GCBV2XQ",
+            "GCBV2XM",
+            "GCBV2XP",
+            "GCBV2XT",
+            "GCBV2YB",
+            "GCBY4B9",
+            "GCBY4BB",
+            "GCC0JRC",
+            "GCC0JR2",
+            "GCC0JRD",
+            "GCC1DGG",
+            "GCC0JR9"
+        ],
+        "events_to_date": 28,
+        "events_later": 2,
+        "attended_logs": 209,
+        "top": [
+            {
+                "name": "Sandra_Piotr_BUKOWNO",
+                "events": 28
+            },
+            {
+                "name": "Cysiek1991",
+                "events": 18
+            },
+            {
+                "name": "karmati",
+                "events": 16
+            },
+            {
+                "name": "WUJCIAS",
+                "events": 11
+            },
+            {
+                "name": "GhostDiamond",
+                "events": 8
+            }
+        ]
+    },
+    "trening": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBG420",
+            "GCBHEK4",
+            "GCBQAHA",
+            "GCBQNBC",
+            "GCBEREK",
+            "GCBPARK",
+            "GCBKARA",
+            "GCBT5FF",
+            "GCBT5FM",
+            "GCBMETR",
+            "GCBHAFT",
+            "GCBVBY7",
+            "GCBMATA",
+            "GCBF0RM",
+            "GCBWZWD",
+            "GCBJ0GA",
+            "GCBX1NC",
+            "GCBXZN9",
+            "GCBXQJT",
+            "GCBXZN6",
+            "GCBMETA"
+        ],
+        "events_to_date": 21,
+        "events_later": 0,
+        "attended_logs": 279,
+        "top": [
+            {
+                "name": "Q_inka",
+                "events": 18
+            },
+            {
+                "name": "Emson_",
+                "events": 17
+            },
+            {
+                "name": "holdasy",
+                "events": 17
+            },
+            {
+                "name": "Majki_Obbi",
+                "events": 17
+            },
+            {
+                "name": "Fishu",
+                "events": 15
+            }
+        ]
+    },
+    "mendelejew": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBGXVY",
+            "GCBH5VW",
+            "GCBHWDZ",
+            "GCBJ98K",
+            "GCBJWBQ",
+            "GCBKKFA",
+            "GCBM982",
+            "GCBMW1J",
+            "GCBNN7R",
+            "GCBPY4D",
+            "GCBVDNF",
+            "GCBW8ED",
+            "GCBX526",
+            "GCBXC9N",
+            "GCBXCAB",
+            "GCBYPHT",
+            "GCBYPK2",
+            "GCBYPKJ",
+            "GCBZR5H",
+            "GCBZR5Q",
+            "GCC0YA6"
+        ],
+        "events_to_date": 21,
+        "events_later": 0,
+        "attended_logs": 310,
+        "top": [
+            {
+                "name": "Radek06",
+                "events": 21
+            },
+            {
+                "name": "emode",
+                "events": 19
+            },
+            {
+                "name": "Majki_Obbi",
+                "events": 17
+            },
+            {
+                "name": "Quard32",
+                "events": 16
+            },
+            {
+                "name": "udar2",
+                "events": 16
+            }
+        ]
+    },
+    "geopulse": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBG00D",
+            "GCBHGE0",
+            "GCBJAJ0",
+            "GCBKGE0",
+            "GCB2345",
+            "GCBNERD",
+            "GCBRGE0",
+            "GCBVGE0",
+            "GCBTGE0",
+            "GCBWGE0",
+            "GCC0006"
+        ],
+        "events_to_date": 11,
+        "events_later": 0,
+        "attended_logs": 100,
+        "top": [
+            {
+                "name": "kranfagel",
+                "events": 10
+            },
+            {
+                "name": "Fishu",
+                "events": 9
+            },
+            {
+                "name": "holdasy",
+                "events": 8
+            },
+            {
+                "name": "m2mPL",
+                "events": 8
+            },
+            {
+                "name": "daksya",
+                "events": 6
+            },
+            {
+                "name": "Q_inka",
+                "events": 6
+            },
+            {
+                "name": "soratte",
+                "events": 6
+            }
+        ]
+    },
+    "geoswiat": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBKHBA",
+            "GCBGNAT",
+            "GCBM2FW",
+            "GCBM1JP",
+            "GCBMXMY",
+            "GCBN60Q",
+            "GCBNBY3",
+            "GCBNZ9W",
+            "GCBNWPW",
+            "GCBPY3F"
+        ],
+        "events_to_date": 10,
+        "events_later": 0,
+        "attended_logs": 162,
+        "top": [
+            {
+                "name": "holdasy",
+                "events": 9
+            },
+            {
+                "name": "Emson_",
+                "events": 8
+            },
+            {
+                "name": "najlepsi<3",
+                "events": 8
+            },
+            {
+                "name": "Q_inka",
+                "events": 8
+            },
+            {
+                "name": "Fishu",
+                "events": 7
+            },
+            {
+                "name": "m2mPL",
+                "events": 7
+            }
+        ]
+    },
+    "tarnow": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBJWXR",
+            "GCBK88M",
+            "GCBHER0",
+            "GCBK2FZ",
+            "GCBCYDR",
+            "GCBJWZ7"
+        ],
+        "events_to_date": 6,
+        "events_later": 0,
+        "attended_logs": 188,
+        "top": [
+            {
+                "name": "Emson_",
+                "events": 6
+            },
+            {
+                "name": "Fishu",
+                "events": 6
+            },
+            {
+                "name": "m2mPL",
+                "events": 6
+            },
+            {
+                "name": "Majki_Obbi",
+                "events": 6
+            },
+            {
+                "name": "masaj",
+                "events": 6
+            },
+            {
+                "name": "Q_inka",
+                "events": 6
+            }
+        ]
+    },
+    "holoskawina": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBRP5H",
+            "GCBRRN5",
+            "GCBRP4R"
+        ],
+        "events_to_date": 3,
+        "events_later": 0,
+        "attended_logs": 21,
+        "top": [
+            {
+                "name": "holoskawina",
+                "events": 2
+            },
+            {
+                "name": "kluczdoskarbu",
+                "events": 2
+            },
+            {
+                "name": "najlepsi<3",
+                "events": 2
+            },
+            {
+                "name": "cygan76",
+                "events": 1
+            },
+            {
+                "name": "dadoskawina",
+                "events": 1
+            },
+            {
+                "name": "GlobetrotterJoanna",
+                "events": 1
+            },
+            {
+                "name": "Kaj15",
+                "events": 1
+            },
+            {
+                "name": "MarcoTwente",
+                "events": 1
+            },
+            {
+                "name": "Naphilim",
+                "events": 1
+            },
+            {
+                "name": "nemrodek",
+                "events": 1
+            },
+            {
+                "name": "PL_MASA",
+                "events": 1
+            },
+            {
+                "name": "Q_inka",
+                "events": 1
+            },
+            {
+                "name": "RDip",
+                "events": 1
+            },
+            {
+                "name": "rozwadb",
+                "events": 1
+            },
+            {
+                "name": "seba54",
+                "events": 1
+            },
+            {
+                "name": "soratte",
+                "events": 1
+            },
+            {
+                "name": "stara_baba",
+                "events": 1
+            },
+            {
+                "name": "Zuśka_Kluśka",
+                "events": 1
+            }
+        ]
+    },
+    "log-roll": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBGRAM",
+            "GCBTXN3",
+            "GCBTXKB",
+            "GCBTY0R",
+            "GCBJEEP",
+            "GCBTXNR",
+            "GCBTXKM",
+            "GCBTZ69",
+            "GCBJEDZ",
+            "GCBTXPR",
+            "GCBTXKQ",
+            "GCBTZ6R",
+            "GCBHHHH",
+            "GCBJEMY",
+            "GCBTXQZ",
+            "GCBTXKT",
+            "GCBGARY",
+            "GCBRYTM",
+            "GCBTY09",
+            "GCBRYZA",
+            "GCBTXM0",
+            "GCBTZ7N",
+            "GCBKAWY",
+            "GCBRAW0"
+        ],
+        "events_to_date": 24,
+        "events_later": 0,
+        "attended_logs": 577,
+        "top": [
+            {
+                "name": "AN4RHY_REAPER",
+                "events": 24
+            },
+            {
+                "name": "Einsztein27",
+                "events": 24
+            },
+            {
+                "name": "EkaSyr_Mantis",
+                "events": 24
+            },
+            {
+                "name": "emode",
+                "events": 24
+            },
+            {
+                "name": "Emson_",
+                "events": 24
+            },
+            {
+                "name": "gryfuse",
+                "events": 24
+            },
+            {
+                "name": "karmati",
+                "events": 24
+            },
+            {
+                "name": "kranfagel",
+                "events": 24
+            },
+            {
+                "name": "marcin3243",
+                "events": 24
+            },
+            {
+                "name": "masaj",
+                "events": 24
+            },
+            {
+                "name": "Milk_Bandit",
+                "events": 24
+            },
+            {
+                "name": "Q_inka",
+                "events": 24
+            },
+            {
+                "name": "Sandra_Piotr_BUKOWNO",
+                "events": 24
+            }
+        ]
+    },
+    "parki": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBVCD7",
+            "GCBXNYM",
+            "GCBYK5B",
+            "GCBZ95G",
+            "GCC0X0H"
+        ],
+        "events_to_date": 5,
+        "events_later": 0,
+        "attended_logs": 47,
+        "top": [
+            {
+                "name": "Q_inka",
+                "events": 5
+            },
+            {
+                "name": "Majki_Obbi",
+                "events": 4
+            },
+            {
+                "name": "dadoskawina",
+                "events": 3
+            },
+            {
+                "name": "Fishu",
+                "events": 3
+            },
+            {
+                "name": "holdasy",
+                "events": 3
+            },
+            {
+                "name": "m2mPL",
+                "events": 3
+            },
+            {
+                "name": "Zuśka_Kluśka",
+                "events": 3
+            }
+        ]
+    },
+    "kawa": {
+        "as_of": "2026-12-23",
+        "fetched_at": "2026-12-23T18:36:22+01:00",
+        "source": "GeoPulse: geopulse_log (Attended), geopulse_user",
+        "members": [
+            "GCBY2FN",
+            "GCBYND7",
+            "GCBZG6T",
+            "GCC0FPV"
+        ],
+        "events_to_date": 4,
+        "events_later": 0,
+        "attended_logs": 22,
+        "top": [
+            {
+                "name": "soratte",
+                "events": 4
+            },
+            {
+                "name": "apatyt",
+                "events": 2
+            },
+            {
+                "name": "kretes",
+                "events": 2
+            },
+            {
+                "name": "Q_inka",
+                "events": 2
+            },
+            {
+                "name": "Blue Jay",
+                "events": 1
+            },
+            {
+                "name": "Bogumilo",
+                "events": 1
+            },
+            {
+                "name": "DieMakis",
+                "events": 1
+            },
+            {
+                "name": "EkaSyr_Mantis",
+                "events": 1
+            },
+            {
+                "name": "GuzikizPyzówki",
+                "events": 1
+            },
+            {
+                "name": "holdasy",
+                "events": 1
+            },
+            {
+                "name": "Iluminatornia",
+                "events": 1
+            },
+            {
+                "name": "kara-kum",
+                "events": 1
+            },
+            {
+                "name": "nemrodek",
+                "events": 1
+            },
+            {
+                "name": "Perla09",
+                "events": 1
+            },
+            {
+                "name": "Sharick :)",
+                "events": 1
+            },
+            {
+                "name": "Toffee Man",
+                "events": 1
+            }
+        ]
+    }
+}

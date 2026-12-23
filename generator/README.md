@@ -123,6 +123,15 @@ Cache nie jest wersjonowany ani publikowany, a polecenie nie zmienia konfiguracj
 
 W edycji 2026 serie wielomiesięczne rozłożono w miesiącach z mniejszą liczbą innych eventów. Po zmianie składu serii lub kolejności eventów sprawdź i w razie potrzeby popraw `before` oraz kolejność serii o tej samej pozycji: generator nie wylicza tych pozycji ponownie z dat.
 
+Po okładce, a przed zdjęciami i cytatami, wyświetlane są pełna lista eventów i statystyki. Lista zawiera kod GC, nazwę i datę z zapisanego snapshotu (data przeliczona na czas warszawski). Przy mniej niż 10 eventach ma jedną kolumnę, a przy większej liczbie dwie. W długich seriach tekst jest odpowiednio mniejszy, aby zmieściła się na jednej planszy. Opis widnieje tylko na okładce.
+
+```sh
+php generator/cli.php refresh-series-statistics 2026
+php generator/cli.php refresh-series-statistics 2026 quickmeet
+```
+
+Polecenie odczytuje GeoPulse wyłącznie w transakcji tylko do odczytu i zapisuje osobny `snapshots/series-statistics.json`, bez zmiany opisów, składu ani zdjęć. Liczba eventów obejmuje wszystkie wskazane wydarzenia, także przyszłe. Liczba logów obejmuje dostępne wpisy `Attended` z datą nie późniejszą niż dzień odświeżenia dla eventów z terminem do tego dnia; nie jest gwarancją pełnej frekwencji. Ranking pokazuje pięć pierwszych nicków wraz ze wszystkimi remisującymi na piątej pozycji, według liczby różnych eventów z takim dostępnym logiem; logi bez znanego nicku nie trafiają do rankingu. Źródło może być niepełne. Po zmianie składu serii należy odświeżyć jej statystyki przed kolejnym buildem. Błąd pobierania zachowuje poprzedni snapshot.
+
 ```sh
 php generator/cli.php gallery-series 2026 quickmeet
 php generator/cli.php prepare-event-photo 2026 GCBGTM8 gallery ID_Z_MANIFESTU
