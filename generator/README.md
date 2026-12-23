@@ -1,0 +1,30 @@
+# Generator prezentacji
+
+Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL i fileinfo. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
+
+## Jedno wydarzenie
+
+Polecenia poniżej uruchamiaj z katalogu repozytorium:
+
+1. Pobierz pierwszą wersję eventu:
+
+   ```sh
+   php generator/cli.php collect 2026 GCXXXX
+   ```
+
+   Domyślnie używany jest `config.php` z katalogu `geopulse` sąsiadującego z repozytorium. Można wskazać inny plik jako ostatni argument: `php generator/cli.php collect 2026 GCXXXX /ścieżka/do/config.php`. Plik PHP musi zwracać tablicę z kluczami `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, tak jak konfiguracja GeoPulse. Traktuj go jako zaufany kod i przechowuj poza repozytorium; użyj konta z uprawnieniami tylko do odczytu. Odczyt odbywa się w transakcji tylko do odczytu. Ponowne wywołanie nie nadpisze istniejącego JSON ani nie odświeży go z bazy.
+
+2. W `generator/editions/2026/events/GCXXXX.json` edytuj `title`, `date` (YYYY-MM-DD), `organizers`, `description` i tablicę `points`. Zdjęcie jest opcjonalne: pozostaw `photo` puste albo skopiuj własne zdjęcie do `generator/editions/2026/media/` i wpisz w `photo` np. `media/moje.jpg`. Data pochodzi z daty rozpoczęcia eventu, a jeżeli jest niedostępna, z `hidden_date`; przed publikacją należy ją sprawdzić. Zdjęcia JPEG, PNG, WebP i GIF są kopiowane bez zmian, więc przed udostępnieniem sprawdź ich prawa oraz metadane.
+3. Dodaj kod do tablicy `events` w `generator/editions/2026/edition.json`. Kolejność tablicy określa kolejność slajdów. Zapisany plik eventu sam w sobie nie dodaje slajdu.
+4. Zbuduj i otwórz prezentację:
+
+   ```sh
+   php generator/cli.php build 2026
+   php generator/cli.php preview 2026
+   ```
+
+   Podgląd jest dostępny pod `http://127.0.0.1:8080/`; opcjonalny trzeci argument zmienia port. Po edycji JSON ponownie uruchom `build` i odśwież przeglądarkę. Podgląd nie pobiera danych.
+
+Gotowy wynik to samodzielny plik `2026.html` w katalogu głównym repozytorium: zawiera lokalne zasoby i wybrane zdjęcia, więc można go otworzyć lub opublikować bez dodatkowych plików. Jest on zastępowany przy każdym poprawnym budowaniu edycji 2026. Alternatywny wynik to `generator/output/2026/current/`: otwórz `index.html` bezpośrednio lub opublikuj **zawartość** tego katalogu jako statyczną stronę. Budowanie nie łączy się z bazą ani siecią. Każdy poprawny build tworzy nową wersję i atomowo przełącza `current`; błędne dane nie zastępują poprzedniej wersji. Stare wersje i nieudane próby pozostają w ignorowanym katalogu `output/` i można je usuwać ręcznie.
+
+Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku. W tym wycinku nie ma automatycznego pobierania galerii, statystyk ani wspomnień.

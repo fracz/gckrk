@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately).
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] Publiczna operacja CLI odczytuje wskazany kod GC z dostępnego źródła i zapisuje lokalne dane wystarczające do późniejszego budowania bez dostępu do bazy.
 - [ ] Połączenie wykorzystuje sposób konfiguracji znany z GeoPulse, ale generator ma własne zależności i nie uruchamia aplikacji ani poleceń GeoPulse. Odczyt nie zmienia danych ani stanu uwierzytelnienia w bazie.

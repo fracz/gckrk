@@ -1,0 +1,195 @@
+#!/usr/bin/env php
+<?php
+declare(strict_types=1);
+
+const ROOT = __DIR__;
+
+function fail(string $message): never {
+    throw new RuntimeException($message);
+}
+
+function jsonFile(string $path): array {
+    if (!is_file($path) || !is_readable($path)) fail("Nie można odczytać: $path");
+    try {
+        $data = json_decode(file_get_contents($path), true, 512, JSON_THROW_ON_ERROR);
+    } catch (JsonException $e) {
+        fail("Niepoprawny JSON w $path: " . $e->getMessage());
+    }
+    if (!is_array($data) || array_is_list($data)) fail("Oczekiwano obiektu JSON: $path");
+    return $data;
+}
+
+function text(mixed $value, string $field, bool $required = true): string {
+    if (!is_string($value) || ($required && trim($value) === '')) fail("Niepoprawne pole: $field");
+    return $value;
+}
+
+function strings(mixed $value, string $field): array {
+    if (!is_array($value) || !array_is_list($value)) fail("Pole $field musi być tablicą tekstów");
+    foreach ($value as $item) text($item, $field);
+    return $value;
+}
+
+function code(string $value): string {
+    $value = strtoupper($value);
+    if (!preg_match('/^GC[0-9A-Z]{1,8}$/D', $value)) fail("Niepoprawny kod GC: $value");
+    return $value;
+}
+
+function edition(string $year): array {
+    if (!preg_match('/^[0-9]{4}$/D', $year)) fail('Rok musi mieć cztery cyfry');
+    $dir = ROOT . "/editions/$year";
+    $config = jsonFile("$dir/edition.json");
+    if (($config['year'] ?? null) !== (int)$year) fail("Rok w $dir/edition.json nie zgadza się z wyborem");
+    $events = strings($config['events'] ?? null, 'events');
+    foreach ($events as $event) if (code($event) !== $event) fail("Kod w edition.json musi być zapisany wielkimi literami: $event");
+    if (count($events) !== count(array_unique($events))) fail('Powtórzony kod w edition.json');
+    return [$dir, $events];
+}
+
+function db(string $path): PDO {
+    if (!is_file($path) || !is_readable($path)) fail('Nie można odczytać pliku konfiguracji bazy');
+    $config = require $path;
+    if (!is_array($config)) fail('Konfiguracja bazy musi zwracać tablicę PHP');
+    foreach (['DB_HOST', 'DB_PORT', 'DB_NAME', 'DB_USER', 'DB_PASSWORD'] as $key) {
+        if (!isset($config[$key]) || !is_scalar($config[$key])) fail("Brak ustawienia $key");
+    }
+    try {
+        $pdo = new PDO(
+            "mysql:host={$config['DB_HOST']};port={$config['DB_PORT']};dbname={$config['DB_NAME']};charset=utf8mb4",
+            (string)$config['DB_USER'], (string)$config['DB_PASSWORD'],
+            [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_EMULATE_PREPARES => false]
+        );
+        $pdo->exec('SET TRANSACTION READ ONLY');
+        $pdo->beginTransaction();
+        return $pdo;
+    } catch (Throwable $e) {
+        fail('Nie udało się połączyć z bazą w trybie tylko do odczytu. Sprawdź konfigurację i dostęp.');
+    }
+}
+
+function collect(string $year, string $gc, string $config): void {
+    [$dir] = edition($year);
+    $gc = code($gc);
+    $target = "$dir/events/$gc.json";
+    if (file_exists($target)) {
+        echo "Zachowano istniejącą wersję: $target\n";
+        return;
+    }
+    $pdo = db($config);
+    try {
+        $query = $pdo->prepare('SELECT gccode, name, owner, event_start_date, hidden_date, cache_type FROM geopulse_cache WHERE gccode = ?');
+        $query->execute([$gc]);
+        $row = $query->fetch(PDO::FETCH_ASSOC);
+        $pdo->rollBack();
+    } catch (Throwable $e) {
+        fail('Nie udało się odczytać eventu z bazy. Sprawdź uprawnienia i schemat źródła.');
+    }
+    if (!$row || !in_array((int)$row['cache_type'], [6, 13, 453, 3653, 1304], true)) fail("Nie znaleziono eventu $gc w bazie");
+    $date = $row['event_start_date'] ?: $row['hidden_date'];
+    $data = [
+        'code' => $gc, 'title' => $row['name'], 'date' => $date ? substr($date, 0, 10) : '',
+        'organizers' => $row['owner'] ? [$row['owner']] : [], 'description' => '',
+        'points' => [], 'photo' => '', 'source' => "https://www.geocaching.com/geocache/$gc",
+    ];
+    if (!is_dir("$dir/events") && !mkdir("$dir/events", 0775, true)) fail('Nie można utworzyć katalogu eventów');
+    $handle = @fopen($target, 'x');
+    if (!$handle) fail("Nie można utworzyć $target (plik może już istnieć)");
+    $json = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";
+    if (fwrite($handle, $json) !== strlen($json) || !fclose($handle)) {
+        @unlink($target);
+        fail("Nie udało się zapisać $target");
+    }
+    echo "Zapisano $target. Uzupełnij treść i dodaj kod do edition.json; zdjęcie jest opcjonalne.\n";
+}
+
+function escape(string $value): string {
+    return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+
+function build(string $year): void {
+    [$dir, $codes] = edition($year);
+    if (!$codes) fail('Dodaj co najmniej jeden kod do events w edition.json');
+    $slides = [];
+    $photos = [];
+    foreach ($codes as $gc) {
+        $event = jsonFile("$dir/events/$gc.json");
+        if (($event['code'] ?? null) !== $gc) fail("Kod w $gc.json nie odpowiada nazwie pliku");
+        $title = text($event['title'] ?? null, "$gc.title");
+        $date = text($event['date'] ?? null, "$gc.date");
+        $parsed = DateTimeImmutable::createFromFormat('!Y-m-d', $date);
+        if (!$parsed || $parsed->format('Y-m-d') !== $date) fail("Data $gc musi mieć format YYYY-MM-DD");
+        $organizers = strings($event['organizers'] ?? null, "$gc.organizers");
+        $description = text($event['description'] ?? null, "$gc.description", false);
+        $points = strings($event['points'] ?? null, "$gc.points");
+        $photo = text($event['photo'] ?? '', "$gc.photo", false);
+        $imageHtml = '';
+        if ($photo !== '') {
+            $media = realpath("$dir/media");
+            $image = realpath("$dir/$photo");
+            if (!$media || !$image || !str_starts_with($image, $media . DIRECTORY_SEPARATOR) || !is_file($image) || !is_readable($image)) fail("Brak lokalnego zdjęcia $gc w katalogu media: $photo");
+            $mime = (new finfo(FILEINFO_MIME_TYPE))->file($image);
+            $extension = ['image/jpeg' => 'jpg', 'image/png' => 'png', 'image/webp' => 'webp', 'image/gif' => 'gif'][$mime] ?? null;
+            if (!$extension) fail("Nieobsługiwany format zdjęcia $gc");
+            $name = "$gc.$extension";
+            $photos[$name] = $image;
+            $imageHtml = '<img src="media/' . $name . '" alt="">';
+        }
+        $items = implode('', array_map(fn($point) => '<li>' . escape($point) . '</li>', $points));
+        $slides[] = '<section><div class="event' . ($imageHtml === '' ? ' no-photo' : '') . '">' . $imageHtml . '<div class="copy"><p class="eyebrow">' . escape($date) . ' · ' . escape($gc) . '</p><h1>' . escape($title) . '</h1><p>' . escape(implode(', ', $organizers)) . '</p><p>' . nl2br(escape($description)) . '</p><ul>' . $items . '</ul></div></div></section>';
+    }
+    $base = ROOT . "/output/$year";
+    $release = "$base/releases/" . bin2hex(random_bytes(12));
+    if (!mkdir("$release/media", 0775, true)) fail('Nie można utworzyć katalogu wyniku');
+    foreach ($photos as $name => $source) if (!copy($source, "$release/media/$name")) fail("Nie można skopiować zdjęcia $name");
+    foreach (['reveal.min.css', 'reveal.min.js'] as $asset) if (!copy(ROOT . "/vendor/reveal-6.0.2/$asset", "$release/$asset")) fail("Brak zasobu Reveal.js: $asset");
+    $html = '<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Podsumowanie ' . $year . '</title><link rel="stylesheet" href="reveal.min.css"><style>body{background:#121715;color:#fff;font-family:system-ui,sans-serif}.reveal .slides{text-align:left}.event{display:grid;grid-template-columns:55% 45%;height:650px;align-items:center}.event.no-photo{grid-template-columns:1fr}.event img{width:100%;height:650px;object-fit:cover}.copy{padding:1em}.copy h1{font-size:1.55em;line-height:1.1}.copy p,.copy li{font-size:.55em}.eyebrow{color:#e6c876;text-transform:uppercase}</style></head><body><div class="reveal"><div class="slides">' . implode("\n", $slides) . '</div></div><script src="reveal.min.js"></script><script>Reveal.initialize({hash:true});</script></body></html>';
+    if (file_put_contents("$release/index.html", $html) === false) fail('Nie można zapisać prezentacji');
+    $standaloneTemp = null;
+    if ($year === '2026') {
+        $css = file_get_contents("$release/reveal.min.css");
+        $js = file_get_contents("$release/reveal.min.js");
+        if ($css === false || $js === false) fail('Nie można odczytać zasobów Reveal.js');
+        $standalone = str_replace(
+            ['<link rel="stylesheet" href="reveal.min.css">', '<script src="reveal.min.js"></script>'],
+            ['<style>' . $css . '</style>', '<script>' . str_ireplace('</script', '<\/script', $js) . '</script>'],
+            $html
+        );
+        foreach ($photos as $name => $source) {
+            $contents = file_get_contents("$release/media/$name");
+            if ($contents === false) fail("Nie można odczytać zdjęcia $name");
+            $mime = (new finfo(FILEINFO_MIME_TYPE))->file("$release/media/$name");
+            $standalone = str_replace('src="media/' . $name . '"', 'src="data:' . $mime . ';base64,' . base64_encode($contents) . '"', $standalone);
+        }
+        $standaloneTemp = tempnam(dirname(ROOT), '.2026-');
+        if ($standaloneTemp === false || file_put_contents($standaloneTemp, $standalone) !== strlen($standalone) || !chmod($standaloneTemp, 0644)) fail('Nie można przygotować pliku 2026.html');
+    }
+    $link = "$base/.current-" . bin2hex(random_bytes(6));
+    if (!symlink('releases/' . basename($release), $link) || !rename($link, "$base/current")) fail('Nie można opublikować wyniku; poprzednia wersja została zachowana');
+    if ($standaloneTemp !== null && !rename($standaloneTemp, dirname(ROOT) . '/2026.html')) fail('Nie można zapisać pliku 2026.html');
+    if ($standaloneTemp !== null) echo "Gotowe: " . dirname(ROOT) . "/2026.html\n";
+    echo "Gotowe: $base/current/index.html\n";
+}
+
+function usage(): never {
+    fail("Użycie:\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
+}
+
+try {
+    $command = $argv[1] ?? '';
+    if ($command === 'collect' && ($argc === 4 || $argc === 5)) collect($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    elseif ($command === 'build' && $argc === 3) build($argv[2]);
+    elseif ($command === 'preview' && ($argc === 3 || $argc === 4)) {
+        edition($argv[2]);
+        $port = $argv[3] ?? '8080';
+        if (!ctype_digit($port) || (int)$port < 1 || (int)$port > 65535) fail('Niepoprawny port');
+        $dir = ROOT . "/output/{$argv[2]}/current";
+        if (!is_file("$dir/index.html")) fail('Najpierw zbuduj prezentację');
+        echo "Podgląd: http://127.0.0.1:$port/ (Ctrl+C kończy)\n";
+        passthru(escapeshellarg(PHP_BINARY) . ' -S ' . escapeshellarg("127.0.0.1:$port") . ' -t ' . escapeshellarg($dir), $status);
+        exit($status);
+    } else usage();
+} catch (Throwable $e) {
+    fwrite(STDERR, "Błąd: " . $e->getMessage() . "\n");
+    exit(1);
+}
