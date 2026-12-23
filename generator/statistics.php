@@ -299,8 +299,7 @@ function statisticSlide(string $dir, string $id, array $definition): string {
     if ($source['kind'] !== 'project-gc-area-count') $reference = escape($reference);
     $comparisonHtml = '';
     if (isset($previous)) {
-        $change = $value - $previous['value'];
-        $comparisonHtml = '<p class="comparison-detail">Poprzedni rok: <span class="comparison-result fragment custom" data-fragment-index="0">' . $previous['value'] . ' · zmiana: ' . ($change > 0 ? '+' : '') . $change . '</span></p>';
+        $comparisonHtml = '<p class="comparison-detail">Poprzedni rok</p><p class="comparison-result fragment custom" data-fragment-index="1">' . $previous['value'] . '</p>';
     }
     return '<section class="numeric"><h2>' . $title . '</h2><p class="numeric-value fragment custom" data-fragment-index="0">' . $value . '</p><p class="numeric-unit">' . escape($definition['display']['unit']) . '</p>' . $comparisonHtml . '<small class="numeric-source">' . $reference . ' · ' . escape($date) . '</small></section>';
 }
@@ -337,7 +336,7 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     foreach (array_chunk($selected, $perSlide) as $page => $chunk) {
         $range = count($selected) > $perSlide ? ' · ' . ($page * $perSlide + 1) . '–' . ($page * $perSlide + count($chunk)) : '';
         $unit = $definition['display']['unit'] !== '' ? '<p>' . escape($definition['display']['unit']) . '</p>' : '';
-        $modes = $movement ? ['plain', 'movement'] : [$previous !== null ? 'inline' : 'plain'];
+        $modes = $movement ? ($page === 0 ? ['plain', 'movement'] : ['movement']) : [$previous !== null ? 'inline' : 'plain'];
         foreach ($modes as $mode) {
             $bars = '';
             foreach ($chunk as $index => $row) {
