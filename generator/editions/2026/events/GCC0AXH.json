@@ -12,5 +12,32 @@
     "source_end_date": "2026-11-30 17:30:00",
     "source_start_date": "2026-11-30 17:00:00",
     "attended_count": 5,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Emson_",
+            "text": "Skromny, ale bardzo sympatyczny event z pięknymi widokami. Dzięki za przybliżenie historii Zakrzówka i pyszne babeczki.",
+            "log": "https://coord.info/GL1HQD7Q1"
+        },
+        {
+            "author": "IzabelaiSzymon",
+            "text": "Byliśmy, zimno było, wysłuchaliśmy ciekawej prelekcji, zjedliśmy {mniam} pyszne babeczki i wypiliśmy cieplutką herbatkę.",
+            "log": "https://coord.info/GL1HQCVF7"
+        },
+        {
+            "author": "najlepsi<3",
+            "text": "Kameralny event z fajnym, nocnym widokiem!",
+            "log": "https://coord.info/GL1HQDYT7"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC0AXH/a8c1364eeb9be051b432b038307997c4e4fc77d9ee08ff1dfdee8ad54dfd193c.jpg",
+        "id": "974435df-0020-43de-8c91-b435231b5b8b",
+        "source": "https://img.geocaching.com/cache/log/large/974435df-0020-43de-8c91-b435231b5b8b.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=4216aa8c-2d33-4634-8700-1cfaab7c9ff0",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": []
 }

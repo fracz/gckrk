@@ -12,5 +12,51 @@
     "source_end_date": "2026-11-12 17:15:00",
     "source_start_date": "2026-11-12 16:45:00",
     "attended_count": 7,
-    "mniam_count": 2
+    "mniam_count": 2,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Nie wiem, czy to najlepsze, na co mogły pójść nasze podatki, ale na pewno najzabawniejsze 😂",
+            "log": "https://coord.info/GL1HNBN6F"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Dziękuję za miłe spotkanie, Ownerowi za ciekawą opowieść o zmaganiach z Krakowskimi urzędami zakończoną happy endem, a Dominice za pyszne ciasto.",
+            "log": "https://coord.info/GL1HNBN2Z"
+        },
+        {
+            "author": "marcin3243",
+            "text": "Piękny pomysł na event, wspaniały projekt, który mogłem na bieżąco obserwować.",
+            "log": "https://coord.info/GL1HNB5K1"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBMEMY/849a00170433046421548c0151ced91f548b71ff14b801ac9be6448189475139.jpg",
+        "id": "e8adeed6-9211-42c7-87c4-d7fa3cca1278",
+        "source": "https://img.geocaching.com/cache/log/large/e8adeed6-9211-42c7-87c4-d7fa3cca1278.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=3d9b1291-7dda-4d40-b877-ffe10df45bc1",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBMEMY/3ec052ddd86edb7d98b44531412f20f09cc4820190e8ca5b91d11e57f575576c.jpg",
+                "id": "b225bad3-925e-43f1-b675-4d68a4dd9d8b",
+                "source": "https://img.geocaching.com/cache/log/large/b225bad3-925e-43f1-b675-4d68a4dd9d8b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3d9b1291-7dda-4d40-b877-ffe10df45bc1",
+                "description": "Uwaga / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBMEMY/35c72f8d018fe64d804aaf4e40124299ce867ee691ac594b5345340bcc118a70.jpg",
+                "id": "c5206ab7-bb69-4de0-8efd-4670b69c7ac1",
+                "source": "https://img.geocaching.com/cache/log/large/c5206ab7-bb69-4de0-8efd-4670b69c7ac1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3a2d361f-a0d9-4bfb-969e-8c412240ca4f",
+                "description": "Ciasto w łaty czyli krowi placek ;)"
+            }
+        ]
+    ]
 }

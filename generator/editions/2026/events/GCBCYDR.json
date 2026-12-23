@@ -12,5 +12,58 @@
     "source_end_date": "2026-04-18 16:00:00",
     "source_start_date": "2026-04-18 15:30:00",
     "attended_count": 43,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBCYDR/7427a6f1dc64d26c956015a0cf273cb0e7eead420d72320fb31afb51300174a9.jpg",
+        "id": "bd9242da-371b-4c81-a375-a1b993f9969d",
+        "source": "https://img.geocaching.com/cache/log/large/bd9242da-371b-4c81-a375-a1b993f9969d.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=7e5803ba-db30-45a9-bde6-16358f2e92fa",
+        "description": "Zdjęcie 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBCYDR/1b18a9387e209c959598798c027c2d50c7d504a0680d7ba31fa5fb1e9f9beb68.jpg",
+                "id": "9672c007-42c0-4b36-9e67-264991586cdb",
+                "source": "https://img.geocaching.com/cache/log/large/9672c007-42c0-4b36-9e67-264991586cdb.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=93f2ddda-e6f2-4da8-8fbb-462749b26e53",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBCYDR/47799f0036b71dcf153ff56004de5801f5ec7b41da85ab263fd9f6ea8dd211b3.jpg",
+                "id": "ada35023-cc82-43b6-84a3-050c9dc7a123",
+                "source": "https://img.geocaching.com/cache/log/large/ada35023-cc82-43b6-84a3-050c9dc7a123.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0e78a08c-247e-4225-9327-7c6c05b24028",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBCYDR/2e2b811e7ef31e7bc10021a1964fcc8af504d504e775695b5b43b93766950fc8.jpg",
+                "id": "9d6eb011-27fd-4752-9072-03f454592658",
+                "source": "https://img.geocaching.com/cache/log/large/9d6eb011-27fd-4752-9072-03f454592658.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0e78a08c-247e-4225-9327-7c6c05b24028",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Tup, tup, tup, noga za nogą i dotarliśmy na szczyt Brzanki!",
+            "log": "https://coord.info/GL1GCCM5X"
+        },
+        {
+            "author": "kranfagel",
+            "text": "Jeej! Dotarliśmy na samą górę :) wspaniały pomysł na zagospodarowanie popołudnia.",
+            "log": "https://coord.info/GL1GBK315"
+        },
+        {
+            "author": "legen_dary",
+            "text": "Na takie wydarzenia naprawdę chce się przyjeżdżać",
+            "log": "https://coord.info/GL1GBRW6E"
+        }
+    ]
 }

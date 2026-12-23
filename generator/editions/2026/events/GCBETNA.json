@@ -12,5 +12,58 @@
     "source_end_date": "2026-09-24 21:45:00",
     "source_start_date": "2026-09-24 21:15:00",
     "attended_count": 8,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "kranfagel",
+            "text": "Bardzo miłe wieczorne rozmowy, lubię tę nocną atmosferę centrum miasta.",
+            "log": "https://coord.info/GL1HDBRVN"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Oj, bardzo mi się nie chciało o tak późnej porze wychodzić z domu na event. Ale jakoś się zmobilizowałam i dobrze, bo wyszło z tego bardzo sympatyczne nocne spotkanie.",
+            "log": "https://coord.info/GL1HDBYQ1"
+        },
+        {
+            "author": "emode",
+            "text": "Event zdominowany przez nadchodzący event nurkowy. Niemniej jednak cieszę się, że usłyszałem statystyki kesza i zobaczyłem znajome buzie.",
+            "log": "https://coord.info/GL1HDDJH7"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBETNA/39f2c32d0a22b22ecfe67f72bbb1f71f6b6ae350183c963d34b858f2a6838cee.jpg",
+        "id": "0836bacb-7501-41d0-b39a-476f9f353e9d",
+        "source": "https://img.geocaching.com/cache/log/large/0836bacb-7501-41d0-b39a-476f9f353e9d.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=d5cf88e2-4f99-4fc6-afea-896bb97acdfd",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBETNA/cced467bbd7da58e1dea042734438f8765d8cf2124e496779ab2b7b7ef8790b4.jpg",
+                "id": "1889c646-6ec3-4193-898f-67c5fd27a341",
+                "source": "https://img.geocaching.com/cache/log/large/1889c646-6ec3-4193-898f-67c5fd27a341.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=446cf721-54e5-4970-bb12-386837337f94",
+                "description": "fishu 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBETNA/9f82792d532c7b2482f8f74300e84a6cf213d26da702f77d231214040ac597f9.jpg",
+                "id": "c3992983-73e1-43c4-ab1a-85a92cf897e6",
+                "source": "https://img.geocaching.com/cache/log/large/c3992983-73e1-43c4-ab1a-85a92cf897e6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=446cf721-54e5-4970-bb12-386837337f94",
+                "description": "fishu 1"
+            },
+            {
+                "path": "media/events/GCBETNA/8f0c45dd0420ee0a22de1fa414c79cd2ea79b22b3cd4924ba1ec8b911407ab6a.jpg",
+                "id": "f15994ed-a798-4a9d-9d03-4bd5ef6d9701",
+                "source": "https://img.geocaching.com/cache/log/large/f15994ed-a798-4a9d-9d03-4bd5ef6d9701.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=446cf721-54e5-4970-bb12-386837337f94",
+                "description": "fishu 3"
+            }
+        ]
+    ]
 }

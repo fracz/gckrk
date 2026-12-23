@@ -12,5 +12,58 @@
     "source_end_date": "2026-04-01 18:00:00",
     "source_start_date": "2026-04-01 17:30:00",
     "attended_count": 16,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBKR0K/26b93ab14f2123c15818e147bfddd67ae9659d424e77c4e5747ddae82f623344.jpg",
+        "id": "326b82ad-9b20-4b97-8677-298b0881363f",
+        "source": "https://img.geocaching.com/cache/log/large/326b82ad-9b20-4b97-8677-298b0881363f.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=11f17f85-ac76-4461-86f8-da893c6614dc",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKR0K/ff5f5cd3d7085ea514729b903469a65a5d30f2087463a693a6700b335ba2988e.jpg",
+                "id": "fc26ee00-6411-442e-b318-176f34fab540",
+                "source": "https://img.geocaching.com/cache/log/large/fc26ee00-6411-442e-b318-176f34fab540.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=68364403-0ae2-4b84-a406-c8eb8534a008",
+                "description": "Zdjęcie 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKR0K/6fbeb4419de2be71c6f00f195be87cfac4578b82f7a55b70fc15418c16d92b72.jpg",
+                "id": "5c18ef97-a067-4cd1-bb63-1f2b1ab8dc51",
+                "source": "https://img.geocaching.com/cache/log/large/5c18ef97-a067-4cd1-bb63-1f2b1ab8dc51.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=11f17f85-ac76-4461-86f8-da893c6614dc",
+                "description": "Mania / Majki_Obbi"
+            },
+            {
+                "path": "media/events/GCBKR0K/9c57c39233cfbfe5ac9b064cc36c927fb37104fc6e7c4c8101316e4133fd538b.jpg",
+                "id": "a3217897-6f03-4205-aa0f-015aa2048d23",
+                "source": "https://img.geocaching.com/cache/log/large/a3217897-6f03-4205-aa0f-015aa2048d23.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=a5741219-b3fc-423c-b9d4-4aec4e8f7e29",
+                "description": "fishu 3"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "Petki, peteczki, petunie, urocze nasze pojemniczki.",
+            "log": "https://coord.info/GL1G7QNV6"
+        },
+        {
+            "author": "daksya",
+            "text": "rozdawali osobno PETki, osobno zakrętki i tym oto sposobem zostaliśmy wzbogaceni o kilka sztuk, teraz tylko pozostaje zrobić z nich właściwy użytek.",
+            "log": "https://coord.info/GL1G7QNVQ"
+        },
+        {
+            "author": "Radek06",
+            "text": "Oczywiście że podejrzewałem blef z racji na datę, np. że dostaniemy nakrętki albo całe butelki.",
+            "log": "https://coord.info/GL1G8JZ0G"
+        }
+    ]
 }

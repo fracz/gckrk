@@ -12,5 +12,58 @@
     "source_end_date": "2026-10-02 16:00:00",
     "source_start_date": "2026-10-02 15:30:00",
     "attended_count": 4,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Miało być łapanie sygnału, a wyszło z tego sympatyczne, pieskowe spotkanko w kameralnym gronie 😊",
+            "log": "https://coord.info/GL1HEWXD9"
+        },
+        {
+            "author": "jjacek_kaczmarczyk",
+            "text": "Najważniejsze, że sygnał został złapany! Myślę, że można by nawet zmienić go na „pieskowy event” 🐶",
+            "log": "https://coord.info/GL1HFH1A8"
+        },
+        {
+            "author": "SoniaMania",
+            "text": "Byłyśmy, i złapałyśmy sygnał :)",
+            "log": "https://coord.info/GL1HEVQRW"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBXKX9/80c69ab725b0e4447da34a29b6f32504077fa9ea8310c43739b330cfa87c1753.jpg",
+        "id": "3a6fa056-6e16-4b71-bc96-e5b5ec3069b6",
+        "source": "https://img.geocaching.com/cache/log/large/3a6fa056-6e16-4b71-bc96-e5b5ec3069b6.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=1928c2dc-39c6-4d45-9c99-1e52647f80e9",
+        "description": "Piesek Manguś i Jacek",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBXKX9/132db51d90f4f3de67e4ad0f02016c5b1a8d4cbec71a25cd10b8a98dc433dbf4.jpg",
+                "id": "995846c6-74a9-42d6-871f-446e35d56fc5",
+                "source": "https://img.geocaching.com/cache/log/large/995846c6-74a9-42d6-871f-446e35d56fc5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1928c2dc-39c6-4d45-9c99-1e52647f80e9",
+                "description": "Gromadka piesków :D"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBXKX9/92bfcccf50822559b6f5797b555a2efefc8b9edb01c50c453962c55283a9faee.jpg",
+                "id": "4e16d7bc-25ca-4980-8c33-9b1db22c8340",
+                "source": "https://img.geocaching.com/cache/log/large/4e16d7bc-25ca-4980-8c33-9b1db22c8340.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1928c2dc-39c6-4d45-9c99-1e52647f80e9",
+                "description": "Antenka"
+            },
+            {
+                "path": "media/events/GCBXKX9/d62bf3c3f8ffc5d736db2b8a4f33abd8c084d5516f82612123e0d4c0d6d153df.jpg",
+                "id": "85c8441e-557d-44ed-b6be-41dc9090d768",
+                "source": "https://img.geocaching.com/cache/log/large/85c8441e-557d-44ed-b6be-41dc9090d768.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1928c2dc-39c6-4d45-9c99-1e52647f80e9",
+                "description": "Psinka Mania"
+            }
+        ]
+    ]
 }

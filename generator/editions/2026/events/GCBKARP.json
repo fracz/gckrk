@@ -12,5 +12,74 @@
     "source_end_date": "2026-09-27 13:00:00",
     "source_start_date": "2026-09-27 06:00:00",
     "attended_count": 33,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Tassle_hoff",
+            "text": "Więc pierwsze w życiu nurkowanie mam za sobą i mogę je wpisać na listę osiągnięć życiowych.",
+            "log": "https://coord.info/GL1HE0G6J"
+        },
+        {
+            "author": "Radek06",
+            "text": "Ściągnięcie tu takiej ilości profesjonalnego sprzętu i obsłużenie 16 nurkujacych nowicjuszy to logistyczny majstersztyk.",
+            "log": "https://coord.info/GL1HE2Q7A"
+        },
+        {
+            "author": "EbebPL",
+            "text": "Pod wodą widoczność też była naprawdę niczego sobie. A oprócz dopłynięcia do kesza i z powrotem była jeszcze okazja, by zejść nieco głębiej, zobaczyć i poczuć gwałtowną różnicę w temperaturze wody, poobserwować z bliska zanurzone eksponaty i nawet załapać się na zdjęcia!",
+            "log": "https://coord.info/GL1HDVMYP"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBKARP/5225effe1eef70928a32979613583ea629945e66e0c4ac4f29b80c8a71c3a75d.jpg",
+        "id": "e07b54ce-37e7-49fc-bd89-5205a16a463a",
+        "source": "https://img.geocaching.com/cache/log/large/e07b54ce-37e7-49fc-bd89-5205a16a463a.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=453cbcc1-ce1b-44ab-b148-9b6cb6586cb0",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKARP/7c8cf435d4f339ad5d6b07e2f25aad73299d09a6f7f38337f216c05343d8191a.jpg",
+                "id": "5a06d218-a6c0-4bdc-9c8b-1166dbd1a625",
+                "source": "https://img.geocaching.com/cache/log/large/5a06d218-a6c0-4bdc-9c8b-1166dbd1a625.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=553513aa-7c77-40b8-a409-d645af77aebd",
+                "description": "Zdjęcie 6"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKARP/5a6e1fc4b8c31e7b5d9f26d9bdd949d9c72dab7587807b7aa2b449db67c2e6d6.jpg",
+                "id": "642a55fa-6b16-4487-9b06-4fadebeecddc",
+                "source": "https://img.geocaching.com/cache/log/large/642a55fa-6b16-4487-9b06-4fadebeecddc.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=553513aa-7c77-40b8-a409-d645af77aebd",
+                "description": "Zdjęcie 2"
+            },
+            {
+                "path": "media/events/GCBKARP/c863127793e6e8525a7a1509ca35f6f7ff2384da76ae04c8670ef4d010a1430f.jpg",
+                "id": "de2e4423-f69b-407a-a71a-cf68e30aa752",
+                "source": "https://img.geocaching.com/cache/log/large/de2e4423-f69b-407a-a71a-cf68e30aa752.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=553513aa-7c77-40b8-a409-d645af77aebd",
+                "description": "Zdjęcie 7"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKARP/28dd479b20e41eee65ddaf614e5364e68869525a08aec5c3f50a79d5300f3ebd.jpg",
+                "id": "f44dd8b3-50ba-410e-834c-f22a59b764d2",
+                "source": "https://img.geocaching.com/cache/log/large/f44dd8b3-50ba-410e-834c-f22a59b764d2.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=a0e6df35-25fb-4aa2-a514-82eac2a1ed89",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBKARP/bf28981f80acb2fad203622bb83ce78085ad15e94ad7e6871007d546240ca8c3.jpg",
+                "id": "a015bead-348d-4043-9dc2-8491d59c8440",
+                "source": "https://img.geocaching.com/cache/log/large/a015bead-348d-4043-9dc2-8491d59c8440.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=c1ace26a-2895-430c-9503-b211ea705119",
+                "description": ""
+            }
+        ]
+    ]
 }

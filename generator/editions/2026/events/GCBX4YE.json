@@ -12,5 +12,81 @@
     "source_end_date": "2026-09-29 18:00:00",
     "source_start_date": "2026-09-29 17:00:00",
     "attended_count": 15,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Jak już chwyciłam za pędzel to świat przestał dla mnie istnieć - tak bardzo mnie to pochłonęło 😅",
+            "log": "https://coord.info/GL1HEQ3PF"
+        },
+        {
+            "author": "Dominisia_krk",
+            "text": "Propozycja do malowania pierwszej kartki to był Barbakan. Tak TEN Barbakan. Brzmi jak szaleństwo, a tu myk myk, szybki instruktarz i każdy miał już namalowany własnoręcznie ikoniczny zabytek!",
+            "log": "https://coord.info/GL1HH29YN"
+        },
+        {
+            "author": "talakato",
+            "text": "To była moja pierwsza wizyta w barze keszera i ledwo przekroczyłam próg, że nawet nie wiem, kiedy namalowane miałam 2 pocztówki.",
+            "log": "https://coord.info/GL1HEDHWC"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBX4YE/79017180ecdbfcdd503a3fb4c85b7fc0b63d88155cb474b389659c6fcc99d672.jpg",
+        "id": "2c244d6a-a453-43f3-ad61-2d4008e6b307",
+        "source": "https://img.geocaching.com/cache/log/large/2c244d6a-a453-43f3-ad61-2d4008e6b307.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=4b64b586-1198-44d3-99fc-ea6bc7f8da0b",
+        "description": "Zdjęcie 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBX4YE/3aae54f628d8233dd7288b06131afd00cc2fe01ad3aaa173fd4888ffdc66947f.jpg",
+                "id": "1df056ca-bcae-49f4-94b5-db191c1c3494",
+                "source": "https://img.geocaching.com/cache/log/large/1df056ca-bcae-49f4-94b5-db191c1c3494.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fa0280f1-21f7-4c49-a78d-92423a9c90c5",
+                "description": "fishu 5"
+            },
+            {
+                "path": "media/events/GCBX4YE/9ad3d98378bdb4e270bca1b52f7c1c736c5d8e59770046d95d6e29738f900e25.jpg",
+                "id": "35ea9edf-053b-4bbc-9b68-efae0d127c56",
+                "source": "https://img.geocaching.com/cache/log/large/35ea9edf-053b-4bbc-9b68-efae0d127c56.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fa0280f1-21f7-4c49-a78d-92423a9c90c5",
+                "description": "fishu 8"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBX4YE/e53b40507fa09d9a65a4dbc7261441120bad65e4a104fc4f350b7b2bf3056e44.jpg",
+                "id": "52f6570a-1538-47f4-84b2-145935fca5fc",
+                "source": "https://img.geocaching.com/cache/log/large/52f6570a-1538-47f4-84b2-145935fca5fc.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=6d3d8564-b078-463b-9513-09199666b111",
+                "description": "Barbakan / Majki_Obbi"
+            },
+            {
+                "path": "media/events/GCBX4YE/faba8a126eb8e0e1302b054389e7656d7a9a2b8ec0aea4093e759232d4c41e4a.jpg",
+                "id": "402a5e8b-af80-4f8a-88ce-eb73be1c5a2e",
+                "source": "https://img.geocaching.com/cache/log/large/402a5e8b-af80-4f8a-88ce-eb73be1c5a2e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7507d8b6-0567-46e6-8384-29b046f81b6c",
+                "description": "Akwarelowy gołąb (niefotogeniczny)"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBX4YE/4758d3dcb67cfb177648de9d72ed1d2a62418dd24876741e2bb9b9ee3a13ace5.jpg",
+                "id": "8d76a03d-484f-48b5-92ec-f3114195b7cc",
+                "source": "https://img.geocaching.com/cache/log/large/8d76a03d-484f-48b5-92ec-f3114195b7cc.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fa0280f1-21f7-4c49-a78d-92423a9c90c5",
+                "description": "fishu 1"
+            },
+            {
+                "path": "media/events/GCBX4YE/b45bc9a72279f8779c2ff1e25b411961f1f819694c8088d0747370d879863ef9.jpg",
+                "id": "ad6869ac-eaf3-4aba-93ca-ad91107a91a6",
+                "source": "https://img.geocaching.com/cache/log/large/ad6869ac-eaf3-4aba-93ca-ad91107a91a6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4b64b586-1198-44d3-99fc-ea6bc7f8da0b",
+                "description": "Zdjęcie 4"
+            }
+        ]
+    ]
 }

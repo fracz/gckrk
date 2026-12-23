@@ -321,7 +321,14 @@ try {
     if ($command === 'refresh-event-catalogue' && ($argc === 3 || $argc === 4)) refreshEventCatalogue($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'refresh-event-details' && ($argc === 3 || $argc === 4)) refreshEventDetails($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'collect' && ($argc === 4 || $argc === 5)) collect($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
-    elseif ($command === 'gallery' && ($argc === 4 || $argc === 5)) collectGallery($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    elseif ($command === 'gallery' && ($argc === 4 || $argc === 5)) {
+        $option = $argv[4] ?? null;
+        if ($option !== null && str_starts_with($option, '--limit=')) {
+            $value = substr($option, 8);
+            if (!preg_match('/^[1-9][0-9]{0,3}$/D', $value)) fail('Limit zdjęć musi być liczbą od 1 do 9999');
+            collectGallery($argv[2], $argv[3], dirname(ROOT, 2) . '/geopulse/config.php', (int)$value);
+        } else collectGallery($argv[2], $argv[3], $option ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    }
     elseif ($command === 'prepare-event-photo' && $argc === 6 && in_array($argv[4], ['gallery', 'local'], true)) prepareEventPhoto($argv[2], $argv[3], $argv[5], $argv[4] === 'local');
     elseif ($command === 'refresh-avatars' && ($argc === 3 || $argc === 4)) refreshAvatars($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'refresh-memory-avatars' && ($argc === 3 || $argc === 4)) refreshAvatars($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php', true);

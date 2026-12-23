@@ -12,5 +12,58 @@
     "source_end_date": "2026-09-05 13:00:00",
     "source_start_date": "2026-09-05 11:00:00",
     "attended_count": 17,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "jjacek_kaczmarczyk",
+            "text": "Jak widać na zdjęciach, śmieci niestety nie brakowało – worki szybko się zapełniały, a opony, różnego rodzaju odpady i inne „skarby” również znalazły swoje miejsce w zbiórce.",
+            "log": "https://coord.info/GL1H9N9YQ"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Super są takie akcje sprzątania, bo namacalnie wpływa się na otaczający nas teren. Oby takich akcji więcej :)",
+            "log": "https://coord.info/GL1H9T09M"
+        },
+        {
+            "author": "Dominisia_krk",
+            "text": "Śmieci więcej, niż się spodziewałam. Uzbieraliśmy sporo, ale spokojnie byłoby co robić jeszcze podczas kolejnych akcji sprzątania.",
+            "log": "https://coord.info/GL1HA5YFF"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBWGN5/4aebea9c82927d040d77aec8c2c3b6841c7a20efdd4b41f0a1541e3e81f27ed6.jpg",
+        "id": "c2c816f6-3aa9-4a82-82da-89b018adacf7",
+        "source": "https://img.geocaching.com/cache/log/large/c2c816f6-3aa9-4a82-82da-89b018adacf7.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=d810b53c-d1f3-47da-87fc-012752ced433",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBWGN5/7f5472af3bee65b99f14daaae1d9eeeca339724a601b26181494c977e3c17e3a.jpg",
+                "id": "67195d83-fcc4-476a-b6ed-160943e9b838",
+                "source": "https://img.geocaching.com/cache/log/large/67195d83-fcc4-476a-b6ed-160943e9b838.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3498a155-c4ad-4cd4-b4ec-3a385d30c2c4",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBWGN5/43b30823b9ac32fa689c9be288ef29596d9af002056688fbdc6fb827bf7c8fc5.jpg",
+                "id": "3eacc20b-07d0-4131-8102-51af11bdae0f",
+                "source": "https://img.geocaching.com/cache/log/large/3eacc20b-07d0-4131-8102-51af11bdae0f.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7dca1f3d-4d2d-4bf0-9eb6-b63c2321c154",
+                "description": "Zdjęcie"
+            },
+            {
+                "path": "media/events/GCBWGN5/5c9cb414f223ae5e9fb5bc13abe04c22cc3f53c04fe94767c4f161b6e090519e.jpg",
+                "id": "c901ef9d-95d9-4b4e-8ca0-276c8b6af9b7",
+                "source": "https://img.geocaching.com/cache/log/large/c901ef9d-95d9-4b4e-8ca0-276c8b6af9b7.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3498a155-c4ad-4cd4-b4ec-3a385d30c2c4",
+                "description": "Przedłużacz"
+            }
+        ]
+    ]
 }

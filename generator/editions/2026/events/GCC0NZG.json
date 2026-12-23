@@ -12,5 +12,58 @@
     "source_end_date": "2026-12-07 18:30:00",
     "source_start_date": "2026-12-07 18:00:00",
     "attended_count": 11,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "xMt",
+            "text": "Jak zwykle nie zabrakło świątecznej atmosfery, miłych prezentów pod choinkę, dobrego towarzystwa, jedzenia {mniam} i oczywiście przesympatycznego konkursu, a w nim cennych nagród (za które z całego serca dziękuję).",
+            "log": "https://coord.info/GL1HR24BW"
+        },
+        {
+            "author": "Abramelin",
+            "text": "Kolejne Mikołajki z Gwiazdeczką w pizzerii Desperado zrobiły się już małą tradycją.",
+            "log": "https://coord.info/GL1HRJW2Q"
+        },
+        {
+            "author": "Mikson_1112",
+            "text": "Udało się przybyć z Dębicka ekipą. Były miłe rozmowy, quiz oraz jak na Mikołajki przystało upominek 🤭",
+            "log": "https://coord.info/GL1HT9NRG"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC0NZG/212c87cad995c9b10651119327147722ab86981d7f15ededfbd05961a1dc6f80.jpg",
+        "id": "cdbcaa00-3926-4bc8-9fc9-ea2d8ef1a5b5",
+        "source": "https://img.geocaching.com/cache/log/large/cdbcaa00-3926-4bc8-9fc9-ea2d8ef1a5b5.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=10090734-3c14-4f69-8fd8-cb25e2f25431",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCC0NZG/2238cf44757f53fd1b1a6f6a694e147782d702358075ad3965bde25a83acced3.jpg",
+                "id": "08682af8-58f4-42c0-8b44-8cb3e9359c9e",
+                "source": "https://img.geocaching.com/cache/log/large/08682af8-58f4-42c0-8b44-8cb3e9359c9e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b6528afa-1a7f-4cab-ab59-278c63bc9ebb",
+                "description": "Zdjęcie 3"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC0NZG/14e4d55476ec73037fdfe12656ffe6a97c8a9de647415ead833fd694dc7506d5.jpg",
+                "id": "7f927d1a-69c9-429c-8b17-00ef7b9b7b2e",
+                "source": "https://img.geocaching.com/cache/log/large/7f927d1a-69c9-429c-8b17-00ef7b9b7b2e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1069a34d-d2df-4627-b39a-b713ea5ea72c",
+                "description": "Świętowanie na wypasie"
+            },
+            {
+                "path": "media/events/GCC0NZG/84e17cf7b428535b10cd2b9df63caff8b3958a88d8129550f8b670df03ac1b91.jpg",
+                "id": "856a1f12-7be0-4f92-9ba3-abfe4bc45e58",
+                "source": "https://img.geocaching.com/cache/log/large/856a1f12-7be0-4f92-9ba3-abfe4bc45e58.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b6528afa-1a7f-4cab-ab59-278c63bc9ebb",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ]
 }

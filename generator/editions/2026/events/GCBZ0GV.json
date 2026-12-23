@@ -12,5 +12,58 @@
     "source_end_date": "2026-12-12 18:30:00",
     "source_start_date": "2026-12-12 18:00:00",
     "attended_count": 7,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Zmierzając na kordy, już z daleka dostrzegłam kolorowe światełka, które z bliska okazały się być rozświetlonymi dekoracjami",
+            "log": "https://coord.info/GL1HRDTGZ"
+        },
+        {
+            "author": "soratte",
+            "text": "pogaduszki, światełka, szaleństwa pudla, śnieżny anturaż, ziąb przenikliwy, i oślepiające światło 150W na koniec.",
+            "log": "https://coord.info/GL1HRDZG9"
+        },
+        {
+            "author": "jjacek_kaczmarczyk",
+            "text": "✨ No to Błonia rozświetlone! ✨",
+            "log": "https://coord.info/GL1HRJTGT"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBZ0GV/050d0426f1c73c5a80e9a64f4c9bcb888c8e03ea167527c2ee004a31b8f127ff.jpg",
+        "id": "c6e3609f-8bec-45ad-9b5c-ab1cc15f6355",
+        "source": "https://img.geocaching.com/cache/log/large/c6e3609f-8bec-45ad-9b5c-ab1cc15f6355.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=1cd962ba-d947-400a-b0f8-2b61b512f184",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBZ0GV/a38fdac3742b3eedbeac2c9e051ac198aa5176b4323dcfb0d1126f01a6deb4ad.jpg",
+                "id": "7cee1e5e-1297-49bc-8771-0050c559570d",
+                "source": "https://img.geocaching.com/cache/log/large/7cee1e5e-1297-49bc-8771-0050c559570d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1cd962ba-d947-400a-b0f8-2b61b512f184",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBZ0GV/5a12e63a11bf96273156ebc97cb0245f10871cab8f1e68d3adfb05a221170524.jpg",
+                "id": "2c48b038-25d3-4c15-a47a-f175bee33fe5",
+                "source": "https://img.geocaching.com/cache/log/large/2c48b038-25d3-4c15-a47a-f175bee33fe5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=8740f262-8f0f-4202-aed9-422ec2dbc6fa",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBZ0GV/d5549c1272bb93e92b7d9f80fad2cc12e9862b819d0b80624d2be55370c1aa6e.jpg",
+                "id": "3bdad920-19c0-4bc5-90fe-cb2630a9dfa5",
+                "source": "https://img.geocaching.com/cache/log/large/3bdad920-19c0-4bc5-90fe-cb2630a9dfa5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=8740f262-8f0f-4202-aed9-422ec2dbc6fa",
+                "description": ""
+            }
+        ]
+    ]
 }

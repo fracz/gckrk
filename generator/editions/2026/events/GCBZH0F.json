@@ -12,5 +12,58 @@
     "source_end_date": "2026-12-07 17:30:00",
     "source_start_date": "2026-12-07 17:00:00",
     "attended_count": 15,
-    "mniam_count": 3
+    "mniam_count": 3,
+    "quotes": [
+        {
+            "author": "Zuśka_Kluśka",
+            "text": "Niesamowite, ile wspomnień, przygód i wspólnych kilometrów kryje się za tymi liczbami – ale najlepsze w tym wszystkim i tak są spotkania z ludźmi, którzy dzielą tę samą pasję.",
+            "log": "https://coord.info/GL1HR1NQ5"
+        },
+        {
+            "author": "Emson_",
+            "text": "Bardzo cieszę się, że przybyliście świętować moje 10000 znalezień. Mam nadzieję także, że przygotowany quiz się podobał.",
+            "log": "https://coord.info/GL1HR21W4"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Ale 10 000 jako liczba znalezionych keszy też oczywiście robi wrażenie 😊 Gratuluję okrąglutkiego osiągnięcia!",
+            "log": "https://coord.info/GL1HR21VY"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBZH0F/b0b53da4ad9ab3f89cfc25fb6aa9a9875d222a45cc89d61ceac7aa4bedde4cc4.jpg",
+        "id": "c9587b0e-55b2-4fe2-a632-4f64e030804e",
+        "source": "https://img.geocaching.com/cache/log/large/c9587b0e-55b2-4fe2-a632-4f64e030804e.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=8d36dd53-2106-40f2-b914-8704da337601",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBZH0F/af529eb7ed52e27a59313bd9327ac2b572db42ecdef46df74e5eea3bc0420dd4.jpg",
+                "id": "a01b55e2-b0ae-4724-8360-e8d561a92918",
+                "source": "https://img.geocaching.com/cache/log/large/a01b55e2-b0ae-4724-8360-e8d561a92918.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=28ea3731-13cb-4459-9ff4-a3f97e3ac649",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBZH0F/282c67adaa6042f5fafb46c6bf4c870a6b75703f329db09590c106920c593aec.jpg",
+                "id": "7c727739-9283-4fca-821d-3ae2e9fc31f1",
+                "source": "https://img.geocaching.com/cache/log/large/7c727739-9283-4fca-821d-3ae2e9fc31f1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=8301f53d-07bc-4d13-8b3d-58b1307e6873",
+                "description": "Zdjęcie"
+            },
+            {
+                "path": "media/events/GCBZH0F/842a7fb76de01b2b58b16e34aee2604d738e2dcdcf286ba3017b8c4af31faaa2.jpg",
+                "id": "c6129a59-5ba6-4a10-a351-d5acdc29a765",
+                "source": "https://img.geocaching.com/cache/log/large/c6129a59-5ba6-4a10-a351-d5acdc29a765.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d0728ad5-2046-401f-a828-a2e9540e2ffd",
+                "description": "Widok / Majki_Obbi"
+            }
+        ]
+    ]
 }

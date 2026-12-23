@@ -12,5 +12,17 @@
     "source_end_date": "2026-10-24 14:30:00",
     "source_start_date": "2026-10-24 14:00:00",
     "attended_count": 2,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "Cieszę się, że przybyłem na ten emerycki evencik 🙃 Do zobaczenia!",
+            "log": "https://coord.info/GL1HJK5DR"
+        },
+        {
+            "author": "bezsenna",
+            "text": "Bardzo dziękuję za spotkanie w emeryckim klimacie ❤️",
+            "log": "https://coord.info/GL1HJM755"
+        }
+    ]
 }

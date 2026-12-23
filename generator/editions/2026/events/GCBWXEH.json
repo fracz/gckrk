@@ -12,5 +12,58 @@
     "source_end_date": "2026-09-26 15:30:00",
     "source_start_date": "2026-09-26 14:00:00",
     "attended_count": 11,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Nie były one proste, ale okazały się bardzo ciekawe i kreatywne. Świetnie się bawiłam rozwiązując kolejne zadania, a najbardziej podobało mi się to z czeskimi słówkami.",
+            "log": "https://coord.info/GL1HDR3FM"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Ja z Silentium okazaliśmy się dream teamem, zdobywając w tym niebanalnym quizie komplet punktów ☺️",
+            "log": "https://coord.info/GL1HDPBJ9"
+        },
+        {
+            "author": "TomekS1976",
+            "text": "Bardzo podobał mi się event i pomysł na niego, ale najbardziej test, z jakim przyszło się nam zmierzyć - wymagający nie tylko wykutej na pamięć wiedzy, ale też, a może przede wszystkim, myślenia.",
+            "log": "https://coord.info/GL1HDP8M1"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBWXEH/acee3af505affefcd21516b06e83b6294afe03989da410e87acb31895dfb20d7.jpg",
+        "id": "18a4629d-0aa1-4ceb-85c8-69dab58c2f80",
+        "source": "https://img.geocaching.com/cache/log/large/18a4629d-0aa1-4ceb-85c8-69dab58c2f80.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=e155523f-de48-43e7-a716-4adaedb69f6c",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBWXEH/4b5e3958ca7308bccb44b33c9fa77a15cf97cbce8dd118b53361b14c1fccae26.jpg",
+                "id": "57c315f9-ec1e-4107-84da-0de6280556c5",
+                "source": "https://img.geocaching.com/cache/log/large/57c315f9-ec1e-4107-84da-0de6280556c5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e155523f-de48-43e7-a716-4adaedb69f6c",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBWXEH/3a5311cdeaa1f488548715dd369a87bc84ce7d1f551b24fe1d1de15ccefdf030.jpg",
+                "id": "34268e75-a023-4bbd-b19c-56696be9430f",
+                "source": "https://img.geocaching.com/cache/log/large/34268e75-a023-4bbd-b19c-56696be9430f.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=33204443-7c5f-44a1-b157-1f78294c677f",
+                "description": "Quiz / Majki_Obbi"
+            },
+            {
+                "path": "media/events/GCBWXEH/073c48f27fb85551e5114f27621bab2b219b93bf51147c00a7f13649e8460e39.jpg",
+                "id": "c8246be9-4f29-4533-b01b-d4f6f6f9c9e5",
+                "source": "https://img.geocaching.com/cache/log/large/c8246be9-4f29-4533-b01b-d4f6f6f9c9e5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e155523f-de48-43e7-a716-4adaedb69f6c",
+                "description": ""
+            }
+        ]
+    ]
 }

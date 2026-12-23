@@ -12,5 +12,74 @@
     "source_end_date": "2026-11-11 09:30:00",
     "source_start_date": "2026-11-11 08:30:00",
     "attended_count": 20,
-    "mniam_count": 3
+    "mniam_count": 3,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Uwielbiam tę 11-listopadową tradycję ze sprzątankiem w kamieniołomie Mydlniki 😁",
+            "log": "https://coord.info/GL1HN7JAH"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Choć wydawało się, że przy bliższych ścieżkach jest mniej śmieci, niż zwykle, to w głębi kamieniołomu czekało zagłębie odpadów, z których udało się jedynie część przenieść na miejsce zbiórki.",
+            "log": "https://coord.info/GL1HN74E7"
+        },
+        {
+            "author": "Emson_",
+            "text": "W Święto Niepodległości dobrze jest zrobić coś dobrego dla swojego kraju. Myślę, że jednym z przejawów patriotyzmu jest właśnie akcja sprzątania świata, a po keszersku CITO.",
+            "log": "https://coord.info/GL1HN7J9N"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBPADA/5bea8315a78999fae17467235ab5e8bc50967bd93f79df9d5dff7f8c470fa4c8.jpg",
+        "id": "20ce85f9-a84c-477f-bcf6-ed5babdca2e1",
+        "source": "https://img.geocaching.com/cache/log/large/20ce85f9-a84c-477f-bcf6-ed5babdca2e1.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=6c50e9e4-44c1-4d12-bb3e-7524fd272561",
+        "description": "Zdjęcie 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBPADA/065cf1405e794b574896fa7d3b0cc1ddc288bfe46b93cc14a55bbd64826e758e.jpg",
+                "id": "24ba7d6d-e463-40ad-ae3b-77f68c1ff23a",
+                "source": "https://img.geocaching.com/cache/log/large/24ba7d6d-e463-40ad-ae3b-77f68c1ff23a.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=500e3756-abc5-4bcc-8ff5-465eb956a072",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBPADA/f6d7dd69974ec91f3bb17dc17881ee2075f71c82045de20b00970b5709265843.jpg",
+                "id": "50ff3f29-559a-4b10-ba69-1353f12e58ff",
+                "source": "https://img.geocaching.com/cache/log/large/50ff3f29-559a-4b10-ba69-1353f12e58ff.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=500e3756-abc5-4bcc-8ff5-465eb956a072",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBPADA/b116840d943a9ee4fa78d84729bdd69e36fa76e9d27240b86f897fef9d10eaf0.jpg",
+                "id": "33ab6405-5c8a-40c1-b887-f4a0eeef855b",
+                "source": "https://img.geocaching.com/cache/log/large/33ab6405-5c8a-40c1-b887-f4a0eeef855b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d92bf493-bcb3-4591-8d68-c6ce7d81b849",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBPADA/bd3f93329f9cf4f67863846ff951ffb28e056593cffab62f63226acbdb03846f.jpg",
+                "id": "e908260a-6ac3-4a73-991d-1e303d3937a1",
+                "source": "https://img.geocaching.com/cache/log/large/e908260a-6ac3-4a73-991d-1e303d3937a1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=573ba77a-f8e4-41ba-a613-485d25a3c1aa",
+                "description": "Zdjęcie 3"
+            },
+            {
+                "path": "media/events/GCBPADA/2ad1780273abfe6ded0d7c19c98a0c7a5eebab885cb54f8d8bbc3f753ff34482.jpg",
+                "id": "4f477a41-eae7-4dfb-b96c-53bc02c39676",
+                "source": "https://img.geocaching.com/cache/log/large/4f477a41-eae7-4dfb-b96c-53bc02c39676.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e0f65f15-075a-4914-8c33-23a3c743d245",
+                "description": ""
+            }
+        ]
+    ]
 }

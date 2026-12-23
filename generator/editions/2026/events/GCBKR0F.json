@@ -12,5 +12,37 @@
     "source_end_date": "2026-05-07 16:30:00",
     "source_start_date": "2026-05-07 16:00:00",
     "attended_count": 4,
-    "mniam_count": 2
+    "mniam_count": 2,
+    "cover": {
+        "path": "media/events/GCBKR0F/bd5a25672a164432a8e4d884747d505b365e42bcdcd9e00fc17cdf5b2bd46b75.jpg",
+        "id": "9dcfa7a9-2b87-4642-9ab2-a0f59a809612",
+        "source": "https://img.geocaching.com/cache/log/large/9dcfa7a9-2b87-4642-9ab2-a0f59a809612.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=ebf2cac7-7c63-4e02-adb7-df9505ae0c47",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKR0F/999e3939564e3add5e4386fee38e7de5b32b473eb0518833693d9936da60ce00.jpg",
+                "id": "f567d291-02c2-4b33-920b-c9f0da916c34",
+                "source": "https://img.geocaching.com/cache/log/large/f567d291-02c2-4b33-920b-c9f0da916c34.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=08fa7855-b99c-4596-8e02-63f7b593141b",
+                "description": "Zdjęcie"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "Potwierdzamy, prom jest i nawet kilka samochodów przetransportował na drugi brzeg.",
+            "log": "https://coord.info/GL1GFNDA0"
+        },
+        {
+            "author": "Kosoff",
+            "text": "Prom jest i nawet pływa (✿◠‿◠)",
+            "log": "https://coord.info/GL1GFMAP7"
+        }
+    ]
 }

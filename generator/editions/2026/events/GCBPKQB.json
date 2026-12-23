@@ -12,5 +12,17 @@
     "source_end_date": "2026-06-01 22:30:00",
     "source_start_date": "2026-06-01 22:00:00",
     "attended_count": 4,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Dominisia_krk",
+            "text": "Udało się jednak względnie opanować sytuację, dotrzeć na rynek i posłuchać dalszego ciągu historii o wyjeździe do Włoch w kameralnym gronie.",
+            "log": "https://coord.info/GL1GNDB30"
+        },
+        {
+            "author": "marcin3243",
+            "text": "Na miejscu nawet zimno było, dziwne uczucie po Mediolanie. Skład kameralny, prawie jak na M&G w Opolu.",
+            "log": "https://coord.info/GL1GNJZG2"
+        }
+    ]
 }

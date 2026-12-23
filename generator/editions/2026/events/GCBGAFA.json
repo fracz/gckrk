@@ -12,5 +12,51 @@
     "source_end_date": "2026-04-13 21:45:00",
     "source_start_date": "2026-04-13 21:15:00",
     "attended_count": 9,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBGAFA/af938824d794492af133b097d4444a9af87310b9c1aee3218e1a9a3cd0ae2730.jpg",
+        "id": "181ede05-9064-4803-9dac-dd22ccde0bd2",
+        "source": "https://img.geocaching.com/cache/log/large/181ede05-9064-4803-9dac-dd22ccde0bd2.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=bf6f6832-afa0-4f8a-b053-cdd587ef6dfe",
+        "description": "fishu 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBGAFA/62b6c29862fc8274c84710b51d4446283f11ef49311bdeb3020bf67cc9f2660c.jpg",
+                "id": "37dd0ddf-6c5e-452d-a4c0-494d08696da9",
+                "source": "https://img.geocaching.com/cache/log/large/37dd0ddf-6c5e-452d-a4c0-494d08696da9.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=39d9fb97-bb21-443a-b50b-c3b4a3cc90c8",
+                "description": "Event / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBGAFA/14e898ce250fe94263558e452121023024d367119b977529e298945d26e125cb.jpg",
+                "id": "29034ede-1147-4b3f-b512-654b29f9d567",
+                "source": "https://img.geocaching.com/cache/log/large/29034ede-1147-4b3f-b512-654b29f9d567.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=f16e04d4-f153-42de-bb11-a6a1c7e5d4d3",
+                "description": "Zdjęcie"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Majki_Obbi",
+            "text": "Bardzo sympatyczny event i chyba jedyna okazja, by zobaczyć kesz \"Rynek\" w dwóch egzemplarzach.",
+            "log": "https://coord.info/GL1GAQMQZ"
+        },
+        {
+            "author": "kranfagel",
+            "text": "Poza wymianą pierwszego logbooka świętowaliśmy także przy hejnale okrągłą rocznicę",
+            "log": "https://coord.info/GL1GARYY5"
+        },
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "udało mi się dotrzeć na rynek, gdzie na własne oczy przekonałem się, że logbook wypełniony był wpisami po brzegi.",
+            "log": "https://coord.info/GL1GAQQ5E"
+        }
+    ]
 }

@@ -12,5 +12,32 @@
     "source_end_date": "2026-11-24 17:45:00",
     "source_start_date": "2026-11-24 17:00:00",
     "attended_count": 7,
-    "mniam_count": 2
+    "mniam_count": 2,
+    "quotes": [
+        {
+            "author": "zuza88",
+            "text": "przede wszystkim - bardzo miłe przyjęcie Szczecina przez Kraków - po kilku chwilach czułem się, jakbym Was już znał od dawna :)",
+            "log": "https://coord.info/GL1HPV8VA"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Szczecin przyjechał do Krakowa, była okazja pogadać, pośmiać się, poplotkować, zachęcić do Krakowa i okolic :)",
+            "log": "https://coord.info/GL1HPV0QW"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Warunki i atmosfera były tak miłe, że siedzieliśmy i rozmawialiśmy długo po oficjalnym zakończeniu wydarzenia 😊",
+            "log": "https://coord.info/GL1HPV0QQ"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC0AP5/4826474a19736ee7e6a235880ca8f7b8b6fdb1850059e36e02138c73eee4d618.jpg",
+        "id": "9211f4d2-bcfa-4508-83aa-ce1177254d5d",
+        "source": "https://img.geocaching.com/cache/log/large/9211f4d2-bcfa-4508-83aa-ce1177254d5d.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=734df1ca-2663-4047-93c4-0624c3794af3",
+        "description": "fishu",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": []
 }

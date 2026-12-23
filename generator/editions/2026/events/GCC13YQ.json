@@ -12,5 +12,58 @@
     "source_end_date": "2026-12-17 07:30:00",
     "source_start_date": "2026-12-17 06:30:00",
     "attended_count": 12,
-    "mniam_count": 6
+    "mniam_count": 6,
+    "quotes": [
+        {
+            "author": "EbebPL",
+            "text": "Godzina spotkania minęła sam nie wiem kiedy. Dziękuję za wykreowanie okazji do poznania nowego miejsca (i to ze smacznymi kanapkami) i za pogaduchy!",
+            "log": "https://coord.info/GL1HRRWPP"
+        },
+        {
+            "author": "kretes",
+            "text": "Zapełniłam nie tylko pusty brzuszek kanapkami, ale i wewnętrzny akumulator Waszą dobrą energią:-).",
+            "log": "https://coord.info/GL1HRRRMH"
+        },
+        {
+            "author": "apatyt",
+            "text": "Czasem dobrze jest wstać rano... Bardzo rano.",
+            "log": "https://coord.info/GL1HRRV15"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC13YQ/d073bdd627b80a954adf345efdebe8181769acea53908cc4b18931a3e770502d.jpg",
+        "id": "6d5487da-a45c-446d-b8da-dac271c6fcca",
+        "source": "https://img.geocaching.com/cache/log/large/6d5487da-a45c-446d-b8da-dac271c6fcca.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=b3b2f2cc-59ba-41d1-9246-b5ed39cead38",
+        "description": "Zdjęcie 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCC13YQ/fb263fbcfc3bf578e569095f5e20273f2d8adbc9b4795d6c0043bdb034208136.jpg",
+                "id": "69e6492c-7875-454d-b3cd-40ee2c3a0738",
+                "source": "https://img.geocaching.com/cache/log/large/69e6492c-7875-454d-b3cd-40ee2c3a0738.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fa4ac326-68e0-4f9f-94ff-ceb0b4c8c284",
+                "description": "fishu 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC13YQ/11b546b35a883009ef33e82a6e53fb168257dba97ff3399c62b08479f1715683.jpg",
+                "id": "c946eb85-87b6-470a-82a9-03224dc7d138",
+                "source": "https://img.geocaching.com/cache/log/large/c946eb85-87b6-470a-82a9-03224dc7d138.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b3b2f2cc-59ba-41d1-9246-b5ed39cead38",
+                "description": "Zdjęcie 2"
+            },
+            {
+                "path": "media/events/GCC13YQ/5730e89d4306499dc57a6b5373532b411435702b2397a97c22f0151e442e7bd4.jpg",
+                "id": "0d78f56f-aced-43c9-9939-55efc4fb01a2",
+                "source": "https://img.geocaching.com/cache/log/large/0d78f56f-aced-43c9-9939-55efc4fb01a2.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b3b2f2cc-59ba-41d1-9246-b5ed39cead38",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ]
 }

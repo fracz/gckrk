@@ -12,5 +12,58 @@
     "source_end_date": "2026-08-04 09:15:00",
     "source_start_date": "2026-08-04 08:45:00",
     "attended_count": 6,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Pogliś",
+            "text": "Może i bez sensu, ale za to w cieniu i chłodzie od wody. I w towarzystwie łabędzi. To w sumie jednak nie tak bez sensu.",
+            "log": "https://coord.info/GL1H2P6GZ"
+        },
+        {
+            "author": "kranfagel",
+            "text": "Nawet rzeka płynęła w złą stronę. Dobrze że łabędzie były :D",
+            "log": "https://coord.info/GL1H2P3WD"
+        },
+        {
+            "author": "Kosoff",
+            "text": "Mimo całego tego bezsensu udało się zgromadzić jak na tą porę liczną gromadę keszrów - dziękuję za udział!",
+            "log": "https://coord.info/GL1H2P9N4"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBKR0H/07a9dfe6829535164be08ab3aa3efba92926e8e54db44f9a3eee8dcdb32ba942.jpg",
+        "id": "8c567529-7aac-4149-b2fb-c3d17a760b8a",
+        "source": "https://img.geocaching.com/cache/log/large/8c567529-7aac-4149-b2fb-c3d17a760b8a.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=970a4709-46dc-45a0-87d6-73d9b1f7b021",
+        "description": "Zdjęcie 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKR0H/e4dd969e68d00e72a111011353fc67ad0358dc457ff86bd2b8b17cc6ddfedd82.jpg",
+                "id": "c18e779d-4cdf-4972-8f36-6465cc383d75",
+                "source": "https://img.geocaching.com/cache/log/large/c18e779d-4cdf-4972-8f36-6465cc383d75.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=45f74a0f-8c47-46d4-a0e7-1fb9fdbce7c0",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKR0H/1c7f1f145ecd18eb4e158496891d0bc3906af3c1b20bf9c2ec35d07b7747c77a.jpg",
+                "id": "72319422-676f-4115-b7fb-7b95c3efa40c",
+                "source": "https://img.geocaching.com/cache/log/large/72319422-676f-4115-b7fb-7b95c3efa40c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=45f74a0f-8c47-46d4-a0e7-1fb9fdbce7c0",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBKR0H/42b5af72244597b8444f1ce4edebe621c60e575bdfb19a933737df71309cad6b.jpg",
+                "id": "e5351e4b-b4f6-4b4d-acd7-2307fc457782",
+                "source": "https://img.geocaching.com/cache/log/large/e5351e4b-b4f6-4b4d-acd7-2307fc457782.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=45f74a0f-8c47-46d4-a0e7-1fb9fdbce7c0",
+                "description": ""
+            }
+        ]
+    ]
 }

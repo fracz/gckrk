@@ -12,5 +12,51 @@
     "source_end_date": "2026-06-27 09:00:00",
     "source_start_date": "2026-06-27 08:00:00",
     "attended_count": 7,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Tak profesjonalnie zorganizowanego CITO to jeszcze nie widziałam! Wszystko było: rękawice, worki na szkło i na pozostałe śmieci, woda dla ochłody, pamiątkowe drewniaczki i gifty na zakończenie.",
+            "log": "https://coord.info/GL1GTZVFH"
+        },
+        {
+            "author": "kranfagel",
+            "text": "zaskoczyły mnie też zielone worki na szkło. Jak to, CITO z segregacją?",
+            "log": "https://coord.info/GL1GTWVTE"
+        },
+        {
+            "author": "Abramelin",
+            "text": "Tu na miejscu czekali już gospodarze a w krzakach czekały niemałe ilości śmieci, głównie butelek, ale nie tylko, bo udało się wyszarpać nawet starą lodówkę.",
+            "log": "https://coord.info/GL1GVNGDD"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBNTAQ/86d294d704c827161d19b073683f1447d3c3e7efd8a9ed60f0a4dda187c2d01a.jpg",
+        "id": "bf4aa8a5-6f07-495d-bc62-5cab53f4d605",
+        "source": "https://img.geocaching.com/cache/log/large/bf4aa8a5-6f07-495d-bc62-5cab53f4d605.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=03bdcd6e-8090-478a-8bed-88e5de2f0083",
+        "description": "Image",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBNTAQ/0218f3343706ae46e9a94ff1a2961df51d80d61b8666bd0ca7b08b83dec3a80a.jpg",
+                "id": "2accdc0a-a1e4-422f-ac7e-e851f7cc8f5c",
+                "source": "https://img.geocaching.com/cache/log/large/2accdc0a-a1e4-422f-ac7e-e851f7cc8f5c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=cf0b6427-1a38-4e65-a5b6-d33aac0ca76f",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBNTAQ/b64029dafd081f0da73c568ef11d867901d17daf6286ba199cc7f429f0ce75cb.jpg",
+                "id": "ca0bf335-0966-4678-9c07-e62c57d9f481",
+                "source": "https://img.geocaching.com/cache/log/large/ca0bf335-0966-4678-9c07-e62c57d9f481.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=cf0b6427-1a38-4e65-a5b6-d33aac0ca76f",
+                "description": "Zdjęcie 2"
+            }
+        ]
+    ]
 }

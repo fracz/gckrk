@@ -12,5 +12,42 @@
     "source_end_date": "2026-07-17 15:30:00",
     "source_start_date": "2026-07-17 15:00:00",
     "attended_count": 9,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Majki_Obbi",
+            "text": "Ziemniaczki wzorowe - choć w wersji bez barwiącego je na czerwono buraczka ;)",
+            "log": "https://coord.info/GL1GYFGGY"
+        },
+        {
+            "author": "WUJCIAS",
+            "text": "Miła atmosfera, fajni ludzie, i ciekawe opowieści o keszach i planach na keszerskie wyjazdy.",
+            "log": "https://coord.info/GL1GYFPH4"
+        },
+        {
+            "author": "CopernicusHigh",
+            "text": "Kociołek się znalazł i to pełen ziemniaków po cabańsku, a one bardzo dobre były chociaż podobno nie 100% cabańskie.( o te buraczki chodzi:))",
+            "log": "https://coord.info/GL1GYFTE9"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBT6D2/7905904ae9d1add3254d1261e71aaa7acc0f176ea7c19e21149d075812370828.jpg",
+        "id": "04403f04-db4b-4918-8016-430b9bf8be5b",
+        "source": "https://img.geocaching.com/cache/log/large/04403f04-db4b-4918-8016-430b9bf8be5b.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2b3dd980-0739-4183-bd6e-9b0107ce5f4e",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBT6D2/77329873348b263f01dae6eae3c0ca2c057c58caaf9f023c5963e91b603f916a.jpg",
+                "id": "2ac1a6fd-7f9b-436e-a96c-a2e3d0dbcba7",
+                "source": "https://img.geocaching.com/cache/log/large/2ac1a6fd-7f9b-436e-a96c-a2e3d0dbcba7.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=f9b9231c-6cfe-44ad-b8b1-b5f7328f30ca",
+                "description": "Ziemniaki po cabańsku / Majki_Obbi"
+            }
+        ]
+    ]
 }

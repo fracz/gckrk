@@ -12,5 +12,74 @@
     "source_end_date": "2026-08-12 18:15:00",
     "source_start_date": "2026-08-12 17:15:00",
     "attended_count": 21,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Dominisia_krk",
+            "text": "Zebrała się wesoła ekipa, ale tłumów nie było, więc mieliśmy możliwość komfortowej obserwacji i rozmów.",
+            "log": "https://coord.info/GL1H5TGQQ"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Godzina minęła szybko na podziwianiu niecodziennego zjawiska, poprawianiu ustawienia teleskopu, robieniu zdjęć, przymierzaniu okularów, plotkach i obmyślaniu ofiary przebłagalnej, aby jutro słońce pokazało się znów w pełnej krasie.",
+            "log": "https://coord.info/GL1H4QC7F"
+        },
+        {
+            "author": "elales",
+            "text": "I co tu dużo mówić, to miło dzielić z innymi takie doświadczenia.",
+            "log": "https://coord.info/GL1H4WP4E"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBKR0T/3f67db3baf660d9f7ec0fc81aeeff4e77dff90bab522874f0601bb3072156a8e.jpg",
+        "id": "5d3f7211-0053-4777-b61a-f57fb4298728",
+        "source": "https://img.geocaching.com/cache/log/large/5d3f7211-0053-4777-b61a-f57fb4298728.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5ae60c48-96d4-4cfb-a8ea-977b32618776",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKR0T/747c80ee73cf248e732063bdd6df1d809f5dbd2639874f0144d352bb57790714.jpg",
+                "id": "f193640c-da24-4b2a-97bd-addbcfed713c",
+                "source": "https://img.geocaching.com/cache/log/large/f193640c-da24-4b2a-97bd-addbcfed713c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=bb054d55-160d-4d42-83fc-10f5c4487bbb",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKR0T/ad72b523ad4ac1cc1146a5f1127ba2de106f2adb32aa04fc568a87f0749125f9.jpg",
+                "id": "91cd39f2-37b3-40f1-946e-05289371f649",
+                "source": "https://img.geocaching.com/cache/log/large/91cd39f2-37b3-40f1-946e-05289371f649.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=bd834e38-830c-4574-b2b7-5a387f209472",
+                "description": "Majki ze swoim sprzętem"
+            },
+            {
+                "path": "media/events/GCBKR0T/2f054da9763ae49a2367b71f2a9f00012a94f22406bb09822d13be6f0808b8cf.jpg",
+                "id": "92d67bb9-0c7f-41ef-ab29-9e385a57608a",
+                "source": "https://img.geocaching.com/cache/log/large/92d67bb9-0c7f-41ef-ab29-9e385a57608a.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=ac55c8cd-b745-4929-9566-79150ebef9a7",
+                "description": "Image 3"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKR0T/3d376ff602d3ca4ce53c3c427fae78897dcbdeea56c17c71d7efe5339f0b5d16.jpg",
+                "id": "61cf7a8e-977e-404b-8c2b-1369d74b1a73",
+                "source": "https://img.geocaching.com/cache/log/large/61cf7a8e-977e-404b-8c2b-1369d74b1a73.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4cc3e144-52ff-4bd3-918a-a2552691a7d1",
+                "description": "Event"
+            },
+            {
+                "path": "media/events/GCBKR0T/f38f1281fdf031e1693e948767b8794cfad061fc81f0c117c1f807dec8efce1c.jpg",
+                "id": "7ba8a1ba-34e8-4fd0-bd34-5ecb08cac334",
+                "source": "https://img.geocaching.com/cache/log/large/7ba8a1ba-34e8-4fd0-bd34-5ecb08cac334.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=092a0625-7606-4227-a02e-4794874cae48",
+                "description": ""
+            }
+        ]
+    ]
 }

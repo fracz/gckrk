@@ -12,5 +12,32 @@
     "source_end_date": "2026-09-01 17:30:00",
     "source_start_date": "2026-09-01 17:00:00",
     "attended_count": 4,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "xMt",
+            "text": "Pierwsze miejsce w snuciu wakacyjnych opowieści zdobył @Abramelin, ale w sumie każdy, nawet najmłodsi uczestnicy zabrali głos i podzielili się keszowymi wrażeniami, uczciwie zdobywając jakże cenne nagrody i wyróżnienia.",
+            "log": "https://coord.info/GL1H92VAP"
+        },
+        {
+            "author": "Abramelin",
+            "text": "Jak wspomniał gospodarz spotkanie było kameralne, ale to wcale nie przeszkodziło w hucznym świętowaniu zakończenia wakacji.",
+            "log": "https://coord.info/GL1H936R3"
+        },
+        {
+            "author": "kamuś",
+            "text": "Do powiedzenia na evencie jakoś za wiele nie miałam (w żadnej z kategorii), niemniej jednak miło było wysłuchać opowieści innych, może nawet z jakąś nutką rozrzewnienia.",
+            "log": "https://coord.info/GL1HBGMR1"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBVC0F/bbf06f4d07bf81ae0fff77b559c6728e41ad851f818881517567a24d38424af6.jpg",
+        "id": "e790aaed-2851-423f-9969-5080795dbc5d",
+        "source": "https://img.geocaching.com/cache/log/large/e790aaed-2851-423f-9969-5080795dbc5d.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=decf7827-045b-48e3-9fbc-5be695ba6752",
+        "description": "Zdjęcie",
+        "fit": "contain",
+        "position": "50% 50%"
+    },
+    "photo_sequence": []
 }

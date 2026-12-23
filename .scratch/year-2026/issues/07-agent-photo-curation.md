@@ -4,7 +4,7 @@
 
 **Blocked by:** 02.
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] Dostępne są praktyczne przeglądówki lub kontaktówki z identyfikatorami, które można jednoznacznie wykorzystać w konfiguracji.
 - [ ] Instrukcja pracy agenta opisuje przejście od przeglądu materiałów przez propozycję do zapisania wyboru i sprawdzenia podglądu; nie wymaga aplikacyjnego modułu wywołującego API AI.
@@ -18,3 +18,7 @@
 - [ ] Ręcznie zademonstrowano kompletny event z wybranymi zdjęciami, własnym materiałem i mieszanymi proporcjami, a następnie ponowne pobranie galerii bez utraty opracowania.
 
 Akceptacja jest ręczna. Zestaw testów automatycznych nie jest wymagany. Selekcja odbywa się przez agenta w repozytorium, nie przez nową autonomiczną integrację AI.
+
+## Comments
+
+- 2026-12-23: Organizator zaakceptował zamknięcie issue. Wydarzenie GCC0EFD zaplanowane na 30 grudnia pozostaje do ewentualnego uzupełnienia po jego odbyciu; przy pustych galeriach zapisane cytaty nie są wyświetlane bez okładki.

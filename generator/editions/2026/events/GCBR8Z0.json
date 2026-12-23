@@ -12,5 +12,51 @@
     "source_end_date": "2026-06-22 18:00:00",
     "source_start_date": "2026-06-22 17:00:00",
     "attended_count": 12,
-    "mniam_count": 3
+    "mniam_count": 3,
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "Jaki super event :) dużo naklejek, dużo kreatywnych notesów, sama radość patrzeć na twórczość braci keszerskiej :)",
+            "log": "https://coord.info/GL1GT54TW"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Taki event to świetna motywacja, aby pouzupełniać opisy w geojournalu, bo o ile wklejanie zdjęć i naklejek idzie mi praktycznie maszynowo, to już przepisywanie fragmentów logów przypomina bardziej pracę średniowiecznego skryby :)",
+            "log": "https://coord.info/GL1GT5B6Q"
+        },
+        {
+            "author": "Q_inka",
+            "text": "A na stole była prawdziwa uczta: mnóstwo pięknych nalepek, tasiemek, ręcznie robionych pieczątek, naklejek z krówkami, gołąbkami i tych typowo geocachingowych.",
+            "log": "https://coord.info/GL1GT5HJX"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBR8Z0/b1702d3afce15502b3eb75515775ade4c19143a9b47782a70c3ad71e8ca5ec2f.jpg",
+        "id": "f1e9f29a-2634-42a5-9bb4-e14fa90b2a34",
+        "source": "https://img.geocaching.com/cache/log/large/f1e9f29a-2634-42a5-9bb4-e14fa90b2a34.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=0109fd27-0549-4d3e-883b-110e167608b4",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBR8Z0/ad53a39eb7052389e5459ad0dd40206ef53ad82d20e8e895176fe475ae40c8f8.jpg",
+                "id": "9f6ded8f-7eb9-4a09-b29e-86cf2709cd18",
+                "source": "https://img.geocaching.com/cache/log/large/9f6ded8f-7eb9-4a09-b29e-86cf2709cd18.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=618dae7a-3f63-4cfc-9d0c-e9af8d9948d8",
+                "description": "Geodziennik @EkaSyr_Mantis"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBR8Z0/374fae97efd1d3a4100eb9ff9c2b02ac887da78602136a398b79c78980930b1a.jpg",
+                "id": "fb81017b-4131-4b2e-addb-cfcc9e92bd7b",
+                "source": "https://img.geocaching.com/cache/log/large/fb81017b-4131-4b2e-addb-cfcc9e92bd7b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=5c6cf247-0451-49ec-8c1c-956ca29a8513",
+                "description": "Event / Majki_Obbi"
+            }
+        ]
+    ]
 }

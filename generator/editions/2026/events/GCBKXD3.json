@@ -12,5 +12,58 @@
     "source_end_date": "2026-04-07 19:00:00",
     "source_start_date": "2026-04-07 17:00:00",
     "attended_count": 10,
-    "mniam_count": 2
+    "mniam_count": 2,
+    "cover": {
+        "path": "media/events/GCBKXD3/8de39e546aff0abc1e7e7a3deec3674edf09937635d71a8543a972f921c1bbc6.jpg",
+        "id": "71cb90dd-c51b-403f-82f1-f8bac866def0",
+        "source": "https://img.geocaching.com/cache/log/large/71cb90dd-c51b-403f-82f1-f8bac866def0.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=206026b8-9126-4b8d-ac98-0d41e0726cf2",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKXD3/8c8151be76d8d31b36785b9f9b5ed7848aa6111b06778d58b672085b3e200226.jpg",
+                "id": "49da2bd1-18d0-4dff-b1ce-0cc876042fc3",
+                "source": "https://img.geocaching.com/cache/log/large/49da2bd1-18d0-4dff-b1ce-0cc876042fc3.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1b7d6c50-2532-4d82-9ef3-f2cac32a78cf",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKXD3/43582c1c0ea2fbdd324cc2667b2b00408a029a2da436f835a6f8f02ee6d0126f.jpg",
+                "id": "93c48c4b-4bb7-4e2c-8dc7-949ec384ed2e",
+                "source": "https://img.geocaching.com/cache/log/large/93c48c4b-4bb7-4e2c-8dc7-949ec384ed2e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=206026b8-9126-4b8d-ac98-0d41e0726cf2",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBKXD3/94068fffb396d851e4825a5d9968cc2c30fefb2f6df98637ccdc466ea66f061c.jpg",
+                "id": "f6a1670a-bb55-4b45-bb1e-7fd2d081788c",
+                "source": "https://img.geocaching.com/cache/log/large/f6a1670a-bb55-4b45-bb1e-7fd2d081788c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7a14edd6-0da6-490e-b3f2-dd9ae57d8972",
+                "description": "Image 2"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "I dobrze, bo sałatki nie było a w opisie stało czarno na białym, że układać będziemy puzzle ;P",
+            "log": "https://coord.info/GL1G9CXT3"
+        },
+        {
+            "author": "Dominisia_krk",
+            "text": "Puzzle były sałatkowe. Podobno było tam za dużo majonezu, więc to co udało nam się zrobić, to ramka plus jeden - honorowy.",
+            "log": "https://coord.info/GL1GA013B"
+        },
+        {
+            "author": "Fishu",
+            "text": "Pierwszy raz widziałam takie odjechane puzzle \"spożywcze\" .",
+            "log": "https://coord.info/GL1G9CX23"
+        }
+    ]
 }

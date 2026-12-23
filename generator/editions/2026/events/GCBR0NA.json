@@ -12,5 +12,17 @@
     "source_end_date": "2026-07-30 21:45:00",
     "source_start_date": "2026-07-30 21:15:00",
     "attended_count": 4,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "kranfagel",
+            "text": "Szybki skromny event w bardzo ciepłą letnią noc. Logbook wymieniony, kesz przeserwisowany, poplotkowane.",
+            "log": "https://coord.info/GL1H1JR0J"
+        },
+        {
+            "author": "wiewiórka500",
+            "text": "Szybki event z wymianą logbooka",
+            "log": "https://coord.info/GL1H1PCMX"
+        }
+    ]
 }

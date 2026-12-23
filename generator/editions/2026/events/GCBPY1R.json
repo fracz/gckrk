@@ -12,5 +12,51 @@
     "source_end_date": "2026-06-19 18:00:00",
     "source_start_date": "2026-06-19 16:00:00",
     "attended_count": 11,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "quotes": [
+        {
+            "author": "kretes",
+            "text": "Było wszystko to co powinno być: zacny jubileat, mili goście, prezenty, relaksująca atmosfera, pyszności z grilla i nie tylko.",
+            "log": "https://coord.info/GL1GRNTA9"
+        },
+        {
+            "author": "Emson_",
+            "text": "Będę ten wieczór wspominał bardzo ciepło (dosłownie i w przenośni).",
+            "log": "https://coord.info/GL1GRHT0G"
+        },
+        {
+            "author": "ptaki_polski_13",
+            "text": "13 lat to nie byle jubileusz, trudno mi to sobie wyobrazić, że Emson keszuje tyle lat ile ja jestem na świecie.",
+            "log": "https://coord.info/GL1GRG59F"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBPY1R/1ce3762df298d2b09359bcb1b4c91e8f3a7248e2a6e2aec94e7ceac3f759978b.jpg",
+        "id": "1afe1369-e391-4a64-9778-c1ecb22b7440",
+        "source": "https://img.geocaching.com/cache/log/large/1afe1369-e391-4a64-9778-c1ecb22b7440.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5a1e5341-c626-473e-95f8-835430e2632d",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBPY1R/78dcacbc2dcb6d4c2d0b59f406550afb4586f1e77f8acbeb29d16e03dff8445c.jpg",
+                "id": "fee10ab8-f7b9-473a-b8ff-e9b112acca59",
+                "source": "https://img.geocaching.com/cache/log/large/fee10ab8-f7b9-473a-b8ff-e9b112acca59.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=6c7c235d-e2f5-4d50-b059-f01fc0d1fea5",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBPY1R/f91b822c6db92cc0c24238d70d2db811f069883c8beeccf024331ecb47060341.jpg",
+                "id": "66f656a4-8977-4d57-babf-9256c3f552ef",
+                "source": "https://img.geocaching.com/cache/log/large/66f656a4-8977-4d57-babf-9256c3f552ef.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e34f6155-c9e3-4384-909d-659cf3d0348b",
+                "description": "Zdjęcie"
+            }
+        ]
+    ]
 }

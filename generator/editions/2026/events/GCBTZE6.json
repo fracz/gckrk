@@ -12,5 +12,58 @@
     "source_end_date": "2026-08-01 11:00:00",
     "source_start_date": "2026-08-01 09:00:00",
     "attended_count": 13,
-    "mniam_count": 2
+    "mniam_count": 2,
+    "quotes": [
+        {
+            "author": "kranfagel",
+            "text": "Nie wiem ile tych kawałków w końcu było ale wiem że jest 20k na liczniku i to się liczy :D",
+            "log": "https://coord.info/GL1H1YKGB"
+        },
+        {
+            "author": "marcin3243",
+            "text": "Super, że mogłem w takim gronie świętować ten kamień milowy.",
+            "log": "https://coord.info/GL1H1XZ7J"
+        },
+        {
+            "author": "pigeox69",
+            "text": "Eventowe puzzle okazały się diabelsko trudne. Czarny obrazek skutecznie sprawiał, że na początku wszystko widziałam właśnie w czarnych barwach i szczerze wątpiłam, czy uda mi się dołożyć choć jeden element.",
+            "log": "https://coord.info/GL1H21JFV"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBTZE6/be823fe86379d39c6cc6397eb27a8a390e642fe49979f140b8dbfb7572dfab60.jpg",
+        "id": "05c23ecc-8b8a-4717-89bd-33706152cc10",
+        "source": "https://img.geocaching.com/cache/log/large/05c23ecc-8b8a-4717-89bd-33706152cc10.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=94086db9-917b-4c14-abbe-1ab652bad82b",
+        "description": "Puzzle",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBTZE6/acaca693f25567e85586168b87fa09ab9107d046439d455090bdd6a6b54d5872.jpg",
+                "id": "6f18517c-059b-4a5b-9b2e-09ec3ec3f7ca",
+                "source": "https://img.geocaching.com/cache/log/large/6f18517c-059b-4a5b-9b2e-09ec3ec3f7ca.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7da03eb3-aadc-4960-93d5-a88ee5c77019",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBTZE6/fd5cf9a61bddf20cd20cb679f2ad8303a87a2112c1268323e82c8b2e5824c558.jpg",
+                "id": "fa635b66-ecc6-497a-b1d4-ebf87f49d30e",
+                "source": "https://img.geocaching.com/cache/log/large/fa635b66-ecc6-497a-b1d4-ebf87f49d30e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=94086db9-917b-4c14-abbe-1ab652bad82b",
+                "description": "Czarne puzzle"
+            },
+            {
+                "path": "media/events/GCBTZE6/2f00a9a284ce42799f2c588177a6b781598b57a582e72e64f5f61a88ee1174c1.jpg",
+                "id": "f24faac9-3778-481f-88bc-272f3c4b71f8",
+                "source": "https://img.geocaching.com/cache/log/large/f24faac9-3778-481f-88bc-272f3c4b71f8.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=94086db9-917b-4c14-abbe-1ab652bad82b",
+                "description": "Logbook"
+            }
+        ]
+    ]
 }

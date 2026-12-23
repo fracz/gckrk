@@ -12,5 +12,51 @@
     "source_end_date": "2026-04-14 18:00:00",
     "source_start_date": "2026-04-14 17:00:00",
     "attended_count": 18,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBMGQ4/ed790edc813773eeeedc9d939ad75fd178dc81910b373603d0b844cefcb41e01.jpg",
+        "id": "b46b713e-847a-4151-812f-a45257d71b90",
+        "source": "https://img.geocaching.com/cache/log/large/b46b713e-847a-4151-812f-a45257d71b90.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=7fd9485b-7fad-4ae1-8e75-7ee00f45e133",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBMGQ4/cca342cb2b9e904b219b326ecae364d26bc6eb25f8863b7253d84d4b8add5604.jpg",
+                "id": "085d3b5b-6ea9-4ff2-a218-77573f8977b2",
+                "source": "https://img.geocaching.com/cache/log/large/085d3b5b-6ea9-4ff2-a218-77573f8977b2.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=9255fa27-0cad-4038-82ba-77cb30d88fba",
+                "description": "Event / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBMGQ4/7c9e002cfda4c248533b307cd1f65eb555b0432770dba4bf4629f2f76f44c279.jpg",
+                "id": "ac2ae30c-2c08-4a55-8ea4-6e8e3fe6f207",
+                "source": "https://img.geocaching.com/cache/log/large/ac2ae30c-2c08-4a55-8ea4-6e8e3fe6f207.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=5091b3d9-990b-4b3c-b65f-a8be56db8b68",
+                "description": "Zdjęcie 2"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "super było się spotkać, pooglądać kreatywne maskowania, zobaczyć kesze które albo się znalazło wcześniej albo nie zdążyło",
+            "log": "https://coord.info/GL1GAWFYK"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Miło było posłuchać o kulisach powstawania keszy tak zasłużonego keszera",
+            "log": "https://coord.info/GL1GAWQ3G"
+        },
+        {
+            "author": "PL_MASA",
+            "text": "Bardzo podobała mi się atmosfera spotkania, wszystko na luziku oraz ciekawe opowieści o long-gone keszykach",
+            "log": "https://coord.info/GL1GAWM65"
+        }
+    ]
 }

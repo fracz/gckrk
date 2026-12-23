@@ -12,5 +12,58 @@
     "source_end_date": "2026-09-01 16:00:00",
     "source_start_date": "2026-09-01 15:00:00",
     "attended_count": 20,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Owner zapewnił duże arkusze papieru i mazaki, więc było na czym malować i każdy mógł się twórczo wykazać.",
+            "log": "https://coord.info/GL1H93G1D"
+        },
+        {
+            "author": "EbebPL",
+            "text": "Dorzuciłem też od siebie małe (rowerowe, a jakże) co nieco do wspólnego rysunku.",
+            "log": "https://coord.info/GL1H926YQ"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Rysunek twierdzy Zamość na eventowej planszy nie bardzo mi wyszedł i rzeczywiście bardziej przypominał gofra, ale to sympatyczne skojarzenie :)",
+            "log": "https://coord.info/GL1H92PFN"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBTTGX/cf7a907dd4ad5e0276862e2d28f7abe0c32aea5c80ef351800b05b36e22e10cc.jpg",
+        "id": "8e8a6e14-ede0-4816-bba8-bb84339d8a7a",
+        "source": "https://img.geocaching.com/cache/log/large/8e8a6e14-ede0-4816-bba8-bb84339d8a7a.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=b891c119-90f3-47de-89d0-ba65d1dc3632",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBTTGX/4421c48f36257b61315f4fd8a26d65a0d6e073349a2b0f1e08b2640a7f1a4270.jpg",
+                "id": "553e814c-70af-4dd6-8e69-7d90b01e8f0a",
+                "source": "https://img.geocaching.com/cache/log/large/553e814c-70af-4dd6-8e69-7d90b01e8f0a.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b7ba91a4-ce01-4e9a-b170-c8e541377976",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBTTGX/629e43940363f7aa4ca3dddeeedf541a4209cda1b3d8b1afffc61fbe872eb7a5.jpg",
+                "id": "764aa352-39cc-46e8-9859-5c9adc07aa30",
+                "source": "https://img.geocaching.com/cache/log/large/764aa352-39cc-46e8-9859-5c9adc07aa30.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3a432f06-5158-4e31-9ff4-d53e0afda582",
+                "description": "Ta wygląda nasze wizualne podsumowanie sierpnia ^^"
+            },
+            {
+                "path": "media/events/GCBTTGX/cc493a36f5200fbce448e42985d896443cf474724ab8b54d10b28a95c53cc783.jpg",
+                "id": "e4d9b2eb-f6da-4b7f-828c-779007062f01",
+                "source": "https://img.geocaching.com/cache/log/large/e4d9b2eb-f6da-4b7f-828c-779007062f01.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=551b3ad9-45b9-48ce-983f-b616b5d35c0a",
+                "description": "Zdjęcie"
+            }
+        ]
+    ]
 }

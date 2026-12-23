@@ -12,5 +12,51 @@
     "source_end_date": "2026-09-12 14:00:00",
     "source_start_date": "2026-09-12 12:00:00",
     "attended_count": 11,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Piętaszek",
+            "text": "W ok 40 minut uzbierałem 3 worki, więc tempo wskazuje na poziom zasyfienia terenu. 🙃",
+            "log": "https://coord.info/GL1HB3BXT"
+        },
+        {
+            "author": "barucci",
+            "text": "Śmieci tutaj od groma, więc super, że udało się mi zebrać aż 4 worki. Zawsze to 4 worki śmieci mniej w terenie! 😄",
+            "log": "https://coord.info/GL1HB2RW2"
+        },
+        {
+            "author": "jjacek_kaczmarczyk",
+            "text": "Cieszę się, że razem mogliśmy zrobić coś dobrego dla okolicy.",
+            "log": "https://coord.info/GL1HB473Q"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBWEFD/938c181474fc4dfb28a1123112232646b8a205a01294f33dad0934fc4a90f99d.jpg",
+        "id": "7d2a323e-aa61-46c3-a39e-3c1c4ece0acf",
+        "source": "https://img.geocaching.com/cache/log/large/7d2a323e-aa61-46c3-a39e-3c1c4ece0acf.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=df98532a-1117-4aa6-9a42-518b4ef36571",
+        "description": "Zdjęcie 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBWEFD/d6f430e6d00584b774ca32f991145a5dcd434b977ed7ca32cd52c0819d8c4d14.jpg",
+                "id": "0d518115-a4eb-4e42-a66f-46df310e80aa",
+                "source": "https://img.geocaching.com/cache/log/large/0d518115-a4eb-4e42-a66f-46df310e80aa.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=df98532a-1117-4aa6-9a42-518b4ef36571",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBWEFD/5d76ea50418f02bc1b007f606543fba808398e987a81f69c74bc9e30381c8f53.jpg",
+                "id": "b2ff1941-945d-4476-9584-2d82b74421a8",
+                "source": "https://img.geocaching.com/cache/log/large/b2ff1941-945d-4476-9584-2d82b74421a8.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=389044b0-0240-489b-add9-e01e5d878a07",
+                "description": "Zdjęcie 2"
+            }
+        ]
+    ]
 }

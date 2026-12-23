@@ -12,5 +12,22 @@
     "source_end_date": "2026-06-25 15:15:00",
     "source_start_date": "2026-06-25 14:45:00",
     "attended_count": 3,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "ElKaMiRo",
+            "text": "I tak kolejny event z Mistrzem Fotografii za nami.",
+            "log": "https://coord.info/GL1GTHHKG"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBR86E/f37506a937fb16ff57e2c90d3699259ecb3d3876f3e6bbc9a3adc4593e50022a.jpg",
+        "id": "042d976d-e9f8-4285-a447-e90f9c772cbd",
+        "source": "https://img.geocaching.com/cache/log/large/042d976d-e9f8-4285-a447-e90f9c772cbd.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=85c6845b-ee19-461f-bfd8-d90ca7c47170",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": []
 }

@@ -12,5 +12,51 @@
     "source_end_date": "2026-11-29 12:30:00",
     "source_start_date": "2026-11-29 12:00:00",
     "attended_count": 9,
-    "mniam_count": 3
+    "mniam_count": 3,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Było zimowo i bajecznie, smacznie i wesoło 😊",
+            "log": "https://coord.info/GL1HQAZRD"
+        },
+        {
+            "author": "holdasy",
+            "text": "Nie powiem, byłem lekko zaskoczony. Tak pozytywnie zaskoczony. Nawet słodko pozytywnie zaskoczony.",
+            "log": "https://coord.info/GL1HQ9V92"
+        },
+        {
+            "author": "soratte",
+            "text": "bardzo mily event urodzinowy, {MNIAM} i pogaduchy na trzaskającym mrozie.",
+            "log": "https://coord.info/GL1HQAN41"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC0GA8/140fc9ee154556e14a3abe914b2e6b4d2dcb1ebca32499991fbb9129de6a353c.jpg",
+        "id": "3363c576-287c-4a6c-8d62-f070cd7198ef",
+        "source": "https://img.geocaching.com/cache/log/large/3363c576-287c-4a6c-8d62-f070cd7198ef.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5b0eb011-70f2-42e9-93c9-9bb9e43864a3",
+        "description": "Zdjęcie 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCC0GA8/4a42c497a4b5acd777d127c30e98af2b09b205c280f75c42cad7d9901afc75d6.jpg",
+                "id": "0db29f8f-6124-4dcc-83ce-de38baa75af9",
+                "source": "https://img.geocaching.com/cache/log/large/0db29f8f-6124-4dcc-83ce-de38baa75af9.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3b2de9a0-28aa-475c-90f5-8cc33752523f",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC0GA8/77c67031e91211d7641f20150a940899ed479cba22472b64ec4be7f7e02cbd7d.jpg",
+                "id": "7d46115f-3678-4760-9971-64db9d36bb76",
+                "source": "https://img.geocaching.com/cache/log/large/7d46115f-3678-4760-9971-64db9d36bb76.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d25a9848-1741-4f51-b623-ef061b38906c",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ]
 }

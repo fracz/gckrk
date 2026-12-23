@@ -12,5 +12,58 @@
     "source_end_date": "2026-04-25 19:00:00",
     "source_start_date": "2026-04-25 18:00:00",
     "attended_count": 31,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBK1X5/6227317284654c4f181c923cfcf7ca70ad9f446052d5e49a0bf5ddb5bcfe1a5e.jpg",
+        "id": "61538b36-6028-4b9c-8b50-23fde029c69b",
+        "source": "https://img.geocaching.com/cache/log/large/61538b36-6028-4b9c-8b50-23fde029c69b.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=e6719230-b87c-4c65-8856-00932f7918bb",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBK1X5/69c703327e093ae1ba735460be0cfcf1aa8af19f680872154e075933892abef6.jpg",
+                "id": "7cdf5c80-886f-4375-89ea-ae6fa86b5e7d",
+                "source": "https://img.geocaching.com/cache/log/large/7cdf5c80-886f-4375-89ea-ae6fa86b5e7d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e6719230-b87c-4c65-8856-00932f7918bb",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBK1X5/69db80fa77746e1513534b13514e3521500b712b4f959b4dcc2d1aaaaa847d7c.jpg",
+                "id": "adfbddb4-c860-4813-b90b-acf01c9c129c",
+                "source": "https://img.geocaching.com/cache/log/large/adfbddb4-c860-4813-b90b-acf01c9c129c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e6719230-b87c-4c65-8856-00932f7918bb",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBK1X5/8ca1c846d8d865d2aeb2470b3760ff49ef033a6c1b8ed511eb1d6d886c13c1bc.jpg",
+                "id": "6aa28983-86c2-428b-8cb6-7b025f881738",
+                "source": "https://img.geocaching.com/cache/log/large/6aa28983-86c2-428b-8cb6-7b025f881738.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=12288b5a-4b48-4e6c-9593-cf17bfd94da3",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "karmati",
+            "text": "Była okazja pogadać, powspominać i spotkać znajomych keszerów, których dawno nie widziałem – takie chwile zdecydowanie mają swój klimat 👍",
+            "log": "https://coord.info/GL1GD1W2W"
+        },
+        {
+            "author": "jano.vb",
+            "text": "Piękna podróż i mnóstwo wrażeń. Będzie co wspominać :-).",
+            "log": "https://coord.info/GL1GDQQ1R"
+        },
+        {
+            "author": "Richterovci",
+            "text": "Dziękujemy za organizację i za to, że nas tu zabraliście. Pozdrowienia ze Słowacji",
+            "log": "https://coord.info/GL1GGH04D"
+        }
+    ]
 }

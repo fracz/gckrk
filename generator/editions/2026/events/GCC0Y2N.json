@@ -12,5 +12,74 @@
     "source_end_date": "2026-12-14 17:30:00",
     "source_start_date": "2026-12-14 17:00:00",
     "attended_count": 8,
-    "mniam_count": 6
+    "mniam_count": 6,
+    "quotes": [
+        {
+            "author": "Fishu",
+            "text": "Przy blasku nastrojowych światełek rozgrzewaliśmy się herbatką z miodem i kosztowaliśmy przeróżnych pierniczkowych pyszności.",
+            "log": "https://coord.info/GL1HRM0DK"
+        },
+        {
+            "author": "kretes",
+            "text": "Śnieżna zima, lekki mróz, nastrojowe lampiony, pyszna herbata i sympatyczne towarzystwo to świetny przepis na rewelacyjny event.",
+            "log": "https://coord.info/GL1HRM0DR"
+        },
+        {
+            "author": "soratte",
+            "text": "pierniczki niesamowite, próbowałem wszystkie, najbardziej rewelacyjnie mi {MNIAM} smakowały te środkowe :)",
+            "log": "https://coord.info/GL1HRM0DV"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC0Y2N/30666b08c0071270fb850c4763e4bec4fbc10f202b1f46a281f9fecdabb770d5.jpg",
+        "id": "ed508860-a028-4f85-a553-0d68f4099bfc",
+        "source": "https://img.geocaching.com/cache/log/large/ed508860-a028-4f85-a553-0d68f4099bfc.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=3f8d0f65-7cb9-425e-a690-1d7025f1e009",
+        "description": "fishu 6",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCC0Y2N/b2ff196ffed11371948e5476a3b7bb89422c6ae8ad5bf08686a3e8ef057008a8.jpg",
+                "id": "d30f0a8d-7cce-472a-9aaa-92c0fec87f6d",
+                "source": "https://img.geocaching.com/cache/log/large/d30f0a8d-7cce-472a-9aaa-92c0fec87f6d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3f8d0f65-7cb9-425e-a690-1d7025f1e009",
+                "description": "fishu 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC0Y2N/0da27170cd026d03d8a6fb299947ca3d195710b16c7f1277b94a4fb38d6e19f5.jpg",
+                "id": "80f491be-982b-47d0-b2aa-f4c920f08832",
+                "source": "https://img.geocaching.com/cache/log/large/80f491be-982b-47d0-b2aa-f4c920f08832.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b41afa3f-dd3f-4d0c-9ad0-afa2a1fc7156",
+                "description": "Zdjęcie 1"
+            },
+            {
+                "path": "media/events/GCC0Y2N/2ea6d7957730ac6fca7c4fafa560df36c00161416217e1be0f259832b1013ffb.jpg",
+                "id": "e94e73bb-2a49-45df-b36b-49530d40b7d7",
+                "source": "https://img.geocaching.com/cache/log/large/e94e73bb-2a49-45df-b36b-49530d40b7d7.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3f8d0f65-7cb9-425e-a690-1d7025f1e009",
+                "description": "fishu 5"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC0Y2N/aadcb11b16a9dc9cb4151b7017196fe8e92464190c3e4fa6de654ee4a97be86b.jpg",
+                "id": "0532c5a5-7321-4884-88b0-8e010bfaeefa",
+                "source": "https://img.geocaching.com/cache/log/large/0532c5a5-7321-4884-88b0-8e010bfaeefa.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=c7ec0bea-2888-402d-aabc-ab0e74af60e1",
+                "description": "Zdjęcie 2"
+            },
+            {
+                "path": "media/events/GCC0Y2N/4c6832eeec32f4841adaed28949526219314ac6a2a4705acc3469b9b05002c2f.jpg",
+                "id": "73725bd0-6601-48bb-b2d2-33300f9ad257",
+                "source": "https://img.geocaching.com/cache/log/large/73725bd0-6601-48bb-b2d2-33300f9ad257.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3f8d0f65-7cb9-425e-a690-1d7025f1e009",
+                "description": "fishu 4"
+            }
+        ]
+    ]
 }

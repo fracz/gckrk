@@ -12,5 +12,51 @@
     "source_end_date": "2026-05-01 09:00:00",
     "source_start_date": "2026-05-01 08:30:00",
     "attended_count": 25,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "cover": {
+        "path": "media/events/GCBNA87/c4b1b4f1ef534c1a60b1d91eadfa1f4e7e860a79fcbca0b7d4e42f89159fc40d.jpg",
+        "id": "767ec50f-d4fb-4b9a-a297-b7562aa6febd",
+        "source": "https://img.geocaching.com/cache/log/large/767ec50f-d4fb-4b9a-a297-b7562aa6febd.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5330374a-f1c0-4164-abe4-48a8a74c375c",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBNA87/e63cafb8d1cecc9dd31ca69069e856fd6e67f8e1fe2afa96c9fb4c27759bf64b.jpg",
+                "id": "c6324801-6978-483c-8dd9-539b55ee890a",
+                "source": "https://img.geocaching.com/cache/log/large/c6324801-6978-483c-8dd9-539b55ee890a.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=920340f7-31d2-4e26-85b4-6ec5a86b22a9",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBNA87/b6cf349dcabf6cd4abbcb4fafb9104a5173fc47a585539d686b41fb4cfce1f4d.jpg",
+                "id": "9fad1691-ed32-4c58-ba6b-a226c0820aa3",
+                "source": "https://img.geocaching.com/cache/log/large/9fad1691-ed32-4c58-ba6b-a226c0820aa3.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=5330374a-f1c0-4164-abe4-48a8a74c375c",
+                "description": "fishu 4"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Fishu",
+            "text": "Pogoda jak na zamówienie, do tego smaczne serniczki {mniam}, sympatyczne towarzystwo i kawa.",
+            "log": "https://coord.info/GL1GE6JJ4"
+        },
+        {
+            "author": "kluczdoskarbu",
+            "text": "Dzień zaczynamy od eventu Tomka, na którym jemy pyszny sernik i przygotowujemy się na cały dzień wyprawy.",
+            "log": "https://coord.info/GL1GE2XQ5"
+        },
+        {
+            "author": "Quard32",
+            "text": "Majówka oficjalnie rozpoczęta – i to w bardzo dobrym stylu 😄 bardzo dobre serniczki i towarzystwo znakomite, więc spedziliśmy czas w świetnej atmosferze.",
+            "log": "https://coord.info/GL1GE5CCR"
+        }
+    ]
 }

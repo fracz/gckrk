@@ -12,5 +12,58 @@
     "source_end_date": "2026-06-10 17:00:00",
     "source_start_date": "2026-06-10 16:00:00",
     "attended_count": 5,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Abramelin",
+            "text": "Ze względu na przechodzące fale deszczu nie udało się zrealizować wszystkich zaplanowanych działań, ale te najważniejsze i najtrudniejsze zostały wykonane.",
+            "log": "https://coord.info/GL1GR072R"
+        },
+        {
+            "author": "Gwiazdeczka_",
+            "text": "Mimo że pogoda nas nie rozpieszczała i deszcz towarzyszył nam przez cały czas, energia uczestników była niesamowita 😁",
+            "log": "https://coord.info/GL1GQCF0H"
+        },
+        {
+            "author": "Peter_PL",
+            "text": "Pomimo bardzo niekożystnej pogody udało się uprzątnąć wyznaczony teren wokół ruin zamku przed turniejem rycerskim.",
+            "log": "https://coord.info/GL1GQV2PH"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBQCGT/22d6b7d475ca14424e1665d503852cd95034f803506dda7ec397ca83b27c56bf.jpg",
+        "id": "102e2aed-9331-45c3-9865-9f195dfbc36f",
+        "source": "https://img.geocaching.com/cache/log/large/102e2aed-9331-45c3-9865-9f195dfbc36f.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5aa7afd6-de61-4e55-b117-e09c91df6533",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBQCGT/d682b7ba664464879be1dee5672cf3aa0c88f356ede899f2451db6a8ebb322f3.jpg",
+                "id": "5cf12675-94cd-46d2-8c5c-fcf44c52ad66",
+                "source": "https://img.geocaching.com/cache/log/large/5cf12675-94cd-46d2-8c5c-fcf44c52ad66.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=5aa7afd6-de61-4e55-b117-e09c91df6533",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBQCGT/919bd8ce6f70251c2b53c9633df2708d0d439bf834422ad299740db8b2297c38.jpg",
+                "id": "d7bfb8a8-80dc-4359-a9fc-5311d7542228",
+                "source": "https://img.geocaching.com/cache/log/large/d7bfb8a8-80dc-4359-a9fc-5311d7542228.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e0dd7dc1-0fe1-44a3-a08b-43815f648eff",
+                "description": "Zdjęcie 3"
+            },
+            {
+                "path": "media/events/GCBQCGT/8e9e7a90950cf90a4002e2e19bb021c6dd0a4b9118d71445065d28d555700f8a.jpg",
+                "id": "b12679cb-f6ca-4014-acab-fdd35004ceab",
+                "source": "https://img.geocaching.com/cache/log/large/b12679cb-f6ca-4014-acab-fdd35004ceab.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e0dd7dc1-0fe1-44a3-a08b-43815f648eff",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ]
 }

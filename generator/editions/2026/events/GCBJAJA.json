@@ -12,5 +12,74 @@
     "source_end_date": "2026-09-12 16:30:00",
     "source_start_date": "2026-09-12 16:00:00",
     "attended_count": 13,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "daksya",
+            "text": "Były krowy, były kowgerlki i kowboje, był nawet koń!",
+            "log": "https://coord.info/GL1HB70J2"
+        },
+        {
+            "author": "kretes",
+            "text": "Byłam częścią literek trzy lata temu, kręciłam parasolem dwa lata temu i galopowałam ;) po Błoniach w kowbojskim kapeluszu w tym roku.",
+            "log": "https://coord.info/GL1HB5PZ3"
+        },
+        {
+            "author": "hedonic",
+            "text": "Sam event dość zabawny, kolorowy i okraszony licznymi przebraniami. Cieszy bardzo, że niemal wszyscy przybyli z akcentami tematycznymi.",
+            "log": "https://coord.info/GL1HB6KVW"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBJAJA/3f82bae59a8e0a905c7b4634fda896251e5bbbe654c386ec80dc4013d763f16f.jpg",
+        "id": "50afa370-6eed-45a9-89c1-15eb467385ca",
+        "source": "https://img.geocaching.com/cache/log/large/50afa370-6eed-45a9-89c1-15eb467385ca.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=79347fd3-a56d-4f67-9ceb-8df09db8cabd",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJAJA/0e94577edd585bc202b8605026f262a43b5f9b5136b91b8c6e2f229818c8ba09.jpg",
+                "id": "8784ce05-e007-4f0d-8e5c-5fdf49695a4d",
+                "source": "https://img.geocaching.com/cache/log/large/8784ce05-e007-4f0d-8e5c-5fdf49695a4d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=84272dff-0c71-4228-92c3-b297a2803c19",
+                "description": "Event / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJAJA/91f6f57ae585573e8511aea232f9d1fb3d5c3869fe86ef2788b526b720dae06c.jpg",
+                "id": "a7f79bad-969e-49c3-971d-0c61da8eaadc",
+                "source": "https://img.geocaching.com/cache/log/large/a7f79bad-969e-49c3-971d-0c61da8eaadc.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=eb0bb471-2415-41b5-a3c8-1196b9eb6ff4",
+                "description": "Krowi Dziki Zachód"
+            },
+            {
+                "path": "media/events/GCBJAJA/28b31b81bd1b654ac4e19db11e3c93a7f5f18a81e3a1887942e77a6c3077dc13.jpg",
+                "id": "e0da1831-28b9-48a8-af7c-28ed04ceb444",
+                "source": "https://img.geocaching.com/cache/log/large/e0da1831-28b9-48a8-af7c-28ed04ceb444.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b129a0de-a580-476e-be74-ef1f67f12602",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJAJA/a73cfc7940a0839285afb75d85d6058da8c63eb17234f5015a7fc218e83a7c5b.jpg",
+                "id": "4cf89f7b-914d-41d1-8615-2c55ed3191dc",
+                "source": "https://img.geocaching.com/cache/log/large/4cf89f7b-914d-41d1-8615-2c55ed3191dc.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=acbc5ffb-9019-466e-8432-93603540501f",
+                "description": "fishu 4"
+            },
+            {
+                "path": "media/events/GCBJAJA/67d1dac330b447c040aedf9c5b2e9ee5377d1ce844610d9332a936c77fdb42cb.jpg",
+                "id": "2ff1985a-bbd4-4fe1-bfd2-28434937f35b",
+                "source": "https://img.geocaching.com/cache/log/large/2ff1985a-bbd4-4fe1-bfd2-28434937f35b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=84272dff-0c71-4228-92c3-b297a2803c19",
+                "description": "Event (2) / Majki_Obbi"
+            }
+        ]
+    ]
 }

@@ -12,5 +12,74 @@
     "source_end_date": "2026-08-22 14:00:00",
     "source_start_date": "2026-08-22 09:00:00",
     "attended_count": 24,
-    "mniam_count": 2
+    "mniam_count": 2,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Świetnie było zobaczyć się z wieloma znajomymi 😁 A dzięki GeoBingo można było poznać nowych keszerów albo zobaczyć tych, których dotychczas kojarzyło się tylko z nicku 😉",
+            "log": "https://coord.info/GL1H6WRHM"
+        },
+        {
+            "author": "HugeBeck",
+            "text": "Stoiska partnerów, zbieranie pieczątek, geobingo, nowe kesze, labki, wykłady, wycieczki... Fiu, fiu...",
+            "log": "https://coord.info/GL1H77W4F"
+        },
+        {
+            "author": "Emson_",
+            "text": "Atrakcje, które zostały przygotowane pozwoliły nam spędzić na mega kilka godzin i bawić się bardzo dobrze. Ukłony w stronę organizatorów. Serdecznie pozdrawiam z Krakowa.",
+            "log": "https://coord.info/GL1H6ZMCQ"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCAYYYY/fcc401b5d7a1885303183fbe763e1834e0b21c49339664e9dd3a987423c492f4.jpg",
+        "id": "033e8690-8e0c-4fa4-aff3-585f605b34e3",
+        "source": "https://img.geocaching.com/cache/log/large/033e8690-8e0c-4fa4-aff3-585f605b34e3.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2c6328d9-6a82-4c74-a2dd-18a1b655771e",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCAYYYY/2690252cd62d7acbeee35f239c61da2931159a4237094a4224522d6e671d3b58.jpg",
+                "id": "20b6fc90-7af1-4681-b7da-dbb8436441d9",
+                "source": "https://img.geocaching.com/cache/log/large/20b6fc90-7af1-4681-b7da-dbb8436441d9.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=2c6328d9-6a82-4c74-a2dd-18a1b655771e",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCAYYYY/985d96439743c6032d87b5f35f174529a00c75131e645e9d05be129bc0e9466b.jpg",
+                "id": "05aec299-89bf-4ae7-86e2-6408eac0bc7d",
+                "source": "https://img.geocaching.com/cache/log/large/05aec299-89bf-4ae7-86e2-6408eac0bc7d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=adc6f48d-6593-4985-a56e-593a330f22ae",
+                "description": "Zdjęcie 3"
+            },
+            {
+                "path": "media/events/GCAYYYY/9aeb9ed87c3c7be3d1a4b245932818c336d31e1ba514e7f30c161b8e8ae1db18.jpg",
+                "id": "21bc81bb-2b07-45bd-80d2-96d003c5ca14",
+                "source": "https://img.geocaching.com/cache/log/large/21bc81bb-2b07-45bd-80d2-96d003c5ca14.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=bbcdf64d-e707-4f9c-8dcf-45a6e949b73b",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCAYYYY/dffaad264a38117cd8026ffc7a67420c61c57c0738d6ba50f9f20a6c672bea79.jpg",
+                "id": "332087f8-9cba-4dfd-96e6-28861fd6ac32",
+                "source": "https://img.geocaching.com/cache/log/large/332087f8-9cba-4dfd-96e6-28861fd6ac32.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=97c90a33-3c94-445f-8b0a-648341ba8fea",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCAYYYY/5f441c68301cd7f6ba9140b47cf94479f66b21a507211a6f87c84126cf7b6275.jpg",
+                "id": "0467657c-260a-4722-b1d7-06348a11511d",
+                "source": "https://img.geocaching.com/cache/log/large/0467657c-260a-4722-b1d7-06348a11511d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=bc76b7e0-a7f0-45df-b138-e0b03e10b099",
+                "description": ""
+            }
+        ]
+    ]
 }

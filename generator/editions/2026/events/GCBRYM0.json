@@ -12,5 +12,81 @@
     "source_end_date": "2026-07-13 19:00:00",
     "source_start_date": "2026-07-13 17:00:00",
     "attended_count": 26,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "quotes": [
+        {
+            "author": "KaMa_Team",
+            "text": "Piękne zdjęcia i filmiki... pewnie wrażenia organizatorów na żywo jeszcze piękniejsze... zazdraszczam... mnie najbardziej podobały się zwierzątka xD, szczególnie surykatki, gepardziki i słonie.",
+            "log": "https://coord.info/GL1GXX8P5"
+        },
+        {
+            "author": "Quard32",
+            "text": "Było dużo pięknych widoków, zwierząt, zabawnych historii i różnych ciekawostek, których raczej nie znajdzie się w zwykłym przewodniku.",
+            "log": "https://coord.info/GL1HHZR1N"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Niesamowite opowieści i niesamowite zdjęcia. Czekam na więcej podróży we wszystkie możliwe kierunki tych podróżników i zamierzam chodzić na wszystkie slajdowiska :)",
+            "log": "https://coord.info/GL1GXVBMJ"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBRYM0/268a00500bde130f327bc61e31e6b0754c1860149e5481fe81482e6a39d4b302.jpg",
+        "id": "5351e5fb-cfe4-4462-904a-c00f0419c790",
+        "source": "https://img.geocaching.com/cache/log/large/5351e5fb-cfe4-4462-904a-c00f0419c790.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=eefad704-5a74-4256-818e-0167e48090cd",
+        "description": "Zdjęcie 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBRYM0/aefadba7ca0b3a164954a04414ac5d20e38596f69d6a30c3ab9a2a4f7e06b680.jpg",
+                "id": "039f8cd7-d1cc-4728-bcf5-795157feffc8",
+                "source": "https://img.geocaching.com/cache/log/large/039f8cd7-d1cc-4728-bcf5-795157feffc8.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fb774ba8-644d-4315-bfb7-0c65ef2b8012",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBRYM0/9c5cff41e816233d009da47c424ddece9a9a6d061a47c50339292357459410cb.jpg",
+                "id": "212fd824-60c6-40b4-8a13-cbec8a0ccecf",
+                "source": "https://img.geocaching.com/cache/log/large/212fd824-60c6-40b4-8a13-cbec8a0ccecf.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=291a72ac-cf32-49c0-b0f8-8e9979009426",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBRYM0/8b463157e5fedba64c63a7ae752710f9ec20fd2e516496823eaaf5b9656d9fee.jpg",
+                "id": "f62b30ec-1d6b-4d61-9645-c31ac3325cfa",
+                "source": "https://img.geocaching.com/cache/log/large/f62b30ec-1d6b-4d61-9645-c31ac3325cfa.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=80dfdff6-e17f-41cb-9beb-02ddd630bc5a",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBRYM0/106f57e697203298308b871f6873476b2ab218bde943b769b3358b54dd0911ee.jpg",
+                "id": "7a27bc0e-938a-4837-aa04-9493af38d52b",
+                "source": "https://img.geocaching.com/cache/log/large/7a27bc0e-938a-4837-aa04-9493af38d52b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=80dfdff6-e17f-41cb-9beb-02ddd630bc5a",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBRYM0/bade57337a96ce70102b5a8380812145d961e8f725b1e10fb9085e2670920e2c.jpg",
+                "id": "48be418a-d8e7-4501-a01b-19d1983b4162",
+                "source": "https://img.geocaching.com/cache/log/large/48be418a-d8e7-4501-a01b-19d1983b4162.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=eefad704-5a74-4256-818e-0167e48090cd",
+                "description": "Zdjęcie 2"
+            },
+            {
+                "path": "media/events/GCBRYM0/63c8dcfe6586971c3fd460d68683ae4a520d8da1dda61f9ecf5b2c17d05c2dee.jpg",
+                "id": "f908537f-cd3b-4314-87b8-25bfe7eed088",
+                "source": "https://img.geocaching.com/cache/log/large/f908537f-cd3b-4314-87b8-25bfe7eed088.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fb774ba8-644d-4315-bfb7-0c65ef2b8012",
+                "description": ""
+            }
+        ]
+    ]
 }

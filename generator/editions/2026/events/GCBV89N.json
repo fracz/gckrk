@@ -12,5 +12,58 @@
     "source_end_date": "2026-08-16 14:45:00",
     "source_start_date": "2026-08-16 13:00:00",
     "attended_count": 11,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "Zadziwiająco dużo udało się dziś śmieci zebrać, worki szybko się wypełniały.",
+            "log": "https://coord.info/GL1H5MY3R"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Nazbieraliśmy w sumie kilka worków odpadów przeróżnego typu: butelki, puszki, słoiki, odpady budowlane, elementy kabli, a nawet trafiła się jakaś kuchenka turystyczna 😓",
+            "log": "https://coord.info/GL1HDGJVE"
+        },
+        {
+            "author": "jjacek_kaczmarczyk",
+            "text": "To była naprawdę świetna ekipa i bardzo się cieszę, że mogliśmy wspólnie zrobić coś dobrego dla tego miejsca.",
+            "log": "https://coord.info/GL1H5JQ16"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBV89N/2de4fbf6c51427b46054824b5ce322d8f32aa2f79d796ca9a0d4f623a8ac74a7.jpg",
+        "id": "70fec4e1-7f2d-424c-a6e7-a1879671eb98",
+        "source": "https://img.geocaching.com/cache/log/large/70fec4e1-7f2d-424c-a6e7-a1879671eb98.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=6ea2c760-1917-4702-9c1e-2bc24975136c",
+        "description": "fishu 6",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBV89N/e5cb122bad61d4b74513d9cb42490d2da19362599cba4031de02eb791fa6c460.jpg",
+                "id": "88f2bb51-e15e-4c82-9952-34cb094372e4",
+                "source": "https://img.geocaching.com/cache/log/large/88f2bb51-e15e-4c82-9952-34cb094372e4.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=6ea2c760-1917-4702-9c1e-2bc24975136c",
+                "description": "fishu 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBV89N/a0c524767078dcde6b5e3e00c65ee5af5a509987fb423a4df1adf43900686bba.jpg",
+                "id": "5856b4ee-d720-457c-a85a-90f8702aacd8",
+                "source": "https://img.geocaching.com/cache/log/large/5856b4ee-d720-457c-a85a-90f8702aacd8.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b4c82122-b198-41ff-9bad-11ecc7e7d481",
+                "description": "Zbiórka śmieci"
+            },
+            {
+                "path": "media/events/GCBV89N/18c7f66d28edde481b1f6b6bc438c20965ceb4d9945f92313c8908e8aa8d9f3d.jpg",
+                "id": "b6b21b5a-07fc-441f-95a1-1c8104bce1d6",
+                "source": "https://img.geocaching.com/cache/log/large/b6b21b5a-07fc-441f-95a1-1c8104bce1d6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3b2451a4-6b6e-4930-aa00-bb726b4424ac",
+                "description": "Image"
+            }
+        ]
+    ]
 }

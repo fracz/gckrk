@@ -76,7 +76,7 @@ function gallerySave(string $dir, array $items, string $gc, bool $complete, stri
     if ($temp === false || file_put_contents($temp, $html) !== strlen($html) || !rename($temp, "$dir/index.html")) fail('Nie można zapisać przeglądu galerii');
 }
 
-function collectGallery(string $year, string $gc, string $config): void {
+function collectGallery(string $year, string $gc, string $config, ?int $limit = null): void {
     edition($year);
     $gc = code($gc);
     $dir = ROOT . "/cache/galleries/$year/$gc";
@@ -104,6 +104,11 @@ function collectGallery(string $year, string $gc, string $config): void {
             $link = $xp->query('//*[@id="ctl00_ContentBody_GalleryItems_LinkVisit"]')->item(0);
             if (!$link || !preg_match('~/geocache/' . preg_quote($gc, '~') . '(?:[/?_]|$)~i', $link->getAttribute('href'))) fail('Odpowiedź nie jest galerią wskazanego eventu');
             $table = $xp->query('//*[@id="ctl00_ContentBody_GalleryItems_DataListGallery"]')->item(0);
+            if (!$table && $pages === 0 && $xp->query('//p[normalize-space(.)="Sorry. There were no gallery images available."]')->length > 0) {
+                $pages = 1;
+                $expectedTotal = 0;
+                break;
+            }
             if (!$table) fail('Nie rozpoznano listy zdjęć; galeria może być niedostępna lub format się zmienił');
             $pages++;
             $plain = preg_replace('/\\s+/u', ' ', $doc->textContent);
@@ -155,6 +160,12 @@ function collectGallery(string $year, string $gc, string $config): void {
                 $item['sha256'] = hash_file('sha256', $existing);
                 $items[$id] = $item;
                 gallerySave($dir, $items, $gc, false, 'Pobieranie w toku lub niepełne.');
+                if ($limit !== null && count($seen) >= $limit) {
+                    $message = "Pobrano do $limit zdjęć; galeria jest niepełna.";
+                    gallerySave($dir, $items, $gc, false, $message);
+                    echo "$message\nPrzegląd: $dir/index.html\n";
+                    return;
+                }
             }
             if ($pages < $last) {
                 $target = null;

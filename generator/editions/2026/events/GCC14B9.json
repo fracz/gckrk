@@ -12,5 +12,51 @@
     "source_end_date": "2026-12-20 12:45:00",
     "source_start_date": "2026-12-20 12:15:00",
     "attended_count": 14,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Wychodzi na to, że każda okazja jest dobra, aby się spotkać - bez względu na to, czy wypada akurat dzień serka wiejskiego, dzień ciasta, czy dzień ryby 😊",
+            "log": "https://coord.info/GL1HTC4M9"
+        },
+        {
+            "author": "Fishu",
+            "text": "Były ploteczki o rybnych potrawach wigilijnych, przepisy na śledzie z boczniaków i miłe pogawędki.",
+            "log": "https://coord.info/GL1HT5HZ4"
+        },
+        {
+            "author": "kretes",
+            "text": "Ubłoceni (wszyscy), głodni (Michał), lekko zmęczeni ( ja) przyjechaliśmy w komplecie, żeby na tematycznej ulicy, pogadać i pośmiać się w miłym gronie.",
+            "log": "https://coord.info/GL1HT3T1A"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC14B9/20e4bdc3d0a94e05f05738939e7d21c437894f47f60ac1ab3b8018150f40175e.jpg",
+        "id": "823df480-3b9b-402a-a383-64cbc50b3520",
+        "source": "https://img.geocaching.com/cache/log/large/823df480-3b9b-402a-a383-64cbc50b3520.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=3821b95b-2dd0-4d55-b5de-94150ef2c5d1",
+        "description": "fishu 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCC14B9/e649f363a2379637cedc537cfb209fb674d5b6ba2048117a237f1296bcbef160.jpg",
+                "id": "480520d9-0eb9-4c18-b35d-9ba04a02664d",
+                "source": "https://img.geocaching.com/cache/log/large/480520d9-0eb9-4c18-b35d-9ba04a02664d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=12bf5aaf-535f-4fd5-9e62-7882682fed96",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC14B9/23e3d18f0c74bf1a7cc4ed4bcecf4e1cafaf7e651d2c059de35240250ac35296.jpg",
+                "id": "44b2e73c-dbeb-4623-9d94-b032ada31a2c",
+                "source": "https://img.geocaching.com/cache/log/large/44b2e73c-dbeb-4623-9d94-b032ada31a2c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=66b54aff-946e-4235-909b-56316107d0dc",
+                "description": ""
+            }
+        ]
+    ]
 }

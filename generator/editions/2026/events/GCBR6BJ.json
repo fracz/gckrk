@@ -12,5 +12,58 @@
     "source_end_date": "2026-06-20 15:30:00",
     "source_start_date": "2026-06-20 15:00:00",
     "attended_count": 12,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "quotes": [
+        {
+            "author": "pocztapp",
+            "text": "Potem pod \"przykrywką\" zabawy w bingo zrobił solidny egzamin wiedzowy, by na końcu sprawdzić nasze umiejętności rzutowe. Oczywiście obwarzankiem.",
+            "log": "https://coord.info/GL1GRQTEC"
+        },
+        {
+            "author": "elales",
+            "text": "Poznaliśmy historię krakowskiego obwarzanka, recepturę i technologię wypieku, a także różne kulturowe fakty i ciekawostki.",
+            "log": "https://coord.info/GL1GRW5JN"
+        },
+        {
+            "author": "falcon1984pl",
+            "text": "Bardzo dużo ciekawej teorii, potem wciągające zawody sportowe, zleciała godzinka raz dwa i nawet udało się zgarnąć tytuł króla xd",
+            "log": "https://coord.info/GL1GRNE6X"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBR6BJ/e46588d7586b392048c6b8cd97d3b11091317a1f9b5ec3ca63dc8ceef5dbef0e.jpg",
+        "id": "9fbc6747-8dcf-477b-b7d8-f3a9c458dd5c",
+        "source": "https://img.geocaching.com/cache/log/large/9fbc6747-8dcf-477b-b7d8-f3a9c458dd5c.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2031ec8f-1178-4af4-9f20-fcc574818f88",
+        "description": "GoGacekGC-Kraków-Obwarzanek Day 2026-1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBR6BJ/6dc94eb5ec5d2c159aa1ff255faaa7650f3f76cff534a0565ea8873cfab7dee2.jpg",
+                "id": "6825c2c1-7dc3-4abe-8ea1-fd2287798207",
+                "source": "https://img.geocaching.com/cache/log/large/6825c2c1-7dc3-4abe-8ea1-fd2287798207.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=31fc1c2c-b6b3-4ada-8ea7-80c84fe793ae",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBR6BJ/80d05ea26a16c17891844d69ffcbd814b0e3b65001f70b20852964f86aa47d8b.jpg",
+                "id": "ca4ff6b4-a93d-4e78-b2dd-3142f589fb0a",
+                "source": "https://img.geocaching.com/cache/log/large/ca4ff6b4-a93d-4e78-b2dd-3142f589fb0a.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=31fc1c2c-b6b3-4ada-8ea7-80c84fe793ae",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBR6BJ/4d1dad4c9effce11a17db75b973f3787aa41dfe531970ce00f706d0b68a1d5e4.jpg",
+                "id": "7d2f8446-9b50-4467-acbd-fd446bcac064",
+                "source": "https://img.geocaching.com/cache/log/large/7d2f8446-9b50-4467-acbd-fd446bcac064.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fac5b28d-163e-4e42-bf3e-955ad6e77e1f",
+                "description": "Fanfary"
+            }
+        ]
+    ]
 }

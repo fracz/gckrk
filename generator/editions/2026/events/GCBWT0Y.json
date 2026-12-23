@@ -12,5 +12,74 @@
     "source_end_date": "2026-10-31 15:00:00",
     "source_start_date": "2026-10-31 13:00:00",
     "attended_count": 9,
-    "mniam_count": 2
+    "mniam_count": 2,
+    "quotes": [
+        {
+            "author": "Zuśka_Kluśka",
+            "text": "Owner stanął na wysokości zadania i przygotował mnóstwo świetnych gier oraz zabaw – zarówno dla najmłodszych, jak i dla nieco starszych uczestników, więc nikt nie miał czasu na nudę.",
+            "log": "https://coord.info/GL1HT7GD6"
+        },
+        {
+            "author": "kretes",
+            "text": "Próbowałam żelowych zębów wampira i były {MNIAM} . Były słodycze i był Psikus czyli prawdziwy Halloween.",
+            "log": "https://coord.info/GL1HKPR9Y"
+        },
+        {
+            "author": "SoniaMania",
+            "text": "Dach hali był idealnym miejscem na konkurencje m.in. rzut do dyni i latanie na duchu :D",
+            "log": "https://coord.info/GL1HKPAA7"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBWT0Y/f64e6af3e1dcb910bb614759b2618460b9a12b0b03e5bc885fa663e0c4c3d9bd.jpg",
+        "id": "4ec1d6d1-ae93-4862-a05d-e3f6d19f06c3",
+        "source": "https://img.geocaching.com/cache/log/large/4ec1d6d1-ae93-4862-a05d-e3f6d19f06c3.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2166f4ff-8074-453a-8d45-4b6e23b283bb",
+        "description": "Zdjęcie 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBWT0Y/6f576a367f6990bcffb943b3dcfa035e8ff2cacbac45df9ed9d54f8bea15eb75.jpg",
+                "id": "0d01fab3-d034-4a26-a00b-b9207362a1f1",
+                "source": "https://img.geocaching.com/cache/log/large/0d01fab3-d034-4a26-a00b-b9207362a1f1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=10e82cc5-fd85-43a7-8dbc-bbeb54e4d2d5",
+                "description": "Zdjęcie 7"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBWT0Y/08b2e87ed61f996e3679574fd9e2ceb93c3e0857c7f446f4046a115df1d84927.jpg",
+                "id": "723277d3-1b97-4ee2-b820-01bc3fd58174",
+                "source": "https://img.geocaching.com/cache/log/large/723277d3-1b97-4ee2-b820-01bc3fd58174.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=2166f4ff-8074-453a-8d45-4b6e23b283bb",
+                "description": "Zdjęcie 6"
+            },
+            {
+                "path": "media/events/GCBWT0Y/f5ab06c0875880e0c00b1d67af3862079805f077088065e083cf3fda6da4f62f.jpg",
+                "id": "08d09da9-7227-476f-a368-3ddb7c3ff3f4",
+                "source": "https://img.geocaching.com/cache/log/large/08d09da9-7227-476f-a368-3ddb7c3ff3f4.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=2166f4ff-8074-453a-8d45-4b6e23b283bb",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBWT0Y/79b9d1a3ef72124c690f2530b93bc9401d3fcc9fcd280b2ef4cb0ea3e2a099df.jpg",
+                "id": "c69f8c04-1e81-44a5-ab85-3507274bc77e",
+                "source": "https://img.geocaching.com/cache/log/large/c69f8c04-1e81-44a5-ab85-3507274bc77e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=8b5299fe-2f62-426a-b68e-5d3275109d87",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBWT0Y/e481aedcc4e3d716bb4e1d3517c4d2958125d6fdebf2de98ca92ffe3bb41ed71.jpg",
+                "id": "e5ef21d7-78b1-4247-928b-1be707e1f837",
+                "source": "https://img.geocaching.com/cache/log/large/e5ef21d7-78b1-4247-928b-1be707e1f837.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=2166f4ff-8074-453a-8d45-4b6e23b283bb",
+                "description": "Zdjęcie 2"
+            }
+        ]
+    ]
 }

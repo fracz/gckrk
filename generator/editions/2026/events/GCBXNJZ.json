@@ -12,5 +12,58 @@
     "source_end_date": "2026-09-21 15:00:00",
     "source_start_date": "2026-09-21 14:00:00",
     "attended_count": 10,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Nie sądziłam, że CITO na Mydlnickiej jest AŻ TAK BARDZO POTRZEBNE 😲 🤯 Ileż tam było śmieci! Były takie zagłębia, że worki zapełniały się raz-dwa.",
+            "log": "https://coord.info/GL1HCWRF8"
+        },
+        {
+            "author": "jjacek_kaczmarczyk",
+            "text": "Udało się zebrać między innymi worki z odpadami, plastikowe opakowania, różne drobne śmieci, a nawet… walizkę",
+            "log": "https://coord.info/GL1HCVCJB"
+        },
+        {
+            "author": "Tassle_hoff",
+            "text": "Przykre widoki zdecydowanie osłodził 4-nożny keszer-słodziak Wafelek 🤩",
+            "log": "https://coord.info/GL1HCV2Q6"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBXNJZ/18b648ca44be3648442091d940302826161cd5adc324ac38e33dc0d9d77ea837.jpg",
+        "id": "47c36600-0ae1-46c6-b9b7-ca34bb013f22",
+        "source": "https://img.geocaching.com/cache/log/large/47c36600-0ae1-46c6-b9b7-ca34bb013f22.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=1f7a6807-3f09-4a9a-b3cc-fe2578756efb",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBXNJZ/055bfdb7dfc8f5aeca5763182656d17c3000f35d499c1a859157934a9409015c.jpg",
+                "id": "27d032fc-1efe-4c4e-b1e5-672be5d4f389",
+                "source": "https://img.geocaching.com/cache/log/large/27d032fc-1efe-4c4e-b1e5-672be5d4f389.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=ada88f11-d467-429a-82b6-79e0f5cd73a2",
+                "description": "Zbiórka śmieci"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBXNJZ/761139aa209427da289f78208c9bf0e020ac4f728b1cce7795eb34cc21eda458.jpg",
+                "id": "30f0bbeb-3457-4294-bf53-88c536690088",
+                "source": "https://img.geocaching.com/cache/log/large/30f0bbeb-3457-4294-bf53-88c536690088.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=ada88f11-d467-429a-82b6-79e0f5cd73a2",
+                "description": "Śmietnisko"
+            },
+            {
+                "path": "media/events/GCBXNJZ/0371b952d11e9b86245f1482e499cb743cc6769c39d19462f73f93ab06989bee.jpg",
+                "id": "dfb9879c-e7a8-4c09-9602-1c360ccaf27b",
+                "source": "https://img.geocaching.com/cache/log/large/dfb9879c-e7a8-4c09-9602-1c360ccaf27b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=cc2a94ca-a537-4ea2-9d18-1177e9af57af",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ]
 }

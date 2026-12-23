@@ -12,5 +12,58 @@
     "source_end_date": "2026-12-16 17:30:00",
     "source_start_date": "2026-12-16 17:00:00",
     "attended_count": 14,
-    "mniam_count": 5
+    "mniam_count": 5,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Jak to z końcem roku bywa, jest to czas różnorakich podsumowań i Gospodarz również przygotował zestawienie swoich spotkań w formie ładnej prezentacji.",
+            "log": "https://coord.info/GL1HRR7HV"
+        },
+        {
+            "author": "daksya",
+            "text": "Myślę, że z wieloma osobami to jeszcze nie będzie moje ostatnie spotkanie przed Świętami, ale każda okazja do spotkania jest dobra :)",
+            "log": "https://coord.info/GL1HRR7J0"
+        },
+        {
+            "author": "jjacek_kaczmarczyk",
+            "text": "Naprawdę jesteście świetną społecznością i bardzo się cieszę, że mogę być jej częścią.",
+            "log": "https://coord.info/GL1HRRE51"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC0WW0/66582ba4c13a3ea9d04430882e8dd2110fdf68cc562819735b444de724dbe601.jpg",
+        "id": "716fa1fd-ea34-45fb-9a50-8f85ab68cd07",
+        "source": "https://img.geocaching.com/cache/log/large/716fa1fd-ea34-45fb-9a50-8f85ab68cd07.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2170c4e7-d72c-4f2e-9680-d68735324a30",
+        "description": "fishu 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCC0WW0/40180801e535dafa44760daf530e8a55c2634329a38f9dba52ee2c4fcf53a0ee.jpg",
+                "id": "d2636401-c61b-4425-a6a1-9a54a368dd13",
+                "source": "https://img.geocaching.com/cache/log/large/d2636401-c61b-4425-a6a1-9a54a368dd13.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=71306490-a5bf-4386-acb6-3804b41d5d75",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC0WW0/41f3a1ae1c1573569e32c26892f6d4ef0df8b64c078c23485b1e112bf3fab4c2.jpg",
+                "id": "8921fde5-f223-4099-b60d-4fa278e7b15d",
+                "source": "https://img.geocaching.com/cache/log/large/8921fde5-f223-4099-b60d-4fa278e7b15d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d4bfd6b4-1792-4f30-8682-74e0b2544bc3",
+                "description": "Image"
+            },
+            {
+                "path": "media/events/GCC0WW0/1e957ffffa693e3a7e68817849b532127f88525a6119e39e52f28b3c736d05ac.jpg",
+                "id": "2dd9eb57-43c9-42f5-bd28-063eddbf268d",
+                "source": "https://img.geocaching.com/cache/log/large/2dd9eb57-43c9-42f5-bd28-063eddbf268d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=2170c4e7-d72c-4f2e-9680-d68735324a30",
+                "description": "fishu 2"
+            }
+        ]
+    ]
 }

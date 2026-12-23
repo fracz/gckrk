@@ -12,5 +12,22 @@
     "source_end_date": "2026-10-29 12:45:00",
     "source_start_date": "2026-10-29 12:15:00",
     "attended_count": 1,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Piętaszek",
+            "text": "Co do krużganka, to cały on i krużgankowa mądrość jeżdżą w mojej głowie😛 Zawsze razem!",
+            "log": "https://coord.info/GL1HKDYWW"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBYZAR/b4c292ba83c9036cb33ac40c9c7f1301a966d8b8942147d378bf71302cecd8bb.jpg",
+        "id": "485f7e78-2b0b-4c0b-8235-ec93e2dd1bc0",
+        "source": "https://img.geocaching.com/cache/log/large/485f7e78-2b0b-4c0b-8235-ec93e2dd1bc0.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5533bfb6-04b2-4958-8f78-21dc764a9a22",
+        "description": "",
+        "fit": "contain",
+        "position": "50% 50%"
+    },
+    "photo_sequence": []
 }

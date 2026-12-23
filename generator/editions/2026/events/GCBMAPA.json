@@ -12,5 +12,51 @@
     "source_end_date": "2026-05-04 17:30:00",
     "source_start_date": "2026-05-04 17:00:00",
     "attended_count": 14,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBMAPA/1f04804e0eda002a4a1387e90f6ed2500010b28990bd832ad981d6b3b91e95f3.jpg",
+        "id": "9375cb53-c833-416b-92b7-89e91c43e29c",
+        "source": "https://img.geocaching.com/cache/log/large/9375cb53-c833-416b-92b7-89e91c43e29c.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=3608a48a-ceff-42bf-a390-cf640c1b624e",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBMAPA/b82d41a51ab2772a7da40d5986461fda3dd935314064863dd49d0c8afe6deca8.jpg",
+                "id": "b7c467f2-4538-4073-9f18-43dcea4640fe",
+                "source": "https://img.geocaching.com/cache/log/large/b7c467f2-4538-4073-9f18-43dcea4640fe.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=a66102fa-75eb-4bca-a5bd-4c0ad641eaa8",
+                "description": "Image 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBMAPA/ddd1c1c10b3c3bb6946853d24514a6b4801321ac7737946757b869c1377a585d.jpg",
+                "id": "9405e598-71c3-4ddf-82f6-2d7d4dcd1e3b",
+                "source": "https://img.geocaching.com/cache/log/large/9405e598-71c3-4ddf-82f6-2d7d4dcd1e3b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=6fb85a2e-5386-4ea7-b1d8-a213f9001ad9",
+                "description": "logbook"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "Po dotarciu na miejsce na wstępie bardzo precyzyjnie wymieniliśmy swoje motywacje do uczestnictwa w tym evencie. My przyjechaliśmy za atrybutem krowy.",
+            "log": "https://coord.info/GL1GF71ZC"
+        },
+        {
+            "author": "Fishu",
+            "text": "Przyszedłem po krowę , wyszedłem z 57 :p.",
+            "log": "https://coord.info/GL1GF79MJ"
+        },
+        {
+            "author": "dadoskawina",
+            "text": "Urzekła mnie lokalizacja spotkania. Proszę o więcej takich z dala od hałaśliwego i zatłoczonego miasta.",
+            "log": "https://coord.info/GL1GF7GXM"
+        }
+    ]
 }

@@ -12,5 +12,51 @@
     "source_end_date": "2026-12-19 20:00:00",
     "source_start_date": "2026-12-19 19:30:00",
     "attended_count": 10,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "A ten kalendarz adwentowy z Geopulse jest absolutnie wspaniały!",
+            "log": "https://coord.info/GL1HT0YHP"
+        },
+        {
+            "author": "kranfagel",
+            "text": "Trezba robić dłuższe te eventy bo nigdy się nie kończą w czasie :D bardzo dziękuję za tak radosne i śmiechowe spotkanie przed świętami, brakowało mi tego :)",
+            "log": "https://coord.info/GL1HT0YH9"
+        },
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "Pogadaliśmy, poplotkowaliśmy i próbowaliśmy wyciągnąć od Wojtka co nas jeszcze czeka w kalendarzu, co się finalnie NIESTETY nie udało 🙃",
+            "log": "https://coord.info/GL1HT0YHA"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCC0007/a0aef960194ee638f3524b6752082b4bb53c9e1512f4e67dfc188ea31ea11d1f.jpg",
+        "id": "75c8da00-8fa0-49e5-8e7a-d46bbe286456",
+        "source": "https://img.geocaching.com/cache/log/large/75c8da00-8fa0-49e5-8e7a-d46bbe286456.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=54722c6a-bde0-4983-9ea8-04d084f18d5f",
+        "description": "fishu 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCC0007/bd0ab8b9b0eba358929f0a731d086932f0c7f96f8d280cabed2437df677c7dc9.jpg",
+                "id": "7b5730d1-26a3-4374-92ec-b8c6aa17856c",
+                "source": "https://img.geocaching.com/cache/log/large/7b5730d1-26a3-4374-92ec-b8c6aa17856c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=54722c6a-bde0-4983-9ea8-04d084f18d5f",
+                "description": "fishu 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCC0007/47ddc4db67b4642ece52ea794708e6c141b3385e4e3fe55b860340641395e69a.jpg",
+                "id": "f31c5691-9a88-41df-b451-3c5d8bff93c6",
+                "source": "https://img.geocaching.com/cache/log/large/f31c5691-9a88-41df-b451-3c5d8bff93c6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=78bd9e77-5f8a-425f-b271-2239cc063315",
+                "description": "Zdjęcie"
+            }
+        ]
+    ]
 }

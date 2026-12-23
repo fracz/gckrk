@@ -12,5 +12,51 @@
     "source_end_date": "2026-05-23 15:00:00",
     "source_start_date": "2026-05-23 14:00:00",
     "attended_count": 12,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBPE7J/47cbf25710156fade3b64654c239a188b6f1c24f230c5526a9ebe70507525de0.jpg",
+        "id": "b1fea59a-a34a-45b3-9cbb-ffa90df289ab",
+        "source": "https://img.geocaching.com/cache/log/large/b1fea59a-a34a-45b3-9cbb-ffa90df289ab.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=e83d967c-31bf-444e-a417-4e81528119b3",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBPE7J/bdd0c4daa907eecf5c706bb3ba28d15e5cee686a6b95a57c8e0be958820e7004.jpg",
+                "id": "b69f27b7-fdc6-4925-894c-add35a7e11a6",
+                "source": "https://img.geocaching.com/cache/log/large/b69f27b7-fdc6-4925-894c-add35a7e11a6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fc26f19b-3e0f-446b-9a66-b208927b9aa1",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBPE7J/ba954cd9443f5a378207adc8e3d86a79d5e97791373437538f781adb8adcd537.jpg",
+                "id": "7b9a78be-952d-4859-9282-4e2a6d4aa522",
+                "source": "https://img.geocaching.com/cache/log/large/7b9a78be-952d-4859-9282-4e2a6d4aa522.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e83d967c-31bf-444e-a417-4e81528119b3",
+                "description": "fishu 1"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "Analiza śmieci: dominowały skrawki plastiku. Kawałki plastikowego sznura, nakrętki, osłonki z kabli też się trafiły.",
+            "log": "https://coord.info/GL1GKB0AA"
+        },
+        {
+            "author": "Tassle_hoff",
+            "text": "Specjalne podziekowania kieruje na ręce Piętaszka za zachęcenie mnie do założenia pierwszego w moim życiu wydarzenia CITO i za pomoc techniczną, merytoryczną oraz wsparcie psychiczne w tym procesie 😊",
+            "log": "https://coord.info/GL1GK9A8M"
+        },
+        {
+            "author": "Piętaszek",
+            "text": "Udało mi się uzbierać worek śmieci, pomóc odrobinę w ogarnięciu logistyki i w ogóle udało mi się miło spędzić czas.",
+            "log": "https://coord.info/GL1GKC8CQ"
+        }
+    ]
 }

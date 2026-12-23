@@ -12,5 +12,58 @@
     "source_end_date": "2026-08-01 11:30:00",
     "source_start_date": "2026-08-01 11:00:00",
     "attended_count": 9,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "Jednak warto było pokonać tą godzinę cały czas pod górę, aby spotkać znane nam twarze, porozmawiać o ostatnich keszowych zdobyczach i wojażach.",
+            "log": "https://coord.info/GL1H222P6"
+        },
+        {
+            "author": "karmati",
+            "text": "Pogoda dopisała, więc był to doskonały plan na spędzenie soboty w świetnym towarzystwie, a piękne górskie widoki tylko dopełniły całości.",
+            "log": "https://coord.info/GL1H2E49Y"
+        },
+        {
+            "author": "Fishu",
+            "text": "Na współrzędne dotarliśmy razem z Holdasy i ojcem założycielem, po bardzo fajnej wędrówce od parkingu Jamniki, a powrót zakończyliśmy pizzą przy parkingu Czartek ale po 20km należało nam się.",
+            "log": "https://coord.info/GL1H21E6B"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBTM92/6b9b55cb50d6787e0aebc759006dc48d9f979d35c7c1540db0f6ad6d6dbd822a.jpg",
+        "id": "56fe3d09-8762-4eb8-8bee-1c27d0d3fc48",
+        "source": "https://img.geocaching.com/cache/log/large/56fe3d09-8762-4eb8-8bee-1c27d0d3fc48.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=798dcddb-5bec-4bf3-af5d-ca9ce36cd566",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBTM92/569deaa0ce59b226d5efc437898c6ca38d8f4f3bedb0a7dd00f929bddc5d3772.jpg",
+                "id": "4f8a7b4b-6c27-4ccb-a7bd-229e0db47977",
+                "source": "https://img.geocaching.com/cache/log/large/4f8a7b4b-6c27-4ccb-a7bd-229e0db47977.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e7aa3b61-716a-4c15-9ea3-2e77177e6ceb",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBTM92/36e61391bd92e74d2c211635087739fca30d9e93be9d1e915710339fff279523.jpg",
+                "id": "73770899-67d4-4f9b-9b42-80e8fc17ad08",
+                "source": "https://img.geocaching.com/cache/log/large/73770899-67d4-4f9b-9b42-80e8fc17ad08.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1d218c0d-c45c-429d-bd0f-8f0274cadde5",
+                "description": "Zdjęcie 2"
+            },
+            {
+                "path": "media/events/GCBTM92/99f23c5de4f7984dabd8809e48bcf373ad819b85a1ea11cb8042d5ea43a7a7cd.jpg",
+                "id": "2e9af475-cd3c-4bc6-8444-0f05792b16b3",
+                "source": "https://img.geocaching.com/cache/log/large/2e9af475-cd3c-4bc6-8444-0f05792b16b3.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=1d218c0d-c45c-429d-bd0f-8f0274cadde5",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ]
 }

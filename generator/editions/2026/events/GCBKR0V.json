@@ -12,5 +12,58 @@
     "source_end_date": "2026-04-13 18:00:00",
     "source_start_date": "2026-04-13 17:00:00",
     "attended_count": 19,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "cover": {
+        "path": "media/events/GCBKR0V/48d255ae81fe32819e1d9b8031af6a874552730b498ff98b73d400aea9ac783a.jpg",
+        "id": "6a7dca4d-ca0f-44a9-b006-9229ecd913f9",
+        "source": "https://img.geocaching.com/cache/log/large/6a7dca4d-ca0f-44a9-b006-9229ecd913f9.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=0b2468ad-bbec-4d55-9345-fac142f74744",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKR0V/19ae44204c6219fbb1264c3ccea318f57e9944c7c468b67979a51bfd116d908e.jpg",
+                "id": "4a9c383e-ad86-41bb-ae00-af258ca2b4f5",
+                "source": "https://img.geocaching.com/cache/log/large/4a9c383e-ad86-41bb-ae00-af258ca2b4f5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=67a070c9-f6d9-430d-b2b3-bd1cb713f658",
+                "description": "Event / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKR0V/f507b75a57b6b13cfb326b1012cb1ae3f17e473ff248e003b06786003369b436.jpg",
+                "id": "d65ca17d-d960-4d8e-b7f1-9b487ca765ce",
+                "source": "https://img.geocaching.com/cache/log/large/d65ca17d-d960-4d8e-b7f1-9b487ca765ce.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0b2468ad-bbec-4d55-9345-fac142f74744",
+                "description": "fishu 1"
+            },
+            {
+                "path": "media/events/GCBKR0V/696cc8b5c5c19530052434a88470f4a9ac4581f703f51cd2ea9a2800d966ef32.jpg",
+                "id": "162b8dcd-f18d-4382-91d3-a5239dda48ce",
+                "source": "https://img.geocaching.com/cache/log/large/162b8dcd-f18d-4382-91d3-a5239dda48ce.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=260011e9-39f0-45f6-af62-51b0d4172e6f",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "Wow, opowieści o Peru to było coś czego chciałam dziś posłuchać :)",
+            "log": "https://coord.info/GL1GAPVKM"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Prezentacja świetna, panowie podróżnicy pokazali wszystko, co najciekawsze i z takiej osobistej, niepowtarzalnej perspektywy.",
+            "log": "https://coord.info/GL1GAQ1W7"
+        },
+        {
+            "author": "kranfagel",
+            "text": "Świetny klimat i jak dużo niekeszowych ludzi! Nie spodziewałem się takiej formy.",
+            "log": "https://coord.info/GL1GARBP2"
+        }
+    ]
 }

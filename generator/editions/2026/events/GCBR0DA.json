@@ -12,5 +12,58 @@
     "source_end_date": "2026-08-16 18:00:00",
     "source_start_date": "2026-08-16 16:00:00",
     "attended_count": 15,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "karmati",
+            "text": "Było mnóstwo ciekawych statystyk, zakulisowych informacji i ciekawostek przedstawionych przez Ownerów.",
+            "log": "https://coord.info/GL1H5RTEY"
+        },
+        {
+            "author": "marcin3243",
+            "text": "Wiele ciekawych anegdotek, statystyk i podsumowań, dawno tyle w barze nie gadaliśmy.",
+            "log": "https://coord.info/GL1H601NP"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Było całkiem sporo statystyk (nie tylko dla statsiarzy) i mnóstwo wspomnień poprzedniego dnia, a wszystko to brzmiało, jakby tam impreza trwała tydzień, a nie 24h 😉",
+            "log": "https://coord.info/GL1HGJ680"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBR0DA/1a29323c6eb85eb6e1fd6747d7fe91840a4c8798497ee2549bf1c823cee01a49.jpg",
+        "id": "2d447bb5-b348-4645-b394-57e8483a6f45",
+        "source": "https://img.geocaching.com/cache/log/large/2d447bb5-b348-4645-b394-57e8483a6f45.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=a69af3da-3830-4a31-8593-6205a783feab",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBR0DA/3431cd894988d8141fbe7c134cca83c7417f00d545a0ebaa98e8a374896a3ed1.jpg",
+                "id": "2400ed5f-3a47-4f88-98c2-e29b63840b4b",
+                "source": "https://img.geocaching.com/cache/log/large/2400ed5f-3a47-4f88-98c2-e29b63840b4b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=04b50b7c-9d8c-4c3e-a34c-15e310b6b554",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBR0DA/5396fbe7b10828f804f6be109928c18d83a3db8e6a0fea3632e218e2e8b8ce86.jpg",
+                "id": "5ce159ce-4b7d-4651-ac84-76ced32d8934",
+                "source": "https://img.geocaching.com/cache/log/large/5ce159ce-4b7d-4651-ac84-76ced32d8934.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=a3db673f-00f8-48e5-8ca8-92bfcb0abc62",
+                "description": "Logbook z naklejkami"
+            },
+            {
+                "path": "media/events/GCBR0DA/ffb3e745db5ea9a6138a43c06f396c2216f892e61f90f6f26297922c8c56ad1c.jpg",
+                "id": "820ab76a-7c5e-4c88-bf0c-62e03b6f72ce",
+                "source": "https://img.geocaching.com/cache/log/large/820ab76a-7c5e-4c88-bf0c-62e03b6f72ce.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=a5dc6705-c69c-45fa-856e-ee1bb8aaa231",
+                "description": "Zdjęcie"
+            }
+        ]
+    ]
 }

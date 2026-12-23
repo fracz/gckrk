@@ -12,5 +12,58 @@
     "source_end_date": "2026-11-21 14:30:00",
     "source_start_date": "2026-11-21 14:00:00",
     "attended_count": 10,
-    "mniam_count": 3
+    "mniam_count": 3,
+    "quotes": [
+        {
+            "author": "kretes",
+            "text": "Było przemiło: serdeczne liściki ogrzały nas w ten zimny, jesienny dzień, pierniczki były naprawdę {MNIAM}, Mango chętnie pozwalał się głaskać.",
+            "log": "https://coord.info/GL1HPD76X"
+        },
+        {
+            "author": "Emson_",
+            "text": "Do logbooka się wpisałem, na kartonie również, a także stworzyłem stosowną kartkę z życzeniami.",
+            "log": "https://coord.info/GL1HPEFNY"
+        },
+        {
+            "author": "elales",
+            "text": "Świetny pomysł na spotkanie, wszyscy się bardzo postarali i życzliwie spisali życzenia. Dużo uśmiechów było i wesołe pogawędki.",
+            "log": "https://coord.info/GL1HPDV51"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBZQBA/bfb73c6836879086b96c4210ddd642a444737513658acbb84e5ae6638301b2bd.jpg",
+        "id": "91091ed5-51db-4b1c-9f98-c60ee8b13ccc",
+        "source": "https://img.geocaching.com/cache/log/large/91091ed5-51db-4b1c-9f98-c60ee8b13ccc.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=fa4bc067-1ca8-4bdd-96e4-7b80d40250e2",
+        "description": "Image 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBZQBA/cbfd3de07636587eeb869fb76c67edcea773064e03989232b199db11538ea370.jpg",
+                "id": "1d41a964-62ef-46f0-b8d8-2fe8ba1be545",
+                "source": "https://img.geocaching.com/cache/log/large/1d41a964-62ef-46f0-b8d8-2fe8ba1be545.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fa4bc067-1ca8-4bdd-96e4-7b80d40250e2",
+                "description": "Image 5"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBZQBA/982a4a978c5e5f65ee1444332430e106137e8f77f043372b7cf127d9f99732b9.jpg",
+                "id": "04ec6d3b-9a2f-4d79-8d18-9257089744f1",
+                "source": "https://img.geocaching.com/cache/log/large/04ec6d3b-9a2f-4d79-8d18-9257089744f1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0255c99d-ec67-4cae-8213-a0a0ec2aee40",
+                "description": "Mango / Majki_Obbi"
+            },
+            {
+                "path": "media/events/GCBZQBA/91c79884bedf0aad53121b109c9ad06d25410737fc129cb226e6517f0839e293.jpg",
+                "id": "b2a20ed8-227c-4f55-b6c6-87d215c6da7d",
+                "source": "https://img.geocaching.com/cache/log/large/b2a20ed8-227c-4f55-b6c6-87d215c6da7d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fa4bc067-1ca8-4bdd-96e4-7b80d40250e2",
+                "description": "Image 2"
+            }
+        ]
+    ]
 }

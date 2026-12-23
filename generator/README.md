@@ -109,6 +109,8 @@ Brakujące adresy można uzupełnić osobno w GeoPulse dla istniejących użytko
 php generator/cli.php gallery 2026 GCB2GBZ
 ```
 
+Aby pobrać tylko pierwsze zdjęcia, można użyć `php generator/cli.php gallery 2026 GCB2GBZ --limit=20`. Po osiągnięciu limitu cache jest oznaczony jako niepełny; wcześniejsze zdjęcia w nim pozostają.
+
 Opcjonalny ostatni argument wskazuje plik konfiguracji bazy GeoPulse, tak jak w `collect`. Event musi istnieć w bazie. Polecenie odczytuje dostępną sesję Geocaching.com z `geopulse_config` w transakcji tylko do odczytu, bez logowania i bez modyfikowania GeoPulse. W razie wygaśnięcia sesji należy odnowić ją dostępnym tam sposobem.
 
 Otwórz `generator/cache/galleries/2026/GCB2GBZ/index.html` w przeglądarce. `manifest.json` zawiera identyfikatory zdjęć, adresy źródłowe, dostępne odnośniki do logów i sumy kontrolne; widok galerii nie udostępnia autorów. Komenda przechodzi przez strony galerii, która zawiera zdjęcia logów, i podaje liczbę zdjęć oraz stron. Dostęp jest ograniczony uprawnieniami użytej sesji; usunięte lub niedostępne materiały mogą nie pojawić się w źródle. W razie błędu raport oznacza wynik jako niepełny, a poprawnie pobrane zdjęcia pozostają w cache. Ponowienie sprawdza istniejące pliki i pobiera brakujące lub uszkodzone. Starsze pobrane materiały pozostają w cache także po zniknięciu ze źródła; po pełnym pobraniu są oznaczane w przeglądzie i w polu `source_current` manifestu.

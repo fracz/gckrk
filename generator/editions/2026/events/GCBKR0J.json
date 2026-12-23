@@ -12,5 +12,51 @@
     "source_end_date": "2026-06-16 17:30:00",
     "source_start_date": "2026-06-16 16:30:00",
     "attended_count": 9,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "kretes",
+            "text": "Bardzo ciekawe to były opowieści, ilustrowane pięknymi zdjęciami, wielkie dzięki!",
+            "log": "https://coord.info/GL1GR3JKA"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Zabawne, że Svarträv opowiadał o dwudniowym pobycie przez prawie godzinę, a Kosoff o tygodniowym - jakieś 15 minut, ale każdy ma swoje tempo i temperament ;)",
+            "log": "https://coord.info/GL1GR39D5"
+        },
+        {
+            "author": "xMt",
+            "text": "Dzień keszowo zaczął się od skrytki Svarträva, a skończył się na wykładzie tegoż o niedźwiedziu polarnym w kościele, agresywnej kurze śnieżnej i cwanych reniferach oraz innych ciekawostkach ze Svalbardu.",
+            "log": "https://coord.info/GL1GR3TXR"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBKR0J/0ae93e803b5c2ea1ec46c868eda8447947d457176a7fc876b2ac307cd57eb874.jpg",
+        "id": "f7012991-ce15-4522-ac0d-54c6ae3a68f5",
+        "source": "https://img.geocaching.com/cache/log/large/f7012991-ce15-4522-ac0d-54c6ae3a68f5.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=aa3daa95-16d7-4c88-960f-70148c182acf",
+        "description": "Image 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBKR0J/43ff800aa6673196a6695a565f0763533ee738b3bcd8e86552c5fe8b4da3e900.jpg",
+                "id": "47559bf5-803f-46a9-97b0-f77c7707d4e6",
+                "source": "https://img.geocaching.com/cache/log/large/47559bf5-803f-46a9-97b0-f77c7707d4e6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0d48f531-131f-412b-9ad7-a42f2b0a393c",
+                "description": "Photo"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBKR0J/f094fe34e0a296106238080defde667bda5cb959be67bfb0c33160206665ad66.jpg",
+                "id": "fdc68b13-a068-4e11-aa45-29b6939ef777",
+                "source": "https://img.geocaching.com/cache/log/large/fdc68b13-a068-4e11-aa45-29b6939ef777.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=becb3d3c-950c-4c3c-b255-05a1c0ce35fd",
+                "description": ""
+            }
+        ]
+    ]
 }

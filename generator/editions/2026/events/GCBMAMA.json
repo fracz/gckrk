@@ -12,5 +12,58 @@
     "source_end_date": "2026-11-10 17:00:00",
     "source_start_date": "2026-11-10 16:30:00",
     "attended_count": 9,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "A wyszłam z pysznym ciastem w brzuszku i słoikiem pomarańczowo-imbirowego dżemu w kieszeni 🙊",
+            "log": "https://coord.info/GL1HN5H5M"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Oprócz tego było bardzo smaczne ciasto, pachnąca ziołowa herbata i logbook nawiązujący do tematu i oczywiście sympatyczna atmosfera.",
+            "log": "https://coord.info/GL1HN5KQC"
+        },
+        {
+            "author": "apatyt",
+            "text": "Wymieniłam dwa słoiki na dwa inne . Była herbatka ziołowa i pyszne ciasto marchewkowe.",
+            "log": "https://coord.info/GL1HN7C6M"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBMAMA/6300b60d3ddf89545480dac7b97baf7f4925688a897882ad14f37863a24935a6.jpg",
+        "id": "eb966b8c-4cfa-4f26-964b-e3263d0975d1",
+        "source": "https://img.geocaching.com/cache/log/large/eb966b8c-4cfa-4f26-964b-e3263d0975d1.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=b19cb0a4-b4d2-464f-825a-da01374462c9",
+        "description": "Słoiki / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBMAMA/d12d7d9e2b6c2009266a61fdf998af9630957a44ab4f8032a0f006f203019c30.jpg",
+                "id": "7aeb2058-1f2d-4f95-bdf4-357ce3cfc6ae",
+                "source": "https://img.geocaching.com/cache/log/large/7aeb2058-1f2d-4f95-bdf4-357ce3cfc6ae.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=970899d8-f877-4b63-82c7-2df07af217df",
+                "description": "Ciasto"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBMAMA/992fb9dfea03542297782b928cb9abe84ac44cd3e59146038f32eb7e97793bb5.jpg",
+                "id": "219ab79d-a7e2-4b92-9a7d-ec9dcad507ef",
+                "source": "https://img.geocaching.com/cache/log/large/219ab79d-a7e2-4b92-9a7d-ec9dcad507ef.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d7a28363-4777-4741-9f0f-b8a8cfb67fbb",
+                "description": "Image"
+            },
+            {
+                "path": "media/events/GCBMAMA/18754ae9576615e3010fffd2e3b60a9d53393f8ecf78cf0ad8d740190c1bfc8b.jpg",
+                "id": "d7d45373-a9c5-4a63-99a1-60d0a1644dde",
+                "source": "https://img.geocaching.com/cache/log/large/d7d45373-a9c5-4a63-99a1-60d0a1644dde.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d3232afd-c634-4c70-aa3e-d356572f1bd2",
+                "description": ""
+            }
+        ]
+    ]
 }

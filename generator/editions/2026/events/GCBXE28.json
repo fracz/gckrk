@@ -12,5 +12,51 @@
     "source_end_date": "2026-10-01 18:00:00",
     "source_start_date": "2026-10-01 16:00:00",
     "attended_count": 16,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "EbebPL",
+            "text": "Fajnie było zobaczyć grafiki, które nie trafiły do serii a jeszcze fajniej było posłuchać o procesie, który doprowadził do powstania tej serii.",
+            "log": "https://coord.info/GL1HEPCTY"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Pojawił się quiz z nowymi przysłowiami i powiedzeniami. Te nowe grafiki wyszło ekstra!",
+            "log": "https://coord.info/GL1HEWYJ1"
+        },
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "Fajnie było uczestniczyć w spotkaniu i dowiedzieć się jak wyglądało \"od kuchni\" przygotowanie tak dużego projektu.",
+            "log": "https://coord.info/GL1HEPW85"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBXE28/3934d288d3a9e1565ec5802307320ca165a35354c024b5db27aa8c4a7710208c.jpg",
+        "id": "55d6c8ae-0066-455d-b6e6-d35bba56d49c",
+        "source": "https://img.geocaching.com/cache/log/large/55d6c8ae-0066-455d-b6e6-d35bba56d49c.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2deb6992-2bf6-4f03-a727-a0558b35d7f1",
+        "description": "Logbook",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBXE28/1a530d7abc9d16d62d9b36d629b1289852943626124c6afaf995ce4fbb12c10d.jpg",
+                "id": "8be1f5fc-d1b8-4c6f-95ae-5b05adf5efe1",
+                "source": "https://img.geocaching.com/cache/log/large/8be1f5fc-d1b8-4c6f-95ae-5b05adf5efe1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=014cfcf1-24d5-4353-a2fd-d08ff437be12",
+                "description": "Event / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBXE28/79fd8b0059a9b9cf8e0b4e9bc7afe1cce511cb508d48359aab4c9b0148f43bea.jpg",
+                "id": "9752fc48-62d7-4507-987d-9457c66493c1",
+                "source": "https://img.geocaching.com/cache/log/large/9752fc48-62d7-4507-987d-9457c66493c1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=af75ffb5-44dc-4333-b095-19607f2f7143",
+                "description": ""
+            }
+        ]
+    ]
 }

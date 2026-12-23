@@ -12,5 +12,51 @@
     "source_end_date": "2026-04-11 09:00:00",
     "source_start_date": "2026-04-11 08:30:00",
     "attended_count": 10,
-    "mniam_count": 1
+    "mniam_count": 1,
+    "cover": {
+        "path": "media/events/GCBM072/4d73ae0d5d15b76dc371f8b25d10fb167e48ef63ae2a0ccb475ae0efd8a2c27d.jpg",
+        "id": "470a6fc4-eb4f-4fe4-adc5-72cae15f460b",
+        "source": "https://img.geocaching.com/cache/log/large/470a6fc4-eb4f-4fe4-adc5-72cae15f460b.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=8c9987e5-0bcd-4255-99f0-00fee59606cf",
+        "description": "Zdjęcie 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBM072/8dd36150489b77d3603f5c50c4b7fa6abec9a9a0f643e9b309563a76639007b1.jpg",
+                "id": "edbbc664-fd39-48cd-8c2a-197cc256c2a6",
+                "source": "https://img.geocaching.com/cache/log/large/edbbc664-fd39-48cd-8c2a-197cc256c2a6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=8c9987e5-0bcd-4255-99f0-00fee59606cf",
+                "description": "Zdjęcie 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBM072/aafbf310f6f1541d449646f6ca8e54d032ea24d7e84ebba0f0ea78d8edff7f60.jpg",
+                "id": "f5b62a13-ece6-465f-911f-29a3f998ce5b",
+                "source": "https://img.geocaching.com/cache/log/large/f5b62a13-ece6-465f-911f-29a3f998ce5b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d0af34d2-9085-4bed-9819-61edc02d08a7",
+                "description": "Logbook, drewniaczki i przygotowane medale"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "HugeBeck",
+            "text": "Kesze Wielickiego Touru zaprowadziły nas niekiedy w zakątki, w których jeszcze nie byłyśmy.",
+            "log": "https://coord.info/GL1GA2NFB"
+        },
+        {
+            "author": "pocztapp",
+            "text": "Dziś na mecie Wielickiego tour'u podsumowanie z rozdaniem nagród i pierwszych certyfikatów.",
+            "log": "https://coord.info/GL1GA8G87"
+        },
+        {
+            "author": "piechurek7",
+            "text": "To co zasługuje na uznanie to kompleksowe przygotowanie ciekawej opowieści o kulisach powstania serii.",
+            "log": "https://coord.info/GL1GYE4J8"
+        }
+    ]
 }

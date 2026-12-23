@@ -12,5 +12,58 @@
     "source_end_date": "2026-08-03 18:15:00",
     "source_start_date": "2026-08-03 17:00:00",
     "attended_count": 15,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "quotes": [
+        {
+            "author": "kretes",
+            "text": "Ale przyznaję, że wspólne stworzenie okolicznościowego \"znaczka\" było miłym i ciekawym doświadczeniem.",
+            "log": "https://coord.info/GL1H2M0BX"
+        },
+        {
+            "author": "Fishu",
+            "text": "nie będę kłamał tak naprawdę to przyjechałem z powodu Geoslajdowiska o Brunei :). Dzięki za bardzo ciekawą prelekcję.",
+            "log": "https://coord.info/GL1H2K7Q5"
+        },
+        {
+            "author": "soratte",
+            "text": "Bardzo ciekawe oba tematy, nie wiem który bardziej. Szerable bez entuzjamu, ciekawe czy dostanę pierwszego na zalogowanie uczestnictwa? Brunei niesamowite.",
+            "log": "https://coord.info/GL1H364N6"
+        }
+    ],
+    "cover": {
+        "path": "media/events/GCBTVQN/72b3a4eb10320db1aa1735243063e3bd1444e03cea763f6e5372ba7b84d70271.jpg",
+        "id": "196d19d2-aeff-4c5a-8284-c055499ed7e0",
+        "source": "https://img.geocaching.com/cache/log/large/196d19d2-aeff-4c5a-8284-c055499ed7e0.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=d1121dbd-29b5-4389-929b-4b7028ac3af8",
+        "description": "fishu",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBTVQN/02ff40a0acbce14f426475c430eb793d94ed46f0f710b898e86dd0b0085c8d8f.jpg",
+                "id": "5e83eb54-f5b0-4a55-97b5-03cb8f22eb6e",
+                "source": "https://img.geocaching.com/cache/log/large/5e83eb54-f5b0-4a55-97b5-03cb8f22eb6e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=19910a77-0eef-4637-95ce-ed4d26d40430",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBTVQN/34737a3a9d4d7b662ea8592e01d897e25a093ac57210f24eff29d9acc8df4b1f.jpg",
+                "id": "31adc458-c321-4e77-997f-8ae0f0c726c9",
+                "source": "https://img.geocaching.com/cache/log/large/31adc458-c321-4e77-997f-8ae0f0c726c9.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=5cb54e9c-91e0-4790-b7c3-21dab016ae8f",
+                "description": "Zdjęcie 2"
+            },
+            {
+                "path": "media/events/GCBTVQN/06fc3bd82eb2c20d1e91561a033e21353e410fec553b24b3df2abedb8e113196.jpg",
+                "id": "5471086e-eea4-48fd-aa14-ec2763003324",
+                "source": "https://img.geocaching.com/cache/log/large/5471086e-eea4-48fd-aa14-ec2763003324.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=5cb54e9c-91e0-4790-b7c3-21dab016ae8f",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ]
 }
