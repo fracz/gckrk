@@ -68,7 +68,8 @@ function gallerySave(string $dir, array $items, string $gc, bool $complete, stri
     $cards = '';
     foreach ($items as $item) {
         if (!isset($item['file'])) continue;
-        $cards .= '<figure><a href="' . escape($item['file']) . '"><img loading="lazy" src="' . escape($item['file']) . '" alt=""></a><figcaption><code>' . escape($item['id']) . '</code><br>' . escape($item['description']) . '</figcaption></figure>';
+        $status = ($item['source_current'] ?? null) === false ? '<br>Brak w ostatniej pełnej galerii źródłowej' : '';
+        $cards .= '<figure><a href="' . escape($item['file']) . '"><img loading="lazy" src="' . escape($item['file']) . '" alt=""></a><figcaption><code>' . escape($item['id']) . '</code><br>' . escape($item['description']) . $status . '</figcaption></figure>';
     }
     $html = '<!doctype html><html lang="pl"><meta charset="utf-8"><title>Galeria ' . escape($gc) . '</title><style>body{font-family:sans-serif;margin:2em}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1em}figure{margin:0}img{width:100%;height:180px;object-fit:contain;background:#ddd}code{overflow-wrap:anywhere}</style><h1>Galeria ' . escape($gc) . '</h1><p>' . escape($message) . '</p><main>' . $cards . '</main></html>';
     $temp = tempnam($dir, '.overview-');
@@ -168,7 +169,13 @@ function collectGallery(string $year, string $gc, string $config): void {
         if ($expectedTotal !== null && count($seen) !== $expectedTotal) fail('Liczba zdjęć nie zgadza się z liczbą podaną przez galerię');
         if (!$seen && $expectedTotal === null) fail('Nie można potwierdzić pustej galerii ani jej kompletności');
         if ($errors) fail("Nie pobrano $errors zdjęć; ponów polecenie");
-        $message = 'Pobrano ' . count($seen) . " zdjęć ze stron: $pages. Źródło nie podaje autorów w widoku galerii; odnośniki do logów zapisano, gdy były dostępne. Dostępność zależy od uprawnień sesji.";
+        $oldCount = 0;
+        foreach ($items as $id => &$item) {
+            $item['source_current'] = isset($seen[$id]);
+            if (!$item['source_current']) $oldCount++;
+        }
+        unset($item);
+        $message = 'Pobrano ' . count($seen) . " zdjęć ze stron: $pages. W cache zachowano $oldCount starszych zdjęć nieobecnych w aktualnym źródle. Źródło nie podaje autorów w widoku galerii; odnośniki do logów zapisano, gdy były dostępne. Dostępność zależy od uprawnień sesji.";
         gallerySave($dir, $items, $gc, true, $message);
         echo "$message\nPrzegląd: $dir/index.html\n";
     } catch (Throwable $e) {
