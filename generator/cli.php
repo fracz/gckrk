@@ -218,10 +218,94 @@ function escape(string $value): string {
     return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
 }
 
+function composeSlides(string $dir, array $eventSlides, array $tail, array &$photos): array {
+    $path = "$dir/layout.json";
+    $definitions = statisticsDefinitions($dir);
+    if (!is_file($path)) {
+        $slides = [];
+        foreach ($eventSlides as $event) array_push($slides, ...$event);
+        array_push($slides, ...$tail);
+        foreach ($definitions as $id => $definition) $slides[] = statisticSlide($dir, $id, $definition);
+        array_push($slides, ...memorySlides($dir, $photos, orderedMemories($dir)));
+        return $slides;
+    }
+    $layout = jsonFile($path)['blocks'] ?? null;
+    if (!is_array($layout) || !array_is_list($layout)) fail('Pole blocks w layout.json musi być listą');
+    $slots = count(array_filter($layout, fn($block) => is_array($block) && ($block['type'] ?? null) === 'memories'));
+    $groups = memoryGroups(orderedMemories($dir), $slots);
+    $months = ['Styczeń', 'Luty', 'Marzec', 'Kwiecień', 'Maj', 'Czerwiec', 'Lipiec', 'Sierpień', 'Wrzesień', 'Październik', 'Listopad', 'Grudzień'];
+    $seenEvents = $seenStats = [];
+    $slides = [];
+    $slot = 0;
+    foreach ($layout as $block) {
+        if (!is_array($block) || array_is_list($block)) fail('Niepoprawny blok layout.json');
+        switch ($block['type'] ?? null) {
+            case 'intro':
+                $year = jsonFile("$dir/edition.json")['year'] ?? null;
+                if (!is_int($year)) fail('Niepoprawny rok edycji');
+                $slides[] = '<section class="deck-intro"><p class="chapter-kicker">Krakowskie</p><h1>Geocachingowe<br>podsumowanie roku</h1><p class="deck-year">' . $year . '</p></section>';
+                break;
+            case 'month':
+                $month = $block['month'] ?? null;
+                if (!is_int($month) || $month < 1 || $month > 12) fail('Niepoprawny miesiąc w layout.json');
+                $column = ['<section class="month-heading"><p class="chapter-kicker">Podsumowanie roku</p><h2>' . $months[$month - 1] . '</h2><p class="chapter-hint">Wydarzenia miesiąca ↓</p></section>'];
+                foreach (strings($block['events'] ?? null, 'layout.events') as $gc) {
+                    if (!array_key_exists($gc, $eventSlides) || isset($seenEvents[$gc])) fail("Nieznany lub powtórzony event w layout.json: $gc");
+                    $seenEvents[$gc] = true;
+                    array_push($column, ...$eventSlides[$gc]);
+                }
+                $slides[] = '<section>' . implode("\n", $column) . '</section>';
+                break;
+            case 'statistics':
+                $title = text($block['title'] ?? null, 'layout.statistics.title');
+                $background = text($block['background'] ?? null, 'layout.statistics.background');
+                if (!preg_match('/^[a-z0-9-]+\.(gif|jpg|jpeg|png|webp)$/D', $background)) fail('Niepoprawne tło statystyk w layout.json');
+                $source = dirname(ROOT) . '/2025/images/bgs/' . $background;
+                if (!is_file($source) || !is_readable($source)) fail("Brak tła statystyk: $background");
+                $name = 'chapter-' . $background;
+                $photos[$name] = $source;
+                $column = ['<section class="statistics-heading" data-background-image="media/' . escape($name) . '"><div class="chapter-copy"><p class="chapter-kicker">Geocaching w liczbach</p><h2>' . escape($title) . '</h2><p class="chapter-hint">Odkryj statystyki ↓</p></div></section>'];
+                foreach (strings($block['items'] ?? null, 'layout.items') as $id) {
+                    if (!isset($definitions[$id]) || isset($seenStats[$id])) fail("Nieznana lub powtórzona statystyka w layout.json: $id");
+                    $seenStats[$id] = true;
+                    $column[] = statisticSlide($dir, $id, $definitions[$id]);
+                }
+                $slides[] = '<section>' . implode("\n", $column) . '</section>';
+                break;
+            case 'memories':
+                $column = memorySlides($dir, $photos, $groups[$slot++]);
+                if ($column) {
+                    array_unshift($column, '<section class="memories-heading"><p class="chapter-kicker">Wasze historie</p><h2>Wspomnienia</h2><p class="chapter-hint">Przejdź do wspomnień ↓</p></section>');
+                    $slides[] = '<section>' . implode("\n", $column) . '</section>';
+                }
+                break;
+            case 'end':
+                $source = dirname(ROOT) . '/2025/images/bgs/koniec.jpeg';
+                if (!is_file($source) || !is_readable($source)) fail('Brak tła zakończenia');
+                $photos['chapter-koniec.jpeg'] = $source;
+                $slides[] = '<section class="deck-end" data-background-image="media/chapter-koniec.jpeg"><div class="chapter-copy"><h2>Dziękujemy!</h2></div></section>';
+                break;
+            case 'series-tail':
+                if (isset($seenTail)) fail('Powtórzony blok series-tail');
+                $seenTail = true;
+                array_push($slides, ...$tail);
+                break;
+            default:
+                fail('Nieznany rodzaj bloku layout.json');
+        }
+    }
+    if ($tail && !isset($seenTail)) fail('Dodaj blok series-tail dla serii bez pozycji before');
+    $missingEvents = array_diff(array_keys($eventSlides), array_keys($seenEvents));
+    $missingStats = array_diff(array_keys($definitions), array_keys($seenStats));
+    if ($missingEvents) fail('Brak eventów w layout.json: ' . implode(', ', $missingEvents));
+    if ($missingStats) fail('Brak statystyk w layout.json: ' . implode(', ', $missingStats));
+    return $slides;
+}
+
 function build(string $year): void {
     [$dir, $codes] = edition($year);
     if (!$codes) fail('Dodaj co najmniej jeden kod do events w edition.json');
-    $slides = [];
+    $eventSlides = [];
     $photos = [];
     $series = seriesDefinitions($dir, $codes);
     $hidden = [];
@@ -231,8 +315,9 @@ function build(string $year): void {
         $before[$item['before'] ?? ''][] = $id;
     }
     foreach ($codes as $gc) {
+        $slides = [];
         foreach ($before[$gc] ?? [] as $id) array_push($slides, ...seriesSlide($dir, $id, $series[$id], $photos));
-        if (isset($hidden[$gc])) continue;
+        if (isset($hidden[$gc])) { $eventSlides[$gc] = $slides; continue; }
         $event = jsonFile("$dir/events/$gc.json");
         if (($event['code'] ?? null) !== $gc) fail("Kod w $gc.json nie odpowiada nazwie pliku");
         $title = text($event['title'] ?? null, "$gc.title");
@@ -260,6 +345,7 @@ function build(string $year): void {
                 . ($description !== '' ? '<p>' . nl2br(escape($description)) . '</p>' : '')
                 . ($items !== '' ? '<ul>' . $items . '</ul>' : '');
             array_push($slides, ...eventPhotoSlides($dir, $gc, $event, $photos, $copy));
+            $eventSlides[$gc] = $slides;
             continue;
         }
         if (isset($event['photo_sequence'])) fail("Dodaj okładkę $gc.cover przed sekwencją zdjęć");
@@ -277,10 +363,11 @@ function build(string $year): void {
             $imageHtml = '<img src="media/' . $name . '" alt="">';
         }
         $slides[] = '<section><div class="event' . ($imageHtml === '' ? ' no-photo' : '') . '">' . $imageHtml . '<div class="copy"><p class="eyebrow">' . $eventMeta . '</p>' . $heading . '<p class="event-owners">' . $organizerHtml . '</p><p>' . nl2br(escape($description)) . '</p><ul>' . $items . '</ul></div></div></section>';
+        $eventSlides[$gc] = $slides;
     }
-    foreach ($before[''] ?? [] as $id) array_push($slides, ...seriesSlide($dir, $id, $series[$id], $photos));
-    foreach (statisticsDefinitions($dir) as $id => $definition) $slides[] = statisticSlide($dir, $id, $definition);
-    array_push($slides, ...memorySlides($dir, $photos));
+    $tail = [];
+    foreach ($before[''] ?? [] as $id) array_push($tail, ...seriesSlide($dir, $id, $series[$id], $photos));
+    $slides = composeSlides($dir, $eventSlides, $tail, $photos);
     $base = ROOT . "/output/$year";
     $release = "$base/releases/" . bin2hex(random_bytes(12));
     if (!mkdir("$release/media", 0775, true)) fail('Nie można utworzyć katalogu wyniku');
@@ -300,7 +387,7 @@ function build(string $year): void {
     $html = str_replace('</style></head>', '</style><style>.memory-layout{height:650px;display:flex;flex-direction:column;gap:12px}.memory header{display:flex;align-items:center;justify-content:center;gap:18px;flex:none}.memory h2{font-size:1em;color:#e6c876;margin:0}.memory .avatar{display:block;flex:none;width:80px;height:80px;border-radius:50%;overflow:hidden;background:#68776e}.memory .avatar img{width:100%;height:100%;object-fit:cover}.memory-text{flex:1;min-height:0;box-sizing:border-box;padding:28px;overflow:visible}.memory-text.short{text-align:center}.memory-text p{margin:0;font-size:32px;line-height:1.3;white-space:pre-wrap;overflow-wrap:anywhere}.reveal .slides section .fragment.memory-blur{opacity:1;visibility:visible;filter:blur(20px);transition:filter .6s ease}.reveal .slides section .fragment.memory-blur.visible{filter:none}@media(prefers-reduced-motion:reduce){.reveal .slides section .fragment.memory-blur{transition:none}}.memory-photos{display:flex;gap:12px;justify-content:center;height:260px;min-height:0;flex:none}.memory-photos.only{flex:1;height:auto}.memory-photos img{display:block;min-width:0;width:calc((100% - 12px)/2);height:100%;object-fit:contain;margin:0}.memory-photos img:only-child{width:100%}</style></head>', $html);
     $html = str_replace('Reveal.initialize({hash:true});', 'function fitMemory(slide){if(!slide)return;const box=slide.querySelector(".memory-text"),p=box&&box.querySelector("p");if(!p)return;const style=getComputedStyle(box),height=box.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom),width=box.clientWidth-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);let low=1,high=32;while(low<high){const size=Math.ceil((low+high)/2);p.style.fontSize=size+"px";if(p.scrollHeight<=height&&p.scrollWidth<=width)low=size;else high=size-1}p.style.fontSize=low+"px"}Reveal.on("ready",e=>fitMemory(e.currentSlide));Reveal.on("slidechanged",e=>fitMemory(e.currentSlide));window.addEventListener("resize",()=>fitMemory(Reveal.getCurrentSlide()));Reveal.initialize({hash:true});', $html);
     $html = str_replace('</style></head>', '</style><style>.geocache-ranking h2{font-size:1em;margin:0}.geocache-ranking p{font-size:.42em;margin:.4em 0}.geocache-ranking ol{list-style:none;padding:0;margin:0;display:block}.geocache-ranking li{display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;gap:.45em;align-items:center;font-size:.43em;line-height:1.2;margin:.5em 0}.geocache-ranking .cache-description{min-width:0;overflow-wrap:anywhere}.geocache-ranking .cache-owner{display:block;color:#bbb;font-size:.8em}.geocache-ranking .cache-bar{height:.38em;background:#303a35;margin-top:.25em}.geocache-ranking .cache-bar i{display:block;background:#e6c876;height:100%}.geocache-ranking strong{white-space:nowrap;color:#e6c876}.geocache-ranking a{color:#e6c876}.geocache-ranking small{display:block;text-align:center;font-size:.3em;margin-top:1em}</style></head>', $html);
-    $html = str_replace('</style></head>', '</style><style>.geocache-ranking-dense li{font-size:.34em;line-height:1.05;margin:.22em 0}.geocache-ranking-dense small{margin-top:.4em}</style></head>', $html);
+    $html = str_replace('</style></head>', '</style><style>.geocache-ranking-dense li{font-size:.34em;line-height:1.05;margin:.22em 0}.geocache-ranking-dense small{margin-top:.4em}.reveal .controls{color:#e6c876}.reveal .slides section.month-heading,.reveal .slides section.statistics-heading,.reveal .slides section.memories-heading,.reveal .slides section.deck-intro,.reveal .slides section.deck-end{text-align:center}.month-heading h2,.statistics-heading h2,.memories-heading h2,.deck-end h2{font-size:1.7em;line-height:1.05;margin:.2em 0;color:#fff}.month-heading h2,.memories-heading h2,.deck-year{color:#e6c876}.deck-intro h1{font-size:1.25em;line-height:1.15}.deck-year{font-size:2em;font-weight:bold;margin:.2em}.chapter-copy{display:inline-block;max-width:90%;padding:.7em 1.2em;background:rgba(5,20,14,.86);border:1px solid #e6c876;border-radius:8px}.chapter-kicker{font-size:.42em;letter-spacing:.18em;text-transform:uppercase;color:#e6c876}.chapter-hint{font-size:.36em;color:#d4dfd7}</style></head>', $html);
     $html = str_replace('</style></head>', '</style><style>.world-map-slide h2{font-size:1em;margin:0}.world-map-slide .map-subtitle{font-size:.38em;color:#c5d0c8;margin:.4em 0}.map-layout{position:relative}.world-map{display:block;width:100%;height:440px}.world-map path{fill:#35443c;stroke:#8d9f94;stroke-width:.14;fill-rule:evenodd}.world-map .visited{fill:#e6c876;cursor:pointer;outline:none}.world-map .visited:hover,.world-map .visited:focus{fill:#fff0aa;stroke:#fff;stroke-width:.4}.world-map .map-marker{stroke:#fff;stroke-width:.2}.map-tooltip{position:absolute;left:0;top:0;max-width:50%;padding:.4em .65em;background:#07110df2;border:1px solid #e6c876;border-radius:5px;color:#fff;font-size:.42em;pointer-events:none;visibility:hidden}.map-tooltip.visible{visibility:visible}.map-small{font-size:.3em;color:#b9c9bf}.map-small button{font:inherit;color:#e6c876;background:transparent;border:0;text-decoration:underline;cursor:pointer;padding:0 .2em}.world-map-slide small{display:block;font-size:.26em;color:#aab8af;margin-top:.8em}</style></head>', $html);
     $html = str_replace('Reveal.initialize({hash:true});', 'document.querySelectorAll(".world-map-slide").forEach(slide=>{const box=slide.querySelector(".map-tooltip"),layout=slide.querySelector(".map-layout");slide.querySelectorAll("[data-tooltip]").forEach(node=>{const show=e=>{box.textContent=node.dataset.tooltip;box.classList.add("visible");const r=layout.getBoundingClientRect(),n=node.getBoundingClientRect(),scale=r.width/layout.clientWidth,x=(e.clientX||n.left+n.width/2)-r.left,y=(e.clientY||n.top)-r.top;box.style.left=Math.max(0,Math.min(layout.clientWidth-box.offsetWidth,x/scale+12))+"px";box.style.top=Math.max(0,Math.min(layout.clientHeight-box.offsetHeight,y/scale-box.offsetHeight-10))+"px"};node.addEventListener("mouseenter",show);node.addEventListener("mousemove",show);node.addEventListener("focus",show);node.addEventListener("click",show);node.addEventListener("mouseleave",()=>box.classList.remove("visible"));node.addEventListener("blur",()=>box.classList.remove("visible"))})});Reveal.initialize({hash:true});', $html);
     if (file_put_contents("$release/index.html", $html) === false) fail('Nie można zapisać prezentacji');

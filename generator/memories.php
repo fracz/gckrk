@@ -133,18 +133,39 @@ function refreshMemories(string $year, array $targets, string $config): void {
     }
     $snapshotDir = "$dir/snapshots";
     if (!is_dir($snapshotDir) && !mkdir($snapshotDir, 0775, true)) fail('Nie można utworzyć katalogu snapshotów');
+    $order = memoryOrder($settings);
+    $new = array_values(array_diff(array_keys($result), $order));
+    sort($new, SORT_STRING);
+    $settings['memory_order'] = array_merge($order, $new);
+    $settingsJson = json_encode($settings, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";
     $json = json_encode(['memories' => array_values($result)], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";
     $tmp = tempnam($snapshotDir, '.memories-');
-    if ($tmp === false || file_put_contents($tmp, $json) !== strlen($json) || !rename($tmp, "$snapshotDir/memories.json")) fail('Nie można zapisać snapshotu wspomnień');
+    if ($tmp === false || file_put_contents($tmp, $json) !== strlen($json)) fail('Nie można przygotować snapshotu wspomnień');
+    // Append first: if the snapshot replacement fails, restore the original settings.
+    // An order entry without a corresponding submission is harmless even after interruption.
+    if ($new) {
+        $settingsPath = "$dir/edition.json";
+        $original = file_get_contents($settingsPath);
+        $settingsTmp = tempnam($dir, '.edition-');
+        if ($original === false || $settingsTmp === false || file_put_contents($settingsTmp, $settingsJson) !== strlen($settingsJson) || !rename($settingsTmp, $settingsPath)) fail('Nie można zapisać kolejności wspomnień');
+    }
+    if (!rename($tmp, "$snapshotDir/memories.json")) {
+        if ($new && file_put_contents($settingsPath, $original) !== strlen($original)) fail('Nie można zapisać snapshotu ani przywrócić kolejności wspomnień');
+        fail('Nie można zapisać snapshotu wspomnień');
+    }
     echo 'Zapisano wspomnienia: ' . count($result) . ".\n";
 }
 
-function memorySlides(string $dir, array &$photos): array {
-    $slides = [];
-    $entries = memorySnapshot($dir);
-    $settings = jsonFile("$dir/edition.json");
+function memoryOrder(array $settings): array {
     $order = strings($settings['memory_order'] ?? [], 'memory_order');
     if (count($order) !== count(array_unique($order))) fail('Powtórzony nick w memory_order');
+    return $order;
+}
+
+function orderedMemories(string $dir): array {
+    $entries = memorySnapshot($dir);
+    $settings = jsonFile("$dir/edition.json");
+    $order = memoryOrder($settings);
     $byNick = [];
     foreach ($entries as $entry) $byNick[$entry['nickname']] = $entry;
     $ordered = [];
@@ -154,7 +175,33 @@ function memorySlides(string $dir, array &$photos): array {
             unset($byNick[$nickname]);
         }
     }
+    ksort($byNick, SORT_STRING);
     foreach ($byNick as $entry) $ordered[] = $entry;
+    return $ordered;
+}
+
+function memoryGroups(array $entries, int $slots): array {
+    if ($slots < 1) {
+        if ($entries) fail('Dodaj miejsce na wspomnienia do układu prezentacji');
+        return [];
+    }
+    $groups = array_fill(0, $slots, []);
+    $count = count($entries);
+    if ($count < $slots) {
+        foreach ($entries as $i => $entry) $groups[(int)floor(($i + 0.5) * $slots / $count)][] = $entry;
+    } else {
+        $offset = 0;
+        for ($i = 0; $i < $slots; $i++) {
+            $size = intdiv($count, $slots) + ($i < $count % $slots ? 1 : 0);
+            $groups[$i] = array_slice($entries, $offset, $size);
+            $offset += $size;
+        }
+    }
+    return $groups;
+}
+
+function memorySlides(string $dir, array &$photos, array $ordered): array {
+    $slides = [];
     foreach ($ordered as $entry) {
         $nick = escape($entry['nickname']);
         $text = trim($entry['text']) === '' ? '' : '<div class="memory-text' . (mb_strlen($entry['text'], 'UTF-8') < 100 ? ' short' : '') . '"><p class="fragment memory-blur">' . escape($entry['text']) . '</p></div>';
