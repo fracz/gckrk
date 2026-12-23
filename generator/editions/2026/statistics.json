@@ -30,5 +30,21 @@
       "title": "Eventy w Małopolsce",
       "unit": "eventów, bez CITO"
     }
+  },
+  "eventy-krakow": {
+    "comparison": true,
+    "source": {
+      "kind": "project-gc-area-count",
+      "country": "Poland",
+      "region": "Małopolskie",
+      "county": "Kraków",
+      "types": ["Event Cache"],
+      "from": "2026-01-01",
+      "to": "2026-12-31"
+    },
+    "display": {
+      "title": "Eventy w Krakowie",
+      "unit": "eventów, bez CITO"
+    }
   }
 }

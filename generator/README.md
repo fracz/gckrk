@@ -85,6 +85,8 @@ W rankingu `display.comparison_style` może mieć wartość `inline` (domyślną
 
 `project-gc-area-count` (przykład `eventy-region`) liczy wszystkie obszary odpowiedzi GeocachesPerArea dla kraju, regionu, typów i przedziału **dat ukrycia**. Uwzględnia archiwalne kesze i minione eventy; pobiera wszystkie strony, nie sumuje Top N. Data na slajdzie jest datą wygenerowania danych Project-GC. Po zmianie filtrów wymagane jest ponowne odświeżenie.
 
+Opcjonalne `source.county` wybiera dokładnie jeden obszar z pełnej odpowiedzi regionalnej. `eventy-krakow` oznacza „Małopolskie / Kraków”, bez sąsiedniego obszaru „Krakowski”; odnośnik źródłowy otwiera regionalne zestawienie Project-GC, z którego wybierany jest ten wiersz. Jeśli źródło nie zawiera wskazanego obszaru, odświeżanie zgłasza brak danych i zachowuje poprzedni snapshot. Na slajdzie liczbowym bieżąca i poprzednia wartość wraz ze zmianą są rozmyte do tego samego kliknięcia.
+
 Przykładowe dodatkowe wpisy w `statistics.json`:
 
 ```json

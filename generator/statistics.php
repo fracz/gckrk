@@ -37,6 +37,7 @@ function statisticsDefinitions(string $dir): array {
         if ($kind === 'project-gc-area-count') {
             if (!is_array($source['types'] ?? null) || !array_is_list($source['types']) || !$source['types']) fail("Podaj typy keszy $id");
             foreach ($source['types'] as $type) text($type, "$id.source.types");
+            if (array_key_exists('county', $source)) text($source['county'], "$id.source.county");
             continue;
         }
         if (!is_int($display['top'] ?? null) || $display['top'] < 1 || $display['top'] > 300) fail("Top statystyki $id musi wynosić od 1 do 300");
@@ -57,6 +58,7 @@ function fetchAreaCount(array $source, string $session): array {
     $generated = null;
     $seen = [];
     $value = 0;
+    $countyFound = false;
     do {
         $skip = count($seen);
         $page = pgcRequest('https://project-gc.com/ajax/top-lists.php?' . http_build_query(['datasetId' => $datasetId, 'skip' => $skip, 'take' => 50]), $session);
@@ -72,9 +74,13 @@ function fetchAreaCount(array $source, string $session): array {
         foreach ($rows as $row) {
             if (!is_array($row) || !is_string($row['key'] ?? null) || !str_starts_with($row['key'], $source['region'] . ' / ') || isset($seen[$row['key']]) || !is_int($row['cnt'] ?? null) || $row['cnt'] < 0) fail('Niepoprawny obszar w danych Project-GC');
             $seen[$row['key']] = true;
-            $value += $row['cnt'];
+            if (!isset($source['county']) || $row['key'] === $source['region'] . ' / ' . $source['county']) {
+                $value += $row['cnt'];
+                $countyFound = true;
+            }
         }
     } while (count($seen) < $size);
+    if (isset($source['county']) && !$countyFound) fail('Nie znaleziono wybranego obszaru w danych Project-GC; jego wynik jest niedostępny');
     return ['source' => $source, 'value' => $value, 'url' => 'https://project-gc.com/Statistics/GeocachesPerArea?' . $query, 'generated_at' => gmdate('c', $generated), 'fetched_at' => gmdate('c')];
 }
 
@@ -181,12 +187,6 @@ function comparisonPrevious(array $snapshot, array $definition): ?array {
     if (!($definition['comparison'] ?? false)) return null;
     $previous = $snapshot['comparison']['previous'] ?? null;
     return is_array($previous) && validComparisonSide($snapshot, $definition['source']) && validComparisonSide($previous, previousYearSource($definition['source'])) ? $previous : null;
-}
-
-function comparisonText(int $current, ?int $previous): string {
-    if ($previous === null) return 'Poprzedni rok: dane niedostępne';
-    $change = $current - $previous;
-    return 'Poprzedni rok: ' . $previous . ' · zmiana: ' . ($change > 0 ? '+' : '') . $change;
 }
 
 function rankingPositions(array $rows): array {
@@ -297,8 +297,12 @@ function statisticSlide(string $dir, string $id, array $definition): string {
         }
     }
     if ($source['kind'] !== 'project-gc-area-count') $reference = escape($reference);
-    $comparisonHtml = isset($previous) ? '<p class="comparison-detail">' . escape(comparisonText($value, $previous['value'])) . '</p>' : '';
-    return '<section class="numeric"><h2>' . $title . '</h2><p class="numeric-value fragment custom">' . $value . '</p><p class="numeric-unit">' . escape($definition['display']['unit']) . '</p>' . $comparisonHtml . '<small class="numeric-source">' . $reference . ' · ' . escape($date) . '</small></section>';
+    $comparisonHtml = '';
+    if (isset($previous)) {
+        $change = $value - $previous['value'];
+        $comparisonHtml = '<p class="comparison-detail">Poprzedni rok: <span class="comparison-result fragment custom" data-fragment-index="0">' . $previous['value'] . ' · zmiana: ' . ($change > 0 ? '+' : '') . $change . '</span></p>';
+    }
+    return '<section class="numeric"><h2>' . $title . '</h2><p class="numeric-value fragment custom" data-fragment-index="0">' . $value . '</p><p class="numeric-unit">' . escape($definition['display']['unit']) . '</p>' . $comparisonHtml . '<small class="numeric-source">' . $reference . ' · ' . escape($date) . '</small></section>';
 }
 
 function rankingSlide(string $dir, string $id, array $definition): string {
