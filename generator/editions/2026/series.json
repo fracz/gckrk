@@ -17,7 +17,7 @@
       "GCC1CBR",
       "GCC1FJW"
     ],
-    "before": "GCBGFPX",
+    "before": "GCC0EFD",
     "cover": {
       "path": "media/events/GCBH1FJ/55f1bc607042b6cc1c5971530ac7f819dd5386cbf523b625376b811c534edd36.jpg",
       "id": "31690fa3-ab2b-48e4-a37f-93939d4e5474",
@@ -44,7 +44,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=b24e0caa-3896-470c-baef-9e0cb483d1aa",
           "description": "Logbook / Majki_Obbi"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBGP4C/ea9ee06301aa4c4c7f8e3944e122504bfa8d23c6879c2ccc6308908e80d0b297.jpg",
+          "id": "21b879a1-9287-4eb3-8e5b-cd40b32e031f",
+          "source": "https://img.geocaching.com/cache/log/large/21b879a1-9287-4eb3-8e5b-cd40b32e031f.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=14c3ef32-47b1-4ff2-9b98-0f3a65552104",
+          "description": "Szopka krakowska - smok w Barbakanie"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBGP4C/e43c7e51a082f0603b388a729c9d9458084fbb60e5ab9296d7ce05844cea1f5a.jpg",
+          "id": "22c29500-90e9-4462-b26b-aeb640de2f1d",
+          "source": "https://img.geocaching.com/cache/log/large/22c29500-90e9-4462-b26b-aeb640de2f1d.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=455c80ba-af9f-4a5f-9e68-90c7e85057f3",
+          "description": ""
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBGP4C/d0d1f1e0c77797b4cfa8942a4791f414d1c34d1098b13290c87529a087dc393c.jpg",
+          "id": "f8d668c0-1ba1-41e3-b0ec-d07c26529f50",
+          "source": "https://img.geocaching.com/cache/log/large/f8d668c0-1ba1-41e3-b0ec-d07c26529f50.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=14c3ef32-47b1-4ff2-9b98-0f3a65552104",
+          "description": "Spotkanie wokół szopki"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "Piętaszek",
+        "text": "Kolejny event szopkowy przeszedł do historii☺️ Pomimo mrozu (chyba najniższa\ntemperatura na szopce do tej pory!) frekwencja całkiem dopisała.",
+        "log": "https://coord.info/GL1FVZDF0",
+        "event": "GCBGP4C"
+      },
+      {
+        "author": "Asyafed",
+        "text": "Szopka w Mediatece - duma\nWieliczki. A ruchoma szopka w klasztorze- to archidzieło sztuki!",
+        "log": "https://coord.info/GL1FWJT93",
+        "event": "GCBH1FJ"
+      },
+      {
+        "author": "Anestezja",
+        "text": "Bardzo ciekawy event o szopce krakowskiej. Przypomniało mi się, jak my kilka lat\ntemu robiliśmy szopkę na konkurs szopek krakowskich. Może czas do tego wrócić…",
+        "log": "https://coord.info/GL1FWJQXK",
+        "event": "GCBH1FJ"
+      },
+      {
+        "author": "Emson_",
+        "text": "Szkoda, że to już ostatnie spotkanie! Kolejny udany sezon z szopakmi za nami.\nSuper było w tym uczestniczyć!",
+        "log": "https://coord.info/GL1FXRFKP",
+        "event": "GCBH1JC"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Potem wysłuchaliśmy audiodeskrypcji i porównaliśmy z szopką za\nzaparowanymi szybami gabloty, która idealnie posłużyła za eventowy logbook.",
+        "log": "https://coord.info/GL1FXRFM6",
+        "event": "GCBH1JC"
+      }
     ]
   },
   "quickmeet": {
@@ -87,7 +146,7 @@
       "GCC1DGG",
       "GCC0JR9"
     ],
-    "before": "GCBGQT5",
+    "before": "GCBMAPA",
     "cover": {
       "path": "media/events/GCBGTM8/99282901473f14cd82b514748b3469af92d208325a0ee3182627049d3cfc8148.jpg",
       "id": "ddf33c14-b072-4dec-ad68-3bc48ad26e85",
@@ -114,7 +173,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=b50bd25f-28b8-453e-8905-810b2ebda741",
           "description": ""
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBGTMA/ae218e42bb215ff2a667fad2b8bdbe332d6f621b2b156fc2c1da099a1aeeedac.jpg",
+          "id": "15e687cf-39e5-483c-a0ea-91758609e955",
+          "source": "https://img.geocaching.com/cache/log/large/15e687cf-39e5-483c-a0ea-91758609e955.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=5c27c168-a17e-4ad7-aa61-5461c34816f2",
+          "description": "#2"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBGTMA/7016b530bbcb156b848e63973f9d4389998df2b9f95bfb1959806a10ee4b1c00.jpg",
+          "id": "bd9a2246-3981-4f77-8868-7eed0809cc3b",
+          "source": "https://img.geocaching.com/cache/log/large/bd9a2246-3981-4f77-8868-7eed0809cc3b.png",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=adc74fca-8ba1-4957-9563-af85c37ec6b4",
+          "description": ""
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBGTMJ/cb53b720c00f1064b7c07157d389d37af34f77a71edfadb6d83b45899411962c.jpg",
+          "id": "26a6b5c2-97d9-4440-8dc6-3cb02515723a",
+          "source": "https://img.geocaching.com/cache/log/large/26a6b5c2-97d9-4440-8dc6-3cb02515723a.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=be006c55-f1b4-4c48-96a0-cde87fd7ae26",
+          "description": "Jest moc!"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "Sandra_Piotr_BUKOWNO",
+        "text": "Pierwszy event w Bolesławiu przeszedł do historii! Minus 11°C, równa północ, mróz szczypał niemiłosiernie, ale daliśmy radę i było świetnie.",
+        "log": "https://coord.info/GL1FWYBTH",
+        "event": "GCBGTMA"
+      },
+      {
+        "author": "pigeox69",
+        "text": "Miał być QuickMeet, a wyszło całkiem poważne spotkanie. Ponad godzina rozmów,\npyszny poczęstunek, świetne tematyczne certyfikaty i nawet drewniaczki (dla\ntych, którzy nie przyznali się, że już mają ;)).",
+        "log": "https://coord.info/GL1FZ5WJE",
+        "event": "GCBGTMJ"
+      },
+      {
+        "author": "Geryint",
+        "text": "Mogliśmy obejrzeć sobie jaskinie i mogliśmy także odpowiedzieć na bardzo trudne pytania, które zadali nam organizatorzy.",
+        "log": "https://coord.info/GL1GAEYHA",
+        "event": "GCBKHPW"
+      },
+      {
+        "author": "dadoskawina",
+        "text": "Byłem już w Paryżu niedaleko Pokoju (opolskie), ale ten prezentuje się lepiej (ma wieżę), choć jest gorzej oznakowany.",
+        "log": "https://coord.info/GL1H6GPVG",
+        "event": "GCBV2YE"
+      },
+      {
+        "author": "kretes",
+        "text": "Jedni do szczęścia potrzebują kupy hajsu, inni używek, a ja już dawno odkryłam, że nic mnie tak nie uszczęśliwia jak piękna przyroda i wspaniali ludzie wokół.",
+        "log": "https://coord.info/GL1G5MT5M",
+        "event": "GCBJFDN"
+      }
     ]
   },
   "trening": {
@@ -151,7 +269,7 @@
       "GCBXZN6",
       "GCBMETA"
     ],
-    "before": "GCBGQT5",
+    "before": "GCBRYM0",
     "cover": {
       "path": "media/events/GCBHAFT/9b19931fabdf26e32c726ed548e61fea04b16965e7ca0f4f3773d8c411dee015.jpg",
       "id": "1c66529a-fea1-4616-a55d-efc5c8ae9855",
@@ -178,7 +296,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=edeef3fa-69f7-410c-b647-e5a79b30bc26",
           "description": "Zdjęcie 4"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBQNBC/3027ebfc82df44f56904979858ec5da3d01b7fd571aaf97a0e06f3eff357bfad.jpg",
+          "id": "90deedf7-5dd2-4173-83ec-96638dfd25ff",
+          "source": "https://img.geocaching.com/cache/log/large/90deedf7-5dd2-4173-83ec-96638dfd25ff.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=a00a505c-e1c9-4a8e-8c64-294d85124b21",
+          "description": "fishu 3"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBQNBC/a6208cee879b060dc2436eb79c7aa69cb2c7f16f443709e08f2dcc9eb9245aea.jpg",
+          "id": "da2fe763-cd7c-4f70-83b1-d8008a03fed3",
+          "source": "https://img.geocaching.com/cache/log/large/da2fe763-cd7c-4f70-83b1-d8008a03fed3.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=d9122181-e0d0-4a86-9652-685373f664bb",
+          "description": "Zdjęcie 2"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBQAHA/1a6841e99cf00eb44cd1d60a98d16be64fd71562e9e1c1c8ced8ab4bb0913cda.jpg",
+          "id": "58376862-d378-4514-8647-9c3c77c11abc",
+          "source": "https://img.geocaching.com/cache/log/large/58376862-d378-4514-8647-9c3c77c11abc.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=7f052bc0-e906-4428-ab4a-63befbd321a4",
+          "description": "Zdjęcie 3"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "holdasy",
+        "text": "To czego brakowało mi w zeszłym roku to zimowa sceneria, przerębel i zabrakło\ntylko słońca ale to można naprawić jutro albo pojutrze.",
+        "log": "https://coord.info/GL1FWADQ2",
+        "event": "GCBG420"
+      },
+      {
+        "author": "Radek06",
+        "text": "Bardzo podziwiam morsujących, ale mi wystarczająco zimno było w kurtce, żeby jeszcze wchodzić do wody.",
+        "log": "https://coord.info/GL1FYK0BQ",
+        "event": "GCBHEK4"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Myślałem, że ten trening to będzie taki lajcik, więc przed przyjazdem zrobiłem sobie jeszcze godzinny trening biegowy... A tu proszę, lajcik to może był na początku, ale na końcu to niezły wycisk i faktycznie prawie zgon ;)",
+        "log": "https://coord.info/GL1GQ0Q56",
+        "event": "GCBQNBC"
+      },
+      {
+        "author": "Dominisia_krk",
+        "text": "Miło było w tym roku również wrócić do disc golfa. Dyscyplina raczej nie tak znana powszechnie, a przyjemna.",
+        "log": "https://coord.info/GL1H5T42C",
+        "event": "GCBT5FF"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Nie było dzisiaj brutalnej i szaleńczej gry, było grzeczne (na ogół) rzucanie do siebie piłeczką-pisanką. A w trakcie eventu zaszło słońce. Taki schyłek lata. Miło.",
+        "log": "https://coord.info/GL1H9872D",
+        "event": "GCBF0RM"
+      }
     ]
   },
   "mendelejew": {
@@ -212,7 +389,7 @@
       "GCBZR5Q",
       "GCC0YA6"
     ],
-    "before": "GCBGQT5",
+    "before": "GCBXE28",
     "cover": {
       "path": "media/events/GCBVDNF/ea7a94b4210f507d0fd05776d7d08eb532d4f6f85d4baf44cd1a42178754c52b.jpg",
       "id": "5f9ef327-d9d4-4549-95f9-cd93f609d8f2",
@@ -239,7 +416,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=80e9b097-ca3f-41f0-a81c-e2e6b1a87425",
           "description": "Zdjęcie"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBHWDZ/a3ef20564ce98b0de0abdd80134b40d3f260ff023e2ed2218070e78538516654.jpg",
+          "id": "4c06d46c-db01-4511-828e-027bdcac801f",
+          "source": "https://img.geocaching.com/cache/log/large/4c06d46c-db01-4511-828e-027bdcac801f.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=bd1364a8-4cf0-42a5-b5b6-2db846460d64",
+          "description": "skandaliści"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBJ98K/7af83d27c526e28e53ba5346823ff6abc5f74c63a4f7fdd16202a3b0f72bd673.jpg",
+          "id": "32a3ee25-d151-4628-b178-e0b4d5831e5d",
+          "source": "https://img.geocaching.com/cache/log/large/32a3ee25-d151-4628-b178-e0b4d5831e5d.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=292cfed2-4339-4a80-9d5d-7fee8f701289",
+          "description": "Zdjęcie"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBJ98K/a04d3e77cc140520904797747793a24494d800d9c05452787a9ea966da263e7e.jpg",
+          "id": "ad7c368c-9459-4ca4-9814-dba8e23710b3",
+          "source": "https://img.geocaching.com/cache/log/large/ad7c368c-9459-4ca4-9814-dba8e23710b3.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=00f11c09-f892-47e7-bd10-93e154b7329e",
+          "description": "logbook"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "Majki_Obbi",
+        "text": "Nie spodziewałem się, że ta seria będzie się wiązała ze zbieraniem\nkolejnych naklejek, tym razem \"mendelejewiaków\" - super pomysł.",
+        "log": "https://coord.info/GL1FWCP0P",
+        "event": "GCBGXVY"
+      },
+      {
+        "author": "Radek06",
+        "text": "Premiera serii za nami! Mam nadzieję że się podobało i tak też wnioskuję po\nreakcjach.",
+        "log": "https://coord.info/GL1FWDJM8",
+        "event": "GCBGXVY"
+      },
+      {
+        "author": "kretes",
+        "text": "Zachwyciło mnie dziś obrazowanie atomu jako stadionu, z malinką i muszkami\nowocówkami 😍.",
+        "log": "https://coord.info/GL1G14ZVY",
+        "event": "GCBJ98K"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Dziękuję za miłe spotkanie, za sztuczki magiczno-chemiczne na początku... Byłem pod wrażeniem, ale nie sypnąłem groszem, bo sztukmistrz nie postawił na ziemi żadnego kapelusza ;)",
+        "log": "https://coord.info/GL1GFNKBB",
+        "event": "GCBNN7R"
+      },
+      {
+        "author": "emode",
+        "text": "Było kolorowo, były dymy i dużo ciekawych informacji. Dobra to seria jest.",
+        "log": "https://coord.info/GL1G9Z9VH",
+        "event": "GCBM982"
+      }
     ]
   },
   "geopulse": {
@@ -263,7 +499,7 @@
       "GCBWGE0",
       "GCC0006"
     ],
-    "before": "GCBHEED",
+    "before": "GCBHMFT",
     "cover": {
       "path": "media/events/GCBG00D/190521f98040f14a2a222bb334bb09b15d54d5a3df8ebb341c5b72f95225ffef.jpg",
       "id": "a1a88dad-5088-4961-a9f2-091dc10ccd07",
@@ -290,7 +526,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=50635bb0-8a20-4a86-8dee-b6d16fe96107",
           "description": "Image"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBKGE0/7ae2e90955481538988910da2acb976a68803b0afbc7ba7863b4973cb3fc206c.jpg",
+          "id": "06ddabfe-6b06-447d-8444-b45c4521b514",
+          "source": "https://img.geocaching.com/cache/log/large/06ddabfe-6b06-447d-8444-b45c4521b514.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=bf460389-e123-4276-bc96-4cce91a0e26d",
+          "description": "fishu 1"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBKGE0/9faf7328ff824c6e45f495ee2cb500fb4f224a9652e688e6dfa7e671c9d4b838.jpg",
+          "id": "aca5d7c5-c961-46e8-afc7-1d122ee5bb2d",
+          "source": "https://img.geocaching.com/cache/log/large/aca5d7c5-c961-46e8-afc7-1d122ee5bb2d.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=3d1421da-e06c-468d-b7f3-95902c7b12bd",
+          "description": "Image 2"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBJAJ0/09070c495f4bb54b3ed53345534e7af454ac2651d7133a415d4705e5ad3afbf3.jpg",
+          "id": "8fe3dc88-5e4e-41fd-b2b2-d17d634ef9be",
+          "source": "https://img.geocaching.com/cache/log/large/8fe3dc88-5e4e-41fd-b2b2-d17d634ef9be.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=6c38bfc2-da39-4552-8110-701ae19a8d38",
+          "description": "Zdjęcie"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "ElKaMiRo",
+        "text": "I dane mi było być na evencie w rodzie Kraka, gdzie posłuchałem o GeoPulse.",
+        "log": "https://coord.info/GL1FYGAB2",
+        "event": "GCBG00D"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Chyba trzeci raz byłem na evencie poprowadzonym zdalnie (pierwszy był event dzielnicowy Svarträva w Bieńczycach, a drugi Emson_a o Dębicy).",
+        "log": "https://coord.info/GL1G7K3NV",
+        "event": "GCBJAJ0"
+      },
+      {
+        "author": "Emson_",
+        "text": "Były GeoPulsowe podsumowania, plany i heheszki, czyli wszystko czego od tego eventu oczekiwałem.",
+        "log": "https://coord.info/GL1GVB8RT",
+        "event": "GCBNERD"
+      },
+      {
+        "author": "EbebPL",
+        "text": "Przy okazji przewietrzyłem nieco głowę jadąc rowerem w tą i z powrotem no i też zobaczyłem, jak wyglądają te GeoPulse'owe spotkania. Bo szczerze, nie spodziewałem się, że padnie aż tyle informacji.",
+        "log": "https://coord.info/GL1H86HTZ",
+        "event": "GCBVGE0"
+      },
+      {
+        "author": "emode",
+        "text": "Taki analogowy sposób prezentacji nadchodzących ficzerów, trochę changeloga i chwalenia osiągnięć.",
+        "log": "https://coord.info/GL1HQH4PB",
+        "event": "GCC0006"
+      }
     ]
   },
   "geoswiat": {
@@ -322,7 +617,7 @@
       "GCBNWPW",
       "GCBPY3F"
     ],
-    "before": "GCBJ28N",
+    "before": "GCBPE7J",
     "cover": {
       "path": "media/events/GCBKHBA/7558ea9f43c4bc75641c859610ace6a77e2a166971d79d4ff43e1d96b6e7ae7b.jpg",
       "id": "8cd30ece-cb8b-4d64-b3cd-46be7457ee83",
@@ -349,7 +644,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=d22cea91-fdf7-4f6c-bf3d-e2226b8371da",
           "description": "Zdjęcie 1"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBGNAT/fc1485a2af1752a830103abc9d4755c26191f8ac93a60f9c6c452591cd464eb4.jpg",
+          "id": "2839c16c-eed1-4fd7-b6ba-52fdd06e4105",
+          "source": "https://img.geocaching.com/cache/log/large/2839c16c-eed1-4fd7-b6ba-52fdd06e4105.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=d36f7104-e59d-4e10-9f16-9eaf991047e4",
+          "description": "Zdjęcie 1"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBM2FW/357b237d311af0b6e3a7ab7178dd818deac463e7eddc234455c4eb0fbd061241.jpg",
+          "id": "13b1bfa6-1ed7-43ae-ae66-c8ef5481920a",
+          "source": "https://img.geocaching.com/cache/log/large/13b1bfa6-1ed7-43ae-ae66-c8ef5481920a.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=702fa306-2370-41d7-a902-8f8738534ac7",
+          "description": "Zdjęcie 3"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBM2FW/5c0a19d43909927fea987b7c118cc87e8a4f15c6939bf2a9d58631aa7f6f18c5.jpg",
+          "id": "ebf42932-9bb1-4aca-863d-82682c2b6d33",
+          "source": "https://img.geocaching.com/cache/log/large/ebf42932-9bb1-4aca-863d-82682c2b6d33.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=371e5236-0f06-4d51-958b-75b4aa39d962",
+          "description": "Zdjęcie 1"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "falcon1984pl",
+        "text": "Pogoda dziś fatalna ale w takim towarzystwie to i deszczu przyjemnie pozbierać śmieci w krzakach. Były tu przeróżne cuda typu płyty regipsowe, kable, nawet brodzik razem z @holdasy udało się wynieść.",
+        "log": "https://coord.info/GL1G6KDB2",
+        "event": "GCBKHBA"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Brzydka pogoda, ale za to świetna i liczna ekipa. Wyszło naprawdę sporo worków i nie tylko - brawa dla wszystkich.",
+        "log": "https://coord.info/GL1G7EDBV",
+        "event": "GCBGNAT"
+      },
+      {
+        "author": "PL_MASA",
+        "text": "Ja też na CITO byłem, dwa wory śmieci wytaszczyłem :)\n\nPogoda idealna, nie za zimno, nie za ciepło, w sam raz na śmieciobranie.",
+        "log": "https://coord.info/GL1G9MGTX",
+        "event": "GCBM2FW"
+      },
+      {
+        "author": "ptaki_polski_13",
+        "text": "Miłe towarzystwo, fajne pogaduszki, a ze śmieciami to na pierwszy rzut oka to czysta okolica, a potem okazało się że ubierało się pełno worków. My z mamą zebraliśmy 2 worki.",
+        "log": "https://coord.info/GL1GCH4G4",
+        "event": "GCBMXMY"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Kolejne miłe popołudnie po pracy, spędzone na wyszukiwaniu skarbów czy też antyskarbów w krzakach, celem ich utylizacji. Takiego butelkowego zagłębia jak tu to jeszcze nie widziałem.",
+        "log": "https://coord.info/GL1GDGZDM",
+        "event": "GCBN60Q"
+      }
     ]
   },
   "tarnow": {
@@ -396,7 +750,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=9e5c88ce-1d72-4e6f-9570-b1102234a09f",
           "description": "widać tatry?"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBK88M/b96f56dfc919e73d4537d32e4e9cfdf61fc0e9d02b4c96db6f0c22af13222679.jpg",
+          "id": "652822c5-3bd7-4249-9196-8b0e04024b37",
+          "source": "https://img.geocaching.com/cache/log/large/652822c5-3bd7-4249-9196-8b0e04024b37.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=789a44d4-333c-4fd1-b1e5-bca2ce5a567d",
+          "description": "waga nie kłamie"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBHER0/98afdd2bfbbd52ad32b3bdfcc983f61a9b87c7ce52dfe7d05863d2db81020627.jpg",
+          "id": "60a2992c-ab98-477b-9fa4-ebcbc583ca05",
+          "source": "https://img.geocaching.com/cache/log/large/60a2992c-ab98-477b-9fa4-ebcbc583ca05.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=637cf6ca-f36f-45c0-b81f-0d8761256aab",
+          "description": ""
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBHER0/3bb83c7ebb17da6dc4a591ced3da0dd53ee55fe37f1960166d68c2c3f769ca56.jpg",
+          "id": "be26e17c-73fc-4b87-8a86-dbef086b398b",
+          "source": "https://img.geocaching.com/cache/log/large/be26e17c-73fc-4b87-8a86-dbef086b398b.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=5eac3659-2a21-4d3b-8dc2-773a723e480b",
+          "description": ""
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "Majki_Obbi",
+        "text": "Razem pomaszerowaliśmy do wiaty, niosąc drewno, a potem przy ognisku pojawiali się kolejni keszerzy i keszerki - lokalsi i przyjezdni.",
+        "log": "https://coord.info/GL1GBAP5G",
+        "event": "GCBJWXR"
+      },
+      {
+        "author": "apatyt",
+        "text": "Po drodze na event wpadło parę keszy potem był wykład o Afryce bardzo ciekawy.",
+        "log": "https://coord.info/GL1GBFMEC",
+        "event": "GCBHER0"
+      },
+      {
+        "author": "kretes",
+        "text": "Event był wisienką na torcie tego dnia. Bardzo ciekawa prezentacja o Afryce ( ja znam tylko tę arabską, ale marzy mi się Namibia).",
+        "log": "https://coord.info/GL1GBGYDX",
+        "event": "GCBHER0"
+      },
+      {
+        "author": "Tomasz.B",
+        "text": "Z czystym sumieniem muszę przyznać, że nie przyczyniłem się znacznie do oczyszczenia okolicy, ale wywiozłem za to jedną pełną pieluchę do domu :)",
+        "log": "https://coord.info/GL1GC4J7W",
+        "event": "GCBK88M"
+      },
+      {
+        "author": "marcin3243",
+        "text": "No i po wędrówce można było usiąść i odpocząć, bardzo miła sprawa :D Piękne widoki!",
+        "log": "https://coord.info/GL1GBGHKW",
+        "event": "GCBCYDR"
+      }
     ]
   },
   "holoskawina": {
@@ -412,7 +825,7 @@
       "GCBRRN5",
       "GCBRP4R"
     ],
-    "before": "GCBRYM0",
+    "before": "GCBR0NA",
     "cover": {
       "path": "media/events/GCBRRN5/a2e185dabff50f5d92485c28abe3a458217f6cabde6e2b8ee0d8db7b6f377c5e.jpg",
       "id": "6173b889-f2a2-4c59-aa5f-474d8d99deb1",
@@ -431,6 +844,38 @@
           "description": "Zdjęcie"
         }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "dadoskawina",
+        "text": "Monologu o czekoladzie nie było, ale każdy jakąś tam ciekawostkę pamiętał, dorzucił coś od siebie i tak to wspólnymi siłami uczyniliśmy zadość standardom krakowskich eventów.",
+        "log": "https://coord.info/GL1GWK58Q",
+        "event": "GCBRP5H"
+      },
+      {
+        "author": "stara_baba",
+        "text": "Ja również dorzucę ciekawostkę, choć nie o czekoladzie: na tym evencie zadebiutował nowy zeszyt-logbook. W poprzednim zapełniły się już wszystkie kartki - kawał historii!",
+        "log": "https://coord.info/GL1GWKB4E",
+        "event": "GCBRP5H"
+      },
+      {
+        "author": "soratte",
+        "text": "integracja międzynarodowa słabo zagrala, to pewnie dlatego, że tyle jest gorących tematów lokalsowych i małopolskich. I nie tylko o geopulse...",
+        "log": "https://coord.info/GL1GX1RQA",
+        "event": "GCBRRN5"
+      },
+      {
+        "author": "RDip",
+        "text": "Glad to have this event opportunity while on a short visit to delightful Krakov. Happily joined a corner with the non-Polish speakers.",
+        "log": "https://coord.info/GL1GWZR8M",
+        "event": "GCBRRN5"
+      },
+      {
+        "author": "PL_MASA",
+        "text": "Byłem. Krótko, ale byłem. Dzięki za event i przypomnienie o Dniu Czekolady.",
+        "log": "https://coord.info/GL1GWJYF1",
+        "event": "GCBRP5H"
+      }
     ]
   },
   "log-roll": {
@@ -498,7 +943,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=988d2e29-aa2c-4e79-ad46-1797b6777c8e",
           "description": "Zdjęcie"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBTXKB/9d701e28c817bc0b5424f1cf872fe27f8e37c8f101b30ed2e68fa154f09a26e1.jpg",
+          "id": "2160ebe0-9df5-4188-960d-b868411cf0ca",
+          "source": "https://img.geocaching.com/cache/log/large/2160ebe0-9df5-4188-960d-b868411cf0ca.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=5e98e312-295c-4dc8-8e5b-ee8a7ee7a533",
+          "description": "Zdjęcie 2"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBTY0R/60c9b33aa7b34f0c398a4efc817093929e37074f4ba56d9fe94369236efda938.jpg",
+          "id": "56070037-00cd-4296-8f55-0592a235d67f",
+          "source": "https://img.geocaching.com/cache/log/large/56070037-00cd-4296-8f55-0592a235d67f.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=cc16ffc7-ddaf-40a7-9cda-a7d7bb31388b",
+          "description": ""
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBTY0R/830725d3cb05dfe8a3968ee73ee3f56d81e4f6b4b1c82d6aa6a82e1eb4110298.jpg",
+          "id": "6bf0fb46-2780-4036-a43e-f4b3be0f15fd",
+          "source": "https://img.geocaching.com/cache/log/large/6bf0fb46-2780-4036-a43e-f4b3be0f15fd.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=54fc6751-8f93-4853-85ca-851d503f5b33",
+          "description": "Zdjęcie"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "masaj",
+        "text": "Nie jest łatwo. Kilka godzin w trasie do Krakowa, mało snu…. Zmęczenie daje się we znaki. Mimo wszystko zdecydowanie warto. Tak wyjątkowej serii nie można było odpuścić.",
+        "log": "https://coord.info/GL1H554J5",
+        "event": "GCBGRAM"
+      },
+      {
+        "author": "holdasy",
+        "text": "Spotkanie zalogowane a ja czuję się jak logbook i to mocno zrolowany. Dobrze, że nie padało, to przynajmniej nie wilgotny.",
+        "log": "https://coord.info/GL1H5ERY7",
+        "event": "GCBTXKB"
+      },
+      {
+        "author": "Pogliś",
+        "text": "Dopiero w pociągu, ale udało się rozwiązać zadanie. Tylko czy nie za późno? 🤔 Może nie 😅 Oj trzecia i czwarta linijka dały mocno popalić.",
+        "log": "https://coord.info/GL1H57ZYG",
+        "event": "GCBTXQZ"
+      },
+      {
+        "author": "emode",
+        "text": "No i to jest event nad eventami. Żar leje się z nieba a my pod drzewem szamamy pickę. Nie byłoby w tym nic nadzwyczajnego gdyby nie działo się to koło cmentarza.",
+        "log": "https://coord.info/GL1H6RHAZ",
+        "event": "GCBJEMY"
+      },
+      {
+        "author": "emode",
+        "text": "Ale ja nie wiedziałem że są specjalne techniki, które znacznie skracają czas \"pakowania\". Tylko czy taki log jest potem przyjemny w rozkładaniu?",
+        "log": "https://coord.info/GL1H6XQAN",
+        "event": "GCBKAWY"
+      }
     ]
   },
   "parki": {
@@ -517,7 +1021,7 @@
       "GCBZ95G",
       "GCC0X0H"
     ],
-    "before": "GCBWEFD",
+    "before": "GCBZ21Y",
     "cover": {
       "path": "media/events/GCBYK5B/586de927b14d037edcb1b6e53b2d92a2f0716c76fca2d39b970b02ca42e1270e.jpg",
       "id": "46497bb2-1d41-409c-bcac-ea824bbffb4c",
@@ -544,7 +1048,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=83822b22-61c5-4388-9f3d-a9ac0c89d2b2",
           "description": "W drodze na event / Majki_Obbi"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBXNYM/0f421697f0ce925c79831430fb34cd6811807476e6bfc883bb93c8cd82cf6835.jpg",
+          "id": "05b9d1d5-8290-4e89-b448-77d548c05e32",
+          "source": "https://img.geocaching.com/cache/log/large/05b9d1d5-8290-4e89-b448-77d548c05e32.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=2e204097-4c7e-48eb-ac06-3714b381d85c",
+          "description": "Budka / Majki_Obbi"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCC0X0H/036aa092c7dd2907f6a666e496a28197980878d88b2836088cc6002bf0e6d6d9.jpg",
+          "id": "9543024e-079a-4b0d-8549-48a284c4eadb",
+          "source": "https://img.geocaching.com/cache/log/large/9543024e-079a-4b0d-8549-48a284c4eadb.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=455b75e4-5273-4acb-864b-73362417364c",
+          "description": "Eventowa drużyna (nie wszyscy jeszcze dotarli)"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCC0X0H/82f7e40eec872bd80bdf1d90542930465e3215c512272319273cd7f6e1e091b5.jpg",
+          "id": "1e1180c7-b187-47e7-87aa-d2311ac84160",
+          "source": "https://img.geocaching.com/cache/log/large/1e1180c7-b187-47e7-87aa-d2311ac84160.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=455b75e4-5273-4acb-864b-73362417364c",
+          "description": "Piernikowy wagon z choinką :D"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "Majki_Obbi",
+        "text": "Teraz to ładna miejscówka; pamiętam, jakie tu były chaszcze kilka lat temu.",
+        "log": "https://coord.info/GL1HCWCYA",
+        "event": "GCBXNYM"
+      },
+      {
+        "author": "Majki_Obbi",
+        "text": "Na szczęście pogoda była łaskawa i jesienne popołudnie przechodzące w wieczór upłynęło nad Młynówką Królewską w miłej atmosferze.",
+        "log": "https://coord.info/GL1HGXZMW",
+        "event": "GCBYK5B"
+      },
+      {
+        "author": "dadoskawina",
+        "text": "Dzięki za zorganizowanie spotkania, przybliżenie historii parku i postaci jego patronów. No i pyszne ciasto.",
+        "log": "https://coord.info/GL1HMF3XM",
+        "event": "GCBZ95G"
+      },
+      {
+        "author": "kretes",
+        "text": "Celowo nie wspomniałam o pierniczkach bo one zasługują na cały osobny poemat😍. Skradły moje serce, bo nie tylko były pyszne {MNIAM}, ale również pięknie ozdobione.",
+        "log": "https://coord.info/GL1HR6F0Q",
+        "event": "GCC0X0H"
+      },
+      {
+        "author": "soratte",
+        "text": "Bardzo lubię parkową serię eventów, za każdym razem obiecuję sobie zdobyć książeczkę do zbierania parkowych pieczątek, może w końcu to zrobię ;)",
+        "log": "https://coord.info/GL1HH2H0Q",
+        "event": "GCBYK5B"
+      }
     ]
   },
   "kawa": {
@@ -561,7 +1124,7 @@
       "GCBZG6T",
       "GCC0FPV"
     ],
-    "before": "GCBXE28",
+    "before": "GCBPADA",
     "cover": {
       "path": "media/events/GCBZG6T/cfa4fdcc8627137f785debdf2dab657f4d82ae786b389d2ad6693da8f65c9bd2.jpg",
       "id": "120e84a7-b487-4ddf-adcb-8aa20bf22675",
@@ -588,7 +1151,66 @@
           "log": "https://www.geocaching.com/seek/log.aspx?LUID=6b6e703a-0afb-4806-8b55-bcc244ad6e05",
           "description": "Zdjęcie"
         }
+      ],
+      [
+        {
+          "path": "media/events/GCBYND7/ac0ad94e1dd43c611c4f012ae7de742f53b3a973ac2891b58fe8d05051f66152.jpg",
+          "id": "59e3df5b-64ab-4ea8-bdbe-576cbb2dc9ed",
+          "source": "https://img.geocaching.com/cache/log/large/59e3df5b-64ab-4ea8-bdbe-576cbb2dc9ed.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=455d26ba-e48a-4540-898d-0725a635f1d2",
+          "description": "Log photo uploaded using Cachly"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBYND7/51791c4900b931db185bbb97ee5d46028f2d0de313a222930138c4baed1db396.jpg",
+          "id": "ce2dc78d-a8f2-4358-a89b-9417fddcbdc7",
+          "source": "https://img.geocaching.com/cache/log/large/ce2dc78d-a8f2-4358-a89b-9417fddcbdc7.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=ba03afae-16e4-4bb3-a16f-dd6395d7292b",
+          "description": "Zdjęcie"
+        }
+      ],
+      [
+        {
+          "path": "media/events/GCBY2FN/9890a7d845c912fa199325a6a14bd0f36abf3a0772b249ec9477ba085e50cef1.jpg",
+          "id": "19d842e1-bf79-494d-90e3-06c0ec2e039d",
+          "source": "https://img.geocaching.com/cache/log/large/19d842e1-bf79-494d-90e3-06c0ec2e039d.jpg",
+          "log": "https://www.geocaching.com/seek/log.aspx?LUID=fb77f37f-faa5-4752-b8a6-2bb542551a7a",
+          "description": "Image"
+        }
       ]
+    ],
+    "quotes": [
+      {
+        "author": "soratte",
+        "text": "Kameralnie, sympatyczne pogaduchy, nowe osoby miło poznać, słonko cieplutko grzało, wszystko sie pięknie udało.",
+        "log": "https://coord.info/GL1HEJFJW",
+        "event": "GCBY2FN"
+      },
+      {
+        "author": "kara-kum",
+        "text": "Zza biurka na miejsce eventu mam całe 235 m, zobowiązującą odległość, ale z racji, że dziś jestem sama na posterunku, to zgodnie z nazwą wydarzenia musiał być express :)",
+        "log": "https://coord.info/GL1HNA498",
+        "event": "GCBZG6T"
+      },
+      {
+        "author": "soratte",
+        "text": "ależ nam się poszczęściło z pogodą, kawa na słoneczku smakuje lepiej.   \nDzięki za spotkanie i pogaduchy :)  \ndo zobaczenia na następnym Expressie.",
+        "log": "https://coord.info/GL1HNHCMY",
+        "event": "GCBZG6T"
+      },
+      {
+        "author": "nemrodek",
+        "text": "Urwałem się z roboty na chwilkę planując tylko chwilę potupać na mrozie. No ale ekipę eventową zastałem już w środku i dałem się namowić na ten słodki pasztet czy co to tam dają. I nie żałuję.",
+        "log": "https://coord.info/GL1HQH488",
+        "event": "GCC0FPV"
+      },
+      {
+        "author": "soratte",
+        "text": "Pastel pyszny {MNIAM}, towarzystwo wyśmienite, rozmowa wciągająca, geopulse omówiony, hinty wymienione.",
+        "log": "https://coord.info/GL1HQH6GW",
+        "event": "GCC0FPV"
+      }
     ]
   }
 }

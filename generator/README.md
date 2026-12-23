@@ -121,7 +121,7 @@ Cache nie jest wersjonowany ani publikowany, a polecenie nie zmienia konfiguracj
 
 `editions/2026/series.json` zawiera jawne listy kodów `members`, tytuły, wyświetlane daty, organizatorów, opisy i punkty. Każdy kod musi występować w zachowanym `snapshots/series-events.json`; powtórzenie kodu w tej samej lub innej serii jest błędem. Członkowie serii nie są dodatkowo wyświetlani jako osobne eventy, nawet jeśli pozostają na liście `events`. Jawne ustawienie `"show_members": true` przywraca te osobne slajdy. `before` wskazuje kod eventu z tej listy, przed którym pojawia się seria; `null` umieszcza ją na końcu eventów. Serie wskazujące ten sam kod zachowują kolejność w pliku JSON. Zmiana składu lub pozycji wymaga jawnej edycji konfiguracji.
 
-W edycji 2026 pozycje ustawiono przy pierwszym wydarzeniu danej serii, wybierając najbliższy następujący po nim event z listy prezentacji. Po zmianie składu serii lub kolejności eventów sprawdź i w razie potrzeby popraw `before` oraz kolejność serii o tej samej pozycji: generator nie wylicza tych pozycji ponownie z dat.
+W edycji 2026 serie wielomiesięczne rozłożono w miesiącach z mniejszą liczbą innych eventów. Po zmianie składu serii lub kolejności eventów sprawdź i w razie potrzeby popraw `before` oraz kolejność serii o tej samej pozycji: generator nie wylicza tych pozycji ponownie z dat.
 
 ```sh
 php generator/cli.php gallery-series 2026 quickmeet
@@ -129,7 +129,7 @@ php generator/cli.php prepare-event-photo 2026 GCBGTM8 gallery ID_Z_MANIFESTU
 php generator/cli.php build 2026
 ```
 
-`gallery-series` zbiera galerie wszystkich wskazanych członków, ponownie wykorzystuje lokalne pliki i zgłasza błędy poszczególnych eventów. Nie zmienia składu ani wyboru zdjęć. W `series.json` pola `cover` i `photo_sequence` działają jak dla pojedynczego eventu; mogą łączyć przygotowane zdjęcia różnych członków i własne pliki. Ich identyfikatory, źródła i dostępne autorstwo pozostają w obiektach zdjęć. Bez okładki seria jest pokazywana tekstowo; sekwencja wymaga okładki. Wybór zdjęć i opis są trwałe i nie zmieniają się przy pobieraniu galerii.
+`gallery-series` zbiera galerie wszystkich wskazanych członków, ponownie wykorzystuje lokalne pliki i zgłasza błędy poszczególnych eventów. Nie zmienia składu ani wyboru zdjęć. W `series.json` pola `cover`, `photo_sequence` i `quotes` działają jak dla pojedynczego eventu; mogą łączyć materiały różnych członków i własne zdjęcia. Cytaty pochodzą z oryginalnych logów, a pole `event` w cytacie wskazuje kod źródłowego wydarzenia. Identyfikatory, źródła i dostępne autorstwo pozostają w obiektach zdjęć. Bez okładki seria jest pokazywana tekstowo; sekwencja i cytaty wymagają okładki. Wybór zdjęć, cytaty i opis są trwałe i nie zmieniają się przy pobieraniu galerii.
 
 Podawaj liczby wraz z ich znaczeniem i zakresem źródła w opisie lub punktach; liczba niepełnych logów nie jest pełną frekwencją. Konfiguracja 2026 zawiera robocowe opisy i wybór zdjęć do redakcyjnej weryfikacji. Galeria źródłowa może nie podawać autorów; przed publikacją sprawdź prawa i zgody.
 

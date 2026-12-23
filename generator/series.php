@@ -39,6 +39,7 @@ function seriesSlide(string $dir, string $id, array $series, array &$photos): ar
     if ($items !== '') $copy .= '<ul>' . $items . '</ul>';
     if (isset($series['cover'])) return eventPhotoSlides($dir, 'series-' . $id, $series, $photos, $copy);
     if (!empty($series['photo_sequence'])) fail("Dodaj okładkę serii $id przed sekwencją zdjęć");
+    if (!empty($series['quotes'])) fail("Dodaj okładkę serii $id przed cytatami");
     return ['<section><div class="event no-photo"><div class="copy">' . $copy . '</div></div></section>'];
 }
 
