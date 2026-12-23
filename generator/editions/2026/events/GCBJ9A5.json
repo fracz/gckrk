@@ -11,6 +11,52 @@
     "source": "https://www.geocaching.com/geocache/GCBJ9A5",
     "source_end_date": "2026-03-13 20:00:00",
     "source_start_date": "2026-03-13 18:30:00",
-    "attended_count": 11,
-    "mniam_count": 2
+    "attended_count": 13,
+    "mniam_count": 2,
+    "cover": {
+        "path": "media/events/GCBJ9A5/ed5f1aefdc8419a4d9dba359bfcd8b3b1487444632d4ec3222a970b95837b15c.jpg",
+        "id": "9a2d0098-e475-4f3f-9062-25d9e1a65e18",
+        "source": "https://img.geocaching.com/cache/log/large/9a2d0098-e475-4f3f-9062-25d9e1a65e18.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=11cf7f1e-6870-4a81-a493-28a7d1242f97",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJ9A5/f035e57deccfa58c0cdfe58358081adbb4db51130a87617a117dd02c98a20751.jpg",
+                "id": "9df0f260-ea9a-449b-9318-f2255385f92d",
+                "source": "https://img.geocaching.com/cache/log/large/9df0f260-ea9a-449b-9318-f2255385f92d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=c1b1d370-8aca-44c3-ae97-725b389d474d",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJ9A5/46a01e739630e07905f3a4281a76a9f4c08d9129fbe6372163c0896719c45368.jpg",
+                "id": "69b4ea2b-9a59-4d38-be3a-d21ba8eabc0c",
+                "source": "https://img.geocaching.com/cache/log/large/69b4ea2b-9a59-4d38-be3a-d21ba8eabc0c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=8903fdc7-fcdb-4428-a391-c698b64af836",
+                "description": "Pizzowy logbook"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Ruda_Mała_Mi",
+            "text": "Walka o stoliki nie wyszła źle. Z 2 osobowego udało nam sie stworzyć 15 osobowy ;)",
+            "log": "https://coord.info/GL1G4R9ER"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Nawet zamówiona pizza, która miała być za 40 minut, była gotowa za 25 minut {MNIAM}.",
+            "log": "https://coord.info/GL1G3ZQP9"
+        },
+        {
+            "author": "Emson_",
+            "text": "Na szczęście jeden kawałek udało się przehandlować. Poza tym bardzo miłe spotkanie, za które serdecznie dziękuję.",
+            "log": "https://coord.info/GL1G3ZKAE"
+        }
+    ]
 }

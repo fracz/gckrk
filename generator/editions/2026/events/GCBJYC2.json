@@ -11,6 +11,59 @@
     "source": "https://www.geocaching.com/geocache/GCBJYC2",
     "source_end_date": "2026-03-21 17:00:00",
     "source_start_date": "2026-03-21 16:00:00",
-    "attended_count": 13,
-    "mniam_count": 7
+    "attended_count": 15,
+    "mniam_count": 7,
+    "cover": {
+        "path": "media/events/GCBJYC2/e57a3797790b509bbc00f1a787f7f695505de87a9be81c879050694f4edeaf09.jpg",
+        "id": "6cfa3940-4c1a-4482-83b4-a8389c93a68e",
+        "source": "https://img.geocaching.com/cache/log/large/6cfa3940-4c1a-4482-83b4-a8389c93a68e.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2cb08458-2b38-4a60-b532-a91037a48f56",
+        "description": "Zdjęcie 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJYC2/b8e2049ea896dc4c6b8a87a835dd179f401cceca1723ba7f3329bda9c5561f29.jpg",
+                "id": "d16be6ff-82b2-4143-92bf-c4ff55249747",
+                "source": "https://img.geocaching.com/cache/log/large/d16be6ff-82b2-4143-92bf-c4ff55249747.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=c3e18445-cd95-4744-a7b2-60da11e59017",
+                "description": "Image"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJYC2/862d2f467631f3a06ac36ffb6b2d3fe3679c1daf57fa1c67d1a6c20d1abfd83f.jpg",
+                "id": "c2936bc5-395e-40a6-bb50-fa1192cdfcea",
+                "source": "https://img.geocaching.com/cache/log/large/c2936bc5-395e-40a6-bb50-fa1192cdfcea.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4dcd1d1f-a33a-452d-a43b-1461bcb052d0",
+                "description": "fishu 3"
+            },
+            {
+                "path": "media/events/GCBJYC2/8a5843fe34ee113194e875b39fc6b29b8a12392eea6b2d68cc9767a13c909af1.jpg",
+                "id": "8ad52d88-ba95-4440-87ba-3a1a32fac89d",
+                "source": "https://img.geocaching.com/cache/log/large/8ad52d88-ba95-4440-87ba-3a1a32fac89d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4dcd1d1f-a33a-452d-a43b-1461bcb052d0",
+                "description": "fishu 1"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "EkaSyr_Mantis",
+            "text": "To się stało! Nasz pierwszy event! I jakże było pysznie! {MNIAM} Ulubiony deser, piękny park, krokusy i wspaniałe towarzystwo!",
+            "log": "https://coord.info/GL1G5QMXZ"
+        },
+        {
+            "author": "kretes",
+            "text": "Przepyszne tiramisu jedzone nad malowniczym stawem, o zachodzie słońca, przy akompaniamencie gwaru rozmów i śmiechu.",
+            "log": "https://coord.info/GL1G5NZMD"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Jakby ktoś pytał, Kraków jedzeniem stoi ;P W Krakowie lubimy jeść a jeszcze bardziej lubimy przygotowywać jedzenie ;P",
+            "log": "https://coord.info/GL1G5NHKE"
+        }
+    ]
 }

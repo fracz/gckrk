@@ -11,6 +11,52 @@
     "source": "https://www.geocaching.com/geocache/GCBHMFT",
     "source_end_date": "2026-02-12 19:30:00",
     "source_start_date": "2026-02-12 19:00:00",
-    "attended_count": 15,
-    "mniam_count": 6
+    "attended_count": 18,
+    "mniam_count": 6,
+    "cover": {
+        "path": "media/events/GCBHMFT/71143b4d44a972f2a3f33a909a9d360fa07b952ab2c8164e8ad3104bedffeeea.jpg",
+        "id": "1f0eb0a5-3b2f-4b62-a773-123c0a53cf4c",
+        "source": "https://img.geocaching.com/cache/log/large/1f0eb0a5-3b2f-4b62-a773-123c0a53cf4c.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=46396013-8c1d-4c1f-ba7d-a70659daa453",
+        "description": "fishu 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBHMFT/8fac67c881db032931565696a36f5e06f410072f1fce605d4e9f543b18714743.jpg",
+                "id": "315ec4a6-78ac-4336-ba91-3d2c4162b91b",
+                "source": "https://img.geocaching.com/cache/log/large/315ec4a6-78ac-4336-ba91-3d2c4162b91b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=46396013-8c1d-4c1f-ba7d-a70659daa453",
+                "description": "fishu 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBHMFT/b64398aca83f089ed51ae6a7ce066375c9dc4ec7493ea8d62c216c238c8266bf.jpg",
+                "id": "31d384c2-d997-434b-9b96-683ee2667eb5",
+                "source": "https://img.geocaching.com/cache/log/large/31d384c2-d997-434b-9b96-683ee2667eb5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=ae5d3743-97d1-4dd2-aef3-df5c19bbb48b",
+                "description": "Image 2"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Quard32",
+            "text": "Zgodnie z zapowiedzią królowały pączki, te domowe i te kupne, klasyczne i bardziej wyszukane.",
+            "log": "https://coord.info/GL1G0P63J"
+        },
+        {
+            "author": "kluczdoskarbu",
+            "text": "Ale się nażarłem pączków w ten czwartek! Warto było przyjść, bo była okazja spróbować kilku naprawdę dobrych pączusiów i pogadać z lokalną ekipą.",
+            "log": "https://coord.info/GL1G0TVB6"
+        },
+        {
+            "author": "EkaSyr_Mantis",
+            "text": "Dzisiaj był ważny dzień w życiu naszej młodej padawanki w geokeszingu @AnLuKaSt. Pokazaliśmy jej, jak wyglądają krakowskie geoeventy :)",
+            "log": "https://coord.info/GL1FZGK8Y"
+        }
+    ]
 }

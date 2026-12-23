@@ -11,6 +11,33 @@
     "source": "https://www.geocaching.com/geocache/GCBH3NA",
     "source_end_date": "2026-02-20 18:30:00",
     "source_start_date": "2026-02-20 17:30:00",
-    "attended_count": 5,
-    "mniam_count": 0
+    "attended_count": 7,
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBH3NA/58c4f444bf3878914370e29ad27a85660fc79ce53f050db77918caff68262659.jpg",
+        "id": "13b2f721-72f3-4471-899a-e71e2aeeea11",
+        "source": "https://img.geocaching.com/cache/log/large/13b2f721-72f3-4471-899a-e71e2aeeea11.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=7909df28-4198-4989-9aba-8dc5befcdf2d",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [],
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Łał, temat eventu ważny i dający do myślenia! Świetnie poprowadzone spotkanie w formie otwartej dyskusji.",
+            "log": "https://coord.info/GL1G0RAGZ"
+        },
+        {
+            "author": "Krecik40",
+            "text": "Podczas spotkania rozmawialiśmy o bezpieczeństwie podczas wycieczek w górach oraz podczas keszowania.",
+            "log": "https://coord.info/GL1G215WM"
+        },
+        {
+            "author": "kretes",
+            "text": "Pogadaliśmy o brawurowych podjęciach pojemników, niebezpiecznych miejscach i niechcianych spotkaniach ze zwierzętami.",
+            "log": "https://coord.info/GL1G0HRR0"
+        }
+    ]
 }

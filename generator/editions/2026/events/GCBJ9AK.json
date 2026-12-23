@@ -1,5 +1,6 @@
 {
     "code": "GCBJ9AK",
+    "header_position": "bottom",
     "title": "📖 GEOJOURNALING - sprawdźmy postępy :) ",
     "date": "2026-03-11",
     "organizers": [
@@ -11,6 +12,52 @@
     "source": "https://www.geocaching.com/geocache/GCBJ9AK",
     "source_end_date": "2026-03-11 18:00:00",
     "source_start_date": "2026-03-11 17:00:00",
-    "attended_count": 10,
-    "mniam_count": 3
+    "attended_count": 11,
+    "mniam_count": 3,
+    "cover": {
+        "path": "media/events/GCBJ9AK/347ae3f125a0f7d195d9cecca50f89952feea2d85cffd02eb1d966b0f50ed74d.jpg",
+        "id": "9ca46400-4070-4263-af16-f33711f5b9e3",
+        "source": "https://img.geocaching.com/cache/log/large/9ca46400-4070-4263-af16-f33711f5b9e3.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=f3cee539-6062-4fbe-a704-d30e12689887",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJ9AK/4d63ebd18a2df6053903584e93a35916744507679c07e7014ebee12e4936ebdc.jpg",
+                "id": "692ef609-94b1-4718-b976-0b6999a7db45",
+                "source": "https://img.geocaching.com/cache/log/large/692ef609-94b1-4718-b976-0b6999a7db45.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=2fac6b78-6d0a-4bbb-bd08-faea5728db15",
+                "description": "Zdjęcie 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJ9AK/d482583d6df3c462eff709eb059b56e00967def936c79fd64a19891594e15c9b.jpg",
+                "id": "7d670863-3e7a-443a-9880-82dc46fa3701",
+                "source": "https://img.geocaching.com/cache/log/large/7d670863-3e7a-443a-9880-82dc46fa3701.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=2fac6b78-6d0a-4bbb-bd08-faea5728db15",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Od wejścia było czuć, że artystyczny duch unosi się nad stołem - ile tam było kolorowych tasiemek, naklejek, wykrawaczy i wszelkich błyskotek!",
+            "log": "https://coord.info/GL1G3WG12"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Fajnie było sobie posiedzieć, pogadać, pooglądać wszystkie te cuda i spróbować wypieków.",
+            "log": "https://coord.info/GL1G3N3HH"
+        },
+        {
+            "author": "kranfagel",
+            "text": "W GeoJournaling raczej się nie zaangażuje, ale Wasze prace są fantastyczne. Ile serca trzeba w to włożyć to ja nie wiem.",
+            "log": "https://coord.info/GL1G3RZ8B"
+        }
+    ]
 }

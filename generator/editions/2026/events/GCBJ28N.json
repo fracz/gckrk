@@ -11,6 +11,52 @@
     "source": "https://www.geocaching.com/geocache/GCBJ28N",
     "source_end_date": "2026-03-30 18:30:00",
     "source_start_date": "2026-03-30 18:00:00",
-    "attended_count": 13,
-    "mniam_count": 5
+    "attended_count": 17,
+    "mniam_count": 5,
+    "cover": {
+        "path": "media/events/GCBJ28N/14be1b56fde8888bf9f8a31b2ae8854bdc3d5939c03ee9c26e29bfa1bf8258ba.jpg",
+        "id": "830538a3-78dd-4d89-a7ab-a38b45564e58",
+        "source": "https://img.geocaching.com/cache/log/large/830538a3-78dd-4d89-a7ab-a38b45564e58.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=067f32d9-059f-4e3c-921c-c17718453ebf",
+        "description": "Zdjęcie 2",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJ28N/5aca91491c1b4b99605e180866797a4959bbe458dc7a3ef97153fa0866f68ed2.jpg",
+                "id": "7f90e192-4ef7-4670-ae39-95ef18930743",
+                "source": "https://img.geocaching.com/cache/log/large/7f90e192-4ef7-4670-ae39-95ef18930743.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4d534d1f-3e4f-4675-a977-3808787631ae",
+                "description": "Event (2) / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJ28N/279c261a02694eb1fa0d0c27ec93a928d07fa89bf27dd6bdb9f09d6e574922b0.jpg",
+                "id": "e0099e87-dd2c-4ab1-98c0-69b4a04210cc",
+                "source": "https://img.geocaching.com/cache/log/large/e0099e87-dd2c-4ab1-98c0-69b4a04210cc.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=067f32d9-059f-4e3c-921c-c17718453ebf",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Majki_Obbi",
+            "text": "Deszcz i chłód nie przeszkodziły - frekwencja bardzo dopisała i event z muffinkami odbył się z sukcesem.",
+            "log": "https://coord.info/GL1G7EFDB"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Super spotkanie i jak widać listopadowa pogoda w marcu nikogo nie odstraszyła, wręcz przeciwnie, miłośników muffinek zebrało się całkiem sporo :)",
+            "log": "https://coord.info/GL1G7EHH6"
+        },
+        {
+            "author": "Dominisia_krk",
+            "text": "Najwytrwalszych deszcze nie przegonił jeszcze ponad dwie godziny po evencie.",
+            "log": "https://coord.info/GL1G7FHY6"
+        }
+    ]
 }

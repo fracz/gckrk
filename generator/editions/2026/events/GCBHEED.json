@@ -1,5 +1,6 @@
 {
     "code": "GCBHEED",
+    "header_position": "bottom",
     "title": "Dzień ciasta marchewkowego 🍰🥕",
     "date": "2026-02-04",
     "organizers": [
@@ -11,6 +12,59 @@
     "source": "https://www.geocaching.com/geocache/GCBHEED",
     "source_end_date": "2026-02-04 19:30:00",
     "source_start_date": "2026-02-04 19:00:00",
-    "attended_count": 13,
-    "mniam_count": 7
+    "attended_count": 15,
+    "mniam_count": 7,
+    "cover": {
+        "path": "media/events/GCBHEED/328d1b67b38de07cb3c4b311db3cdf6a0acc84bb4f11c28f0b926675960c486b.jpg",
+        "id": "0693c52c-4587-49df-8e1c-4a6e258a143d",
+        "source": "https://img.geocaching.com/cache/log/large/0693c52c-4587-49df-8e1c-4a6e258a143d.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=c45ff755-031d-4922-912a-f97282935f60",
+        "description": "fishu 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBHEED/3523781ec11ef3e95985900881e468b19f9a23356132750e6480e40f2f80d774.jpg",
+                "id": "b903ce92-bfcb-40cc-8552-6e8db4e536f0",
+                "source": "https://img.geocaching.com/cache/log/large/b903ce92-bfcb-40cc-8552-6e8db4e536f0.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=40c721dd-6bd2-486e-b00b-db71761f01ab",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBHEED/ea30604e8a98252978521b015d622764f3c87695f8267a18de73e286b889677c.jpg",
+                "id": "608d8edb-203b-4833-a07e-96405e201521",
+                "source": "https://img.geocaching.com/cache/log/large/608d8edb-203b-4833-a07e-96405e201521.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=06092b7d-5720-4f50-b5b9-c4be85f3d91e",
+                "description": "Zdjęcie"
+            },
+            {
+                "path": "media/events/GCBHEED/c6958662e36fdf212865ecd12f2e8cdb93f97a02c31a619dc61b4ff761ea8e88.jpg",
+                "id": "53c8d2f1-b6d4-4ef8-b380-985c4dccde94",
+                "source": "https://img.geocaching.com/cache/log/large/53c8d2f1-b6d4-4ef8-b380-985c4dccde94.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=88a249b0-a188-455f-8534-7db1278a4097",
+                "description": "Zdjęcie 2"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "Dzisiaj dobrodziejstwa było aż nadto ;) jedno ciasto, drugie, trzecie, muffinki, z serkiem, z zawartością, po prostu wow :)",
+            "log": "https://coord.info/GL1FYMCXB"
+        },
+        {
+            "author": "kranfagel",
+            "text": "To pierwszy event z inauguracją {MNIAM}.",
+            "log": "https://coord.info/GL1FYMCXD"
+        },
+        {
+            "author": "Zuśka_Kluśka",
+            "text": "Pamiętam jak kiedyś na jednym tego typu wyjeździe w Góry Sowie zamieniliśmy ciasto marchewkowe na kiełbasę na ognisko:)",
+            "log": "https://coord.info/GL1G2DQDG"
+        }
+    ]
 }

@@ -1,5 +1,6 @@
 {
     "code": "GCBJY1G",
+    "header_position": "bottom",
     "title": "π Midnight Express",
     "date": "2026-03-14",
     "organizers": [
@@ -12,5 +13,32 @@
     "source_end_date": "2026-03-14 22:45:00",
     "source_start_date": "2026-03-14 22:15:00",
     "attended_count": 8,
-    "mniam_count": 0
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBJY1G/e13e3f0b0fb32553ac1ca2d0380a45af0e90eb93cded17a1f2c4e0725270b578.jpg",
+        "id": "9ae732e1-c38b-4be0-b2de-bd15e9fc298a",
+        "source": "https://img.geocaching.com/cache/log/large/9ae732e1-c38b-4be0-b2de-bd15e9fc298a.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=d599f939-9f7d-46b2-806b-39b21afb97a7",
+        "description": "Widok / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [],
+    "quotes": [
+        {
+            "author": "m2mPL",
+            "text": "Powiem tak, moja najdłuższa podróż zakończyła się tym spotkaniem :)",
+            "log": "https://coord.info/GL1G4BY1K"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Ostatnio zdecydowanie za mało śpię, więc żeby się jeszcze bardziej nie wyspać, po intensywnym π-dniu przybyłem na midnight event 😁",
+            "log": "https://coord.info/GL1G4AHC1"
+        },
+        {
+            "author": "soratte",
+            "text": "Midnight Express punktualnie przyjechał i frekwencja dopisala, a tematów do rozmów nie brakowało, dobrze, że nie był to wagon ciszy.",
+            "log": "https://coord.info/GL1G4A5Z4"
+        }
+    ]
 }

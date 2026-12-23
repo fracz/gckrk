@@ -11,6 +11,59 @@
     "source": "https://www.geocaching.com/geocache/GCBJE83",
     "source_end_date": "2026-03-21 12:30:00",
     "source_start_date": "2026-03-21 11:00:00",
-    "attended_count": 25,
-    "mniam_count": 0
+    "attended_count": 28,
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBJE83/baadbde1d2f66be68f7937e76c0bda11ee32d7326c50ae7009becd57b7fd1bbb.jpg",
+        "id": "09a813d0-ab8e-44bb-bd2c-11f53729cec3",
+        "source": "https://img.geocaching.com/cache/log/large/09a813d0-ab8e-44bb-bd2c-11f53729cec3.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=b53b114d-f080-4cff-9e84-369c566d632e",
+        "description": "GeoEkipa (Ci którzy skończyli już 🧹;))",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJE83/d5904c0509b4d95c6bddf03286eec8b64ad6c6a8cf7c7e2d9b647f73d1dd8c29.jpg",
+                "id": "7a4474be-523a-4f09-8cd4-b1e6e65d9d2f",
+                "source": "https://img.geocaching.com/cache/log/large/7a4474be-523a-4f09-8cd4-b1e6e65d9d2f.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=521cefc3-7aad-4715-86b1-8a00e8c1695b",
+                "description": "Zdjęcie 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJE83/b6bb1d91365be89e12060b0bc58e206ab15c1395ca8899f7c918f0eaf451bdc3.jpg",
+                "id": "8ad591d8-5057-42a6-a685-7743203b2cfa",
+                "source": "https://img.geocaching.com/cache/log/large/8ad591d8-5057-42a6-a685-7743203b2cfa.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b53b114d-f080-4cff-9e84-369c566d632e",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBJE83/44bf625b6e983b04a441329e938b2ba8b24e8c9f4ca6a46778523886015e99b4.jpg",
+                "id": "543f1324-dc3b-49f6-8f8d-d8ff1277e661",
+                "source": "https://img.geocaching.com/cache/log/large/543f1324-dc3b-49f6-8f8d-d8ff1277e661.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=19183a3e-880f-4b6a-a5ef-7de3e07e2958",
+                "description": "Logbook - CITO"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "kluczdoskarbu",
+            "text": "Worki w ręce i od kesza do kesza krakowską ekipą sprzątaliśmy środowisko, w końcu udało się zebrać trzy pełne ciężkie torby śmieci.",
+            "log": "https://coord.info/GL1G66TKG"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Mnóstwo folii, butelek, porzuconych ubrań, butów, itp.",
+            "log": "https://coord.info/GL1G8RY2A"
+        },
+        {
+            "author": "kretes",
+            "text": "Wspaniały spacer wzdłuż koryta Szoły, zbieranie śmieci przeplatane zbieraniem keszy, wiosenne słońce grzejące mocno, sosny i piasek",
+            "log": "https://coord.info/GL1G5MRT3"
+        }
+    ]
 }

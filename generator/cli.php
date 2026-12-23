@@ -129,7 +129,7 @@ function collect(string $year, string $gc, string $config): void {
     }
     $pdo = db($config);
     try {
-        $query = $pdo->prepare("SELECT c.gccode, c.name, c.owner, c.event_start_date, c.event_end_date, c.cache_type, (SELECT COUNT(*) FROM geopulse_log_malopolska l WHERE l.gccode = c.gccode AND l.log_type = ?) AS attended_count, (SELECT COUNT(*) FROM geopulse_log_malopolska l WHERE l.gccode = c.gccode AND LOCATE(BINARY '{MNIAM}', BINARY l.content) > 0) AS mniam_count FROM geopulse_cache c WHERE c.gccode = ?");
+        $query = $pdo->prepare("SELECT c.gccode, c.name, c.owner, c.event_start_date, c.event_end_date, c.cache_type, (SELECT COUNT(*) FROM geopulse_log l WHERE l.gccode = c.gccode AND l.log_type = ?) AS attended_count, (SELECT COUNT(*) FROM geopulse_log l WHERE l.gccode = c.gccode AND LOCATE(BINARY '{MNIAM}', BINARY l.content) > 0) AS mniam_count FROM geopulse_cache c WHERE c.gccode = ?");
         $query->execute(['attended', $gc]);
         $row = $query->fetch(PDO::FETCH_ASSOC);
         $pdo->rollBack();
@@ -169,7 +169,7 @@ function refreshEventDetails(string $year, string $config): void {
     }
     $pdo = db($config);
     try {
-        $query = $pdo->prepare("SELECT c.event_start_date, c.event_end_date, c.cache_type, (SELECT COUNT(*) FROM geopulse_log_malopolska l WHERE l.gccode = c.gccode AND l.log_type = ?) AS attended_count, (SELECT COUNT(*) FROM geopulse_log_malopolska l WHERE l.gccode = c.gccode AND LOCATE(BINARY '{MNIAM}', BINARY l.content) > 0) AS mniam_count FROM geopulse_cache c WHERE c.gccode = ?");
+        $query = $pdo->prepare("SELECT c.event_start_date, c.event_end_date, c.cache_type, (SELECT COUNT(*) FROM geopulse_log l WHERE l.gccode = c.gccode AND l.log_type = ?) AS attended_count, (SELECT COUNT(*) FROM geopulse_log l WHERE l.gccode = c.gccode AND LOCATE(BINARY '{MNIAM}', BINARY l.content) > 0) AS mniam_count FROM geopulse_cache c WHERE c.gccode = ?");
         foreach ($codes as $gc) {
             $query->execute(['attended', $gc]);
             $row = $query->fetch(PDO::FETCH_ASSOC);

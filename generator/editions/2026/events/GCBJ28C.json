@@ -11,6 +11,52 @@
     "source": "https://www.geocaching.com/geocache/GCBJ28C",
     "source_end_date": "2026-03-25 19:30:00",
     "source_start_date": "2026-03-25 19:00:00",
-    "attended_count": 12,
-    "mniam_count": 3
+    "attended_count": 15,
+    "mniam_count": 3,
+    "cover": {
+        "path": "media/events/GCBJ28C/8e0e9e0447aa71544b61ab6d9673652d1ca93375bb5ba3e32a43212ba2802fef.jpg",
+        "id": "c732628f-5234-4c32-9b66-4c64b1d6949e",
+        "source": "https://img.geocaching.com/cache/log/large/c732628f-5234-4c32-9b66-4c64b1d6949e.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=97099d64-140c-4302-9109-814777a376c8",
+        "description": "fishu 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJ28C/629acb6a9409f5ba3a5105696ea5ccd73abbea3815e0b52e4e68d5c13e3ab485.jpg",
+                "id": "c7f5d3b3-97af-482f-8411-cb40d868756e",
+                "source": "https://img.geocaching.com/cache/log/large/c7f5d3b3-97af-482f-8411-cb40d868756e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=346676fd-c7c2-49e5-acee-56a235cbf1a8",
+                "description": "Gofr / Majki_Obbi"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJ28C/9b3e1b66def5c36ca3eaf9c5d26adde3f7ed64614a2ce4af361c605476a4f084.jpg",
+                "id": "938aa3e3-ea02-4aa5-85c9-210afbd4052a",
+                "source": "https://img.geocaching.com/cache/log/large/938aa3e3-ea02-4aa5-85c9-210afbd4052a.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d9e8faa6-178b-4f2f-9399-c43028e54d77",
+                "description": "Image"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Fishu",
+            "text": "Gofry z owockami pychota {Mniam}, co do Tolkiena to się nie wypowiem bo nie jadłem ;)",
+            "log": "https://coord.info/GL1G6GYVW"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Gdy zbliżałem się na koordynaty, okazało się, że wypadają one na środku stawu.",
+            "log": "https://coord.info/GL1G6GJGY"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Bardzo lubię Tolkiena, Hobbita czytałam sama, z młodzieżą, oglądałam filmy, Władcę tylko oglądałam.",
+            "log": "https://coord.info/GL1G6GV0B"
+        }
+    ]
 }

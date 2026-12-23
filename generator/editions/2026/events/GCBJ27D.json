@@ -11,6 +11,52 @@
     "source": "https://www.geocaching.com/geocache/GCBJ27D",
     "source_end_date": "2026-02-26 19:30:00",
     "source_start_date": "2026-02-26 19:00:00",
-    "attended_count": 12,
-    "mniam_count": 6
+    "attended_count": 15,
+    "mniam_count": 6,
+    "cover": {
+        "path": "media/events/GCBJ27D/f2076bd5b83899a526f1f0fb249f0b347c719c7cfc1c236229583b5db5641433.jpg",
+        "id": "12c5998c-16bb-4a39-bb96-ad9b2e97f510",
+        "source": "https://img.geocaching.com/cache/log/large/12c5998c-16bb-4a39-bb96-ad9b2e97f510.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=d08a8d5e-93bd-4499-a5f9-a1fc1f3bff3d",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJ27D/b9a3dc6133380cf9930fd5c29e3ecd8f9711e7c75a64358783bead31c9b44b20.jpg",
+                "id": "38e75945-615c-43ab-a2ed-a93fcf3fa6ef",
+                "source": "https://img.geocaching.com/cache/log/large/38e75945-615c-43ab-a2ed-a93fcf3fa6ef.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d72173c0-b07b-4c27-b45f-bc59c7528de1",
+                "description": "pyszności"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJ27D/852743d6b7bc465a4e9c75ea335a373952cf0981f84e41bbc9345763e16fb35f.jpg",
+                "id": "305c6bc4-1db9-4ae9-b66b-3f9ebe17e603",
+                "source": "https://img.geocaching.com/cache/log/large/305c6bc4-1db9-4ae9-b66b-3f9ebe17e603.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0fd759ca-cefb-468d-a746-e0e7a9c317e9",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Majki_Obbi",
+            "text": "Fajny pomysł na kabanosowy quiz, dużo oryginalnych smaków i fajnych dodatków, możemy sobie wspólnie pogratulować mistrzowskiego cateringu.",
+            "log": "https://coord.info/GL1G1CRBT"
+        },
+        {
+            "author": "Emson_",
+            "text": "Nie dość, że pojadłem sobie kabanosków i to w różnych smakach, to jeszcze poszło mi całkiem dobrze w konkursie smaku.",
+            "log": "https://coord.info/GL1G1CRED"
+        },
+        {
+            "author": "Q_inka",
+            "text": "Wegetarianin na kabanosowym evencie jest jak krowa w lesie - niby spoko, ale to nie moje pastwisko i nie moje korytko",
+            "log": "https://coord.info/GL1G1D4JW"
+        }
+    ]
 }

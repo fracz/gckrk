@@ -1,5 +1,6 @@
 {
     "code": "GCBJAKK",
+    "header_position": "bottom",
     "title": "🎲 Planszówkowy event 🎲 vol. 2",
     "date": "2026-02-19",
     "organizers": [
@@ -11,6 +12,59 @@
     "source": "https://www.geocaching.com/geocache/GCBJAKK",
     "source_end_date": "2026-02-19 19:30:00",
     "source_start_date": "2026-02-19 18:00:00",
-    "attended_count": 9,
-    "mniam_count": 2
+    "attended_count": 11,
+    "mniam_count": 2,
+    "cover": {
+        "path": "media/events/GCBJAKK/d4c4432bdfb34ed77c845f5835d4d71c368a3826e5683fe65e5ab1c8fd00b1d1.jpg",
+        "id": "a4cfa021-7ecf-487b-bc40-4b4b1676c351",
+        "source": "https://img.geocaching.com/cache/log/large/a4cfa021-7ecf-487b-bc40-4b4b1676c351.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=24da2f9e-8f21-4622-b110-0aa0ec035e95",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBJAKK/df83d1a56839807fbebf88e48926665f4e0396af3ec651e17538110cc818b080.jpg",
+                "id": "20db863e-b615-4a5c-89ae-ccd71e9ef45d",
+                "source": "https://img.geocaching.com/cache/log/large/20db863e-b615-4a5c-89ae-ccd71e9ef45d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=24da2f9e-8f21-4622-b110-0aa0ec035e95",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBJAKK/e7b61b98b4553da3283d136a02b7d86410065e995e60b05c381eb8d496b6f9c2.jpg",
+                "id": "7394abae-ae87-4ced-bae5-4c83da6486dc",
+                "source": "https://img.geocaching.com/cache/log/large/7394abae-ae87-4ced-bae5-4c83da6486dc.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d6e79fd5-f337-4e48-892d-cc8bbbddeb36",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBJAKK/6bc47896ebc988272b268175d588da2606f6486acc5297af8b956267981d8c2f.jpg",
+                "id": "cb35332b-04f0-4150-9ed9-ad9328d6934b",
+                "source": "https://img.geocaching.com/cache/log/large/cb35332b-04f0-4150-9ed9-ad9328d6934b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=24da2f9e-8f21-4622-b110-0aa0ec035e95",
+                "description": "Mój ludek"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Majki_Obbi",
+            "text": "Na poprzednim evencie w tym miejscu grałem w Kasę i spluwy, tym razem wypadało wypróbować Dixit.",
+            "log": "https://coord.info/GL1G0E8KY"
+        },
+        {
+            "author": "seba54",
+            "text": "Udało się przeżyć, kogoś tam delikatnie postrzelić i dużo się pośmiać.",
+            "log": "https://coord.info/GL1G0EG44"
+        },
+        {
+            "author": "ferdasss",
+            "text": "Dotarłem i ja, miałem chyba najdalej dojechać ze Śląska, ale czego się nie robi dla planszówek i dla dobrego towarzystwa?",
+            "log": "https://coord.info/GL1G0HW33"
+        }
+    ]
 }

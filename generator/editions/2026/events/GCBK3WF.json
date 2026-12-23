@@ -11,6 +11,59 @@
     "source": "https://www.geocaching.com/geocache/GCBK3WF",
     "source_end_date": "2026-03-21 09:45:00",
     "source_start_date": "2026-03-21 09:00:00",
-    "attended_count": 12,
-    "mniam_count": 0
+    "attended_count": 14,
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBK3WF/13c75bf75c23bd0a26b1882b5cbff7cf0b417e5189293d8041e628d888008590.jpg",
+        "id": "3737485e-b47a-4f33-8452-ef6735562f58",
+        "source": "https://img.geocaching.com/cache/log/large/3737485e-b47a-4f33-8452-ef6735562f58.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=d041b215-a738-4753-a2b5-74f807590468",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBK3WF/9d7243038f67e1735e734b7dafbcfebf67831bee4cacb52c48c09dfa11d2aa28.jpg",
+                "id": "613fe660-c899-4834-9761-764713d8ecd2",
+                "source": "https://img.geocaching.com/cache/log/large/613fe660-c899-4834-9761-764713d8ecd2.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4b533528-273b-405c-a5c3-c8510b2b2b20",
+                "description": "i Marzanna gotowa!"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBK3WF/e01ca0332d5fd16b54c628f8d24a2ca98897412629400f6ea3fd473932f76b9f.jpg",
+                "id": "df7ec362-2c7d-40fe-ba90-d427e60e593b",
+                "source": "https://img.geocaching.com/cache/log/large/df7ec362-2c7d-40fe-ba90-d427e60e593b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4b533528-273b-405c-a5c3-c8510b2b2b20",
+                "description": "Jeszcze kilka poprawek..."
+            },
+            {
+                "path": "media/events/GCBK3WF/b6fb8677256d826eee71693cdce6adfce4484cca290dcdf08260a9d7819db213.jpg",
+                "id": "56ac45e0-27e2-42a6-bd22-b925e53aa45c",
+                "source": "https://img.geocaching.com/cache/log/large/56ac45e0-27e2-42a6-bd22-b925e53aa45c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0d39e727-9459-4d35-9dc3-a298d2a6c662",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "O tradycji topienia Marzanny słyszałam, ale nigdy wcześniej nie praktykowałam 😉 Za takie akcje uwielbiam geocachingowe eventy - że można wiele dziwnych rzeczy robić po raz pierwszy 😁",
+            "log": "https://coord.info/GL1G6GYJM"
+        },
+        {
+            "author": "marcin3243",
+            "text": "Jak na event wymyślony o północy w przypływie nagłej inspiracji, to jestem turbo zadowolony z tego, jak wszystko się udało.",
+            "log": "https://coord.info/GL1G5NV54"
+        },
+        {
+            "author": "kranfagel",
+            "text": "Przybyli, zrobili, podpalili, utopili. Wiosna!",
+            "log": "https://coord.info/GL1G5MN1P"
+        }
+    ]
 }

@@ -3,7 +3,10 @@
     "title": "Odznaka Geocaching Kraków 🏅 ",
     "date": "2026-03-24",
     "organizers": [
-        "Emson_"
+        "Emson_",
+        "kara-kum",
+        "kranfagel",
+        "leneia"
     ],
     "description": "",
     "points": [],
@@ -11,6 +14,59 @@
     "source": "https://www.geocaching.com/geocache/GCBDR0B",
     "source_end_date": "2026-03-24 17:00:00",
     "source_start_date": "2026-03-24 16:00:00",
-    "attended_count": 23,
-    "mniam_count": 1
+    "attended_count": 31,
+    "mniam_count": 1,
+    "cover": {
+        "path": "media/events/GCBDR0B/474a214fcb3cb1d88fd41ab664f9e2ee01d6ff01fd37a8bf4abd2dd81d5c7beb.jpg",
+        "id": "54c8d523-5bf1-402d-8d6f-4d4919c38aaf",
+        "source": "https://img.geocaching.com/cache/log/large/54c8d523-5bf1-402d-8d6f-4d4919c38aaf.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=db83eb5b-0110-4f4b-9c49-9b2849bfb66c",
+        "description": "PTTK GC KRK",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBDR0B/d6b19cbfac22a789048d36fcbd94241b21385731d34d561c5c8f847ee8ae1a0a.jpg",
+                "id": "8d77536d-1b89-48b6-b06e-0f5bc4ad4678",
+                "source": "https://img.geocaching.com/cache/log/large/8d77536d-1b89-48b6-b06e-0f5bc4ad4678.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=27c8a959-a107-426b-965d-d8413ceebcb4",
+                "description": "fishu 3"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBDR0B/42ac5deb85766aa461d987cd70df1f31b151de5971d8d59b259e3a02c5b36ef3.jpg",
+                "id": "93cf4389-0f9f-4161-bb83-5d9ede76db6c",
+                "source": "https://img.geocaching.com/cache/log/large/93cf4389-0f9f-4161-bb83-5d9ede76db6c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=4811ddc2-eb4a-4ae9-ad02-f97467d7e1fc",
+                "description": "Emson opowiada o kulisach powstawania odznaki"
+            },
+            {
+                "path": "media/events/GCBDR0B/d24d19619ed1546f53830f5633c4350ecfcda6cfda3fc7c8e4e52ade543c9343.jpg",
+                "id": "800769e2-284d-44bb-b2a8-b10e473e9cc9",
+                "source": "https://img.geocaching.com/cache/log/large/800769e2-284d-44bb-b2a8-b10e473e9cc9.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=98d8afa7-afe5-40b4-adb7-c6c54371707f",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Q_inka",
+            "text": "Wiadomo, że dobrze jest mieć odznakę 😁 Zwłaszcza taką z krakowskim motywem ❤️",
+            "log": "https://coord.info/GL1G6CVMN"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Kraków ma swoją odznakę geocachingową :) Ale super :)",
+            "log": "https://coord.info/GL1G6CFGP"
+        },
+        {
+            "author": "piechurek7",
+            "text": "Kiedyś aktywnie zbierałem odznaki górskie oraz piesze, a teraz do swojej kolekcji mogłem dołączyć trzy okazy tych geocachingowych.",
+            "log": "https://coord.info/GL1G82M4G"
+        }
+    ]
 }

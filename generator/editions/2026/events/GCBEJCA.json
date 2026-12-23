@@ -11,6 +11,52 @@
     "source": "https://www.geocaching.com/geocache/GCBEJCA",
     "source_end_date": "2026-03-21 23:30:00",
     "source_start_date": "2026-03-21 23:00:00",
-    "attended_count": 16,
-    "mniam_count": 0
+    "attended_count": 19,
+    "mniam_count": 0,
+    "cover": {
+        "path": "media/events/GCBEJCA/e25fc741108ca3bdd7fa30990c8644ec4d2430307a60a154b6738ea9cf23fad8.jpg",
+        "id": "36d046e9-087f-4434-8ac6-5c66437c8a5f",
+        "source": "https://img.geocaching.com/cache/log/large/36d046e9-087f-4434-8ac6-5c66437c8a5f.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=998d68b6-799c-4219-9609-69c256013640",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBEJCA/69976e9297a7b5294206fccea02bd2e65c30048dc1dcf413b2d55d8720accab8.jpg",
+                "id": "52c09912-4c23-4189-87d7-43401091cb28",
+                "source": "https://img.geocaching.com/cache/log/large/52c09912-4c23-4189-87d7-43401091cb28.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7407aca7-f8bb-43a9-bf77-6bb7b42e1009",
+                "description": "w kółeczku :)"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBEJCA/3fc08b4e7c1a9209d4bc4470abbc6146a00d729223ce377b86d5f0ac917e3897.jpg",
+                "id": "0ba519a4-e74b-4ec3-be0b-84f216d1a686",
+                "source": "https://img.geocaching.com/cache/log/large/0ba519a4-e74b-4ec3-be0b-84f216d1a686.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=998d68b6-799c-4219-9609-69c256013640",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "seba54",
+            "text": "Listing nic nie mówił, ale kordy i tytuł eventu zachęciły mnie do przybycia oraz innych ciekawych co się stanie.",
+            "log": "https://coord.info/GL1G61ECG"
+        },
+        {
+            "author": "Fishu",
+            "text": "Keszowe spotkanie niespodzianka bardzo zachęcało do pojawienia się o północy na krakowskim rynku.",
+            "log": "https://coord.info/GL1G5PW79"
+        },
+        {
+            "author": "karmati",
+            "text": "Mimo zmęczenia po całym dniu zdecydowanie było warto tu wpaść i zakończyć dzień w tak dobrym towarzystwie",
+            "log": "https://coord.info/GL1G5Q6BW"
+        }
+    ]
 }
