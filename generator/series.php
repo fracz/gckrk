@@ -91,12 +91,13 @@ function seriesStatisticsHtml(string $id, array $series, mixed $snapshot): strin
         $name = text($row['name'] ?? null, "$id.statistics.top.name");
         $ranking .= '<li><span>' . escape($name) . '</span><strong>' . $row['events'] . '</strong></li>';
     }
-    $rankingClass = count($top) > 8 ? ' columns' : '';
-    if (count($top) > 20) $rankingClass .= ' compact';
+    $rankingClass = count($top) > 20 ? ' compact' : '';
     return '<div class="series-statistics">'
-        . '<p>Liczba eventów: <strong>' . count($members) . '</strong></p>'
-        . '<p>Logi Attended: <strong>' . $snapshot['attended_logs'] . '</strong></p>'
-        . '<h3>Top 5 nicków</h3>'
+        . '<div class="series-metrics">'
+        . '<div class="series-metric"><span>Liczba eventów</span><strong>' . count($members) . '</strong></div>'
+        . '<div class="series-metric"><span>Logi Attended</span><strong>' . $snapshot['attended_logs'] . '</strong></div>'
+        . '</div>'
+        . '<h3>Top nicki</h3>'
         . ($ranking === '' ? '<p>Brak dostępnych danych.</p>' : '<ol class="series-ranking' . $rankingClass . '">' . $ranking . '</ol>')
         . '</div>';
 }
@@ -152,6 +153,7 @@ function refreshSeriesStatistics(string $year, array $ids, string $config): void
         $pdo->rollBack();
     } catch (Throwable $e) {
         if ($pdo->inTransaction()) $pdo->rollBack();
+        if ($e instanceof PDOException) fail('Nie udało się odczytać logów serii; sprawdź dostęp i schemat bazy');
         throw $e;
     }
     $json = json_encode($snapshots, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";

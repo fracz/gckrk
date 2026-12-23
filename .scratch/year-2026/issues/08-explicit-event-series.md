@@ -4,7 +4,7 @@
 
 **Blocked by:** 06, 07.
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] Konfiguracja serii jawnie wskazuje kody GC; podobieństwo tytułów nie dodaje członków automatycznie.
 - [ ] Nieznany lub powtórzony członek jest walidowany i raportowany zamiast tworzyć mylące podsumowanie.
@@ -18,3 +18,7 @@
 - [ ] Ręcznie pokazano serię przynajmniej dwóch wydarzeń, z fotografiami z różnych spotkań i poprawnie opisanym podsumowaniem.
 
 Akceptacja jest ręczna. Zestaw testów automatycznych nie jest wymagany. Automatyczne rozpoznawanie serii oraz udawanie kompletnych statystyk frekwencji pozostają poza zakresem.
+
+## Comments
+
+- 2026-12-23: Organizator zaakceptował opracowanie serii i zamknął zadanie. Statystyki pochodzą z dostępnych logów Attended w GeoPulse; ich zakres i ograniczenia opisano w dokumentacji generatora.
