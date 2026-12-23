@@ -297,7 +297,7 @@ function statisticSlide(string $dir, string $id, array $definition): string {
         }
     }
     if ($source['kind'] !== 'project-gc-area-count') $reference = escape($reference);
-    $comparisonHtml = isset($previous) ? '<p class="comparison-detail">' . escape(comparisonText($value, $previous['value'])) . '</p><small class="comparison-date">Poprzedni rok · wygenerowano ' . escape($previous['generated_at']) . '</small>' : '';
+    $comparisonHtml = isset($previous) ? '<p class="comparison-detail">' . escape(comparisonText($value, $previous['value'])) . '</p>' : '';
     return '<section class="numeric"><h2>' . $title . '</h2><p class="numeric-value fragment custom">' . $value . '</p><p class="numeric-unit">' . escape($definition['display']['unit']) . '</p>' . $comparisonHtml . '<small class="numeric-source">' . $reference . ' · ' . escape($date) . '</small></section>';
 }
 
@@ -356,10 +356,9 @@ function rankingSlide(string $dir, string $id, array $definition): string {
                 $bars .= '<li><span class="person">' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b>' . $row['value'] . $comparison . '</b></li>';
             }
             $compared = $mode !== 'plain';
-            $previousDate = $compared ? ' · poprzedni rok: ' . escape($previous['generated_at']) : '';
             $legend = $mode === 'inline' ? ' · w nawiasie poprzedni rok' : '';
             $heading = $title . ($mode === 'movement' ? ' · porównanie do ' . escape(substr($previous['source']['from'], 0, 4)) : '') . $range;
-            $slides .= '<section class="ranking' . ($compared ? ' ranking-comparison' : '') . '"><h2>' . $heading . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . $previousDate . $legend . '</small></section>';
+            $slides .= '<section class="ranking' . ($compared ? ' ranking-comparison' : '') . '"><h2>' . $heading . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . $legend . '</small></section>';
         }
     }
     return $slides;

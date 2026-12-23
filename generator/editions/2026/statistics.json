@@ -17,6 +17,7 @@
     }
   },
   "eventy-region": {
+    "comparison": true,
     "source": {
       "kind": "project-gc-area-count",
       "country": "Poland",
