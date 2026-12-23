@@ -248,7 +248,7 @@ function composeSlides(string $dir, array $eventSlides, array $tail, array &$pho
                 $slides[] = '<section class="deck-intro"><p class="chapter-kicker">Krakowskie</p><h1>Geocachingowe<br>podsumowanie roku</h1><p class="deck-year">' . $year . '</p></section>';
                 break;
             case 'credits':
-                $slides[] = '<section class="deck-credits"><p>W prezentacji wykorzystano zdjęcia zamieszczone w listingach opisywanych eventów oraz zdjęcia załączone do logów tych eventów.</p><p>Jeśli wykorzystany materiał narusza prawa autorskie, powinien zostać usunięty z innego powodu lub zawiera błąd, proszę o informację.</p><p>Autorem prezentacji jest <a href="https://www.geocaching.com/account/messagecenter?recipientId=49369c87-1a23-4cd6-a054-3c76cf2399f6">kranfagel</a>.</p></section>';
+                $slides[] = '<section class="deck-credits"><p>W prezentacji wykorzystano zdjęcia zamieszczone w listingach opisywanych eventów, zdjęcia załączone do logów oraz treści logów opublikowanych przez użytkowników.</p><p>Jeśli wykorzystany materiał narusza prawa autorskie, powinien zostać usunięty z innego powodu lub zawiera błąd, proszę o informację.</p><p>Autorem prezentacji jest <a href="https://www.geocaching.com/account/messagecenter?recipientId=49369c87-1a23-4cd6-a054-3c76cf2399f6">kranfagel</a>.</p></section>';
                 break;
             case 'month':
                 $month = $block['month'] ?? null;
