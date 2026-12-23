@@ -77,5 +77,5 @@ function monthlyStatisticsHtml(?array $months, int $month): string {
     ];
     $items = '';
     foreach ($metrics as $label => $value) $items .= '<div><span>' . escape($label) . '</span><strong>' . $value . '</strong></div>';
-    return '<div class="monthly-statistics"><div class="monthly-grid">' . $items . '</div><small>GeoPulse · eventy według daty wydarzenia; kesze według dostępnych logów publikacji i archiwizacji</small></div>';
+    return '<div class="monthly-statistics"><div class="monthly-grid">' . $items . '</div></div>';
 }
