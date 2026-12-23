@@ -84,9 +84,14 @@
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":false,"filters":{"filter_cf_customFilter":"4"}},
     "display": {"title":"Znalezienia — Krowy","unit":"","top":10}
   },
+  "mapa-logow-swiat": {
+    "source": {"kind":"geopulse-world-map","from":"2026-01-01","to":"2026-12-31","excluded_sources":["external_import","krakow"],"log_types":["found","attended"]},
+    "display": {"title":"Mapa Świata","unit":""}
+  },
   "odwiedzone-kraje": {
+    "comparison": true,
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopNumCountries","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
-    "display": {"title":"Odwiedzone kraje","unit":"kraje ze znalezieniem w 2026","top":15}
+    "display": {"title":"Odwiedzone kraje","unit":"kraje ze znalezieniem w 2026","top":15,"comparison_style":"movement-only"}
   },
   "odwiedzone-regiony": {
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopRegionFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
@@ -112,17 +117,9 @@
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFPHIndex","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"hidden","comparable":false},
     "display": {"title":"H-index punktów FP","unit":"kesze ukryte w 2026; aktualne punkty FP","top":10}
   },
-  "top-md": {
-    "source": {"kind":"project-gc-profile-ranking","base_type":"TopMDCachingPoints","country":"Poland","region":"Małopolskie","period_semantics":"current","comparable":false},
-    "display": {"title":"Top MD","unit":"punkty MD, stan bieżący","top":10}
-  },
   "zdjecia-w-logach": {
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopLogImageUploaders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
     "display": {"title":"Liczba zdjęć","unit":"zdjęcia w logach z 2026","top":15}
-  },
-  "punkty-dzien": {
-    "source": {"kind":"project-gc-profile-ranking","base_type":"TopPointsDay","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
-    "display": {"title":"Top D+T / dzień","unit":"suma D+T w najlepszym dniu 2026","top":15}
   },
   "najlepszy-miesiac": {
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopGeocachesMonth","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
@@ -131,6 +128,18 @@
   "procent-krakowa": {
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFoundPercent","country":"Poland","period_semantics":"current","comparable":false,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków"}},
     "display": {"title":"% Krakowa","unit":"znalezione kesze w Krakowie; profile z Polski, stan bieżący","top":20}
+  },
+  "logi-dnf": {
+    "source": {"kind":"geopulse-log-ranking","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","log_type":"dnf"},
+    "display": {"title":"Najwięcej DNF","unit":"logi DNF z 2026 · kesze w Małopolsce · dane GeoPulse","top":10}
+  },
+  "logi-serwis": {
+    "source": {"kind":"geopulse-log-ranking","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","log_type":"om"},
+    "display": {"title":"Najwięcej serwisów właściciela","unit":"logi Owner Maintenance z 2026 · kesze w Małopolsce · dane GeoPulse","top":10}
+  },
+  "logi-potrzebny-serwis": {
+    "source": {"kind":"geopulse-log-ranking","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","log_type":"oar"},
+    "display": {"title":"Najwięcej zgłoszeń do właściciela","unit":"Needs Maintenance / Owner Attention z 2026 · kesze w Małopolsce · dane GeoPulse","top":10}
   },
   "kesze-znalezienia": {
     "source": {"kind":"project-gc-geocache-ranking","base_type":"TopLoggedGeocaches","country":"Poland","region":"Małopolskie","log_from":"2026-01-01","log_to":"2026-12-31","period_semantics":"log","comparable":true},
@@ -142,7 +151,32 @@
   },
   "kesze-wilson-2026": {
     "source": {"kind":"project-gc-geocache-ranking","base_type":"TopFavWilson","country":"Poland","region":"Małopolskie","hidden_from":"2026-01-01","hidden_to":"2026-12-31","period_semantics":"current-hidden-cohort","comparable":false},
-    "display": {"title":"Top kesze 2026 (Wilson)","unit":"kesze ukryte w 2026 w Małopolsce · aktualny wynik Wilsona i FP","top":10,"per_slide":5,"style":"list"}
+    "display": {"title":"Top kesze 2026 (Wilson)","unit":"kesze ukryte w 2026 w Małopolsce · aktualny wynik Wilsona i FP","top":10,"per_slide":10,"style":"list","reverse_reveal":true}
+  },
+  "cito-region": {
+    "comparison": true,
+    "source": {"kind":"project-gc-area-count","country":"Poland","region":"Małopolskie","types":["Cache In Trash Out Event"],"from":"2026-01-01","to":"2026-12-31"},
+    "display": {"title":"CITO w Małopolsce","unit":"wydarzeń CITO"}
+  },
+  "cito-krakow": {
+    "comparison": true,
+    "source": {"kind":"project-gc-area-count","country":"Poland","region":"Małopolskie","county":"Kraków","types":["Cache In Trash Out Event"],"from":"2026-01-01","to":"2026-12-31"},
+    "display": {"title":"CITO w Krakowie","unit":"wydarzeń CITO"}
+  },
+  "whatsapp-czlonkowie": {
+    "comparison": true,
+    "source": {"kind":"manual","value":85,"previous_value":72,"reference":"WhatsApp · wartość 2026 przykładowa","as_of":"do uzupełnienia"},
+    "display": {"title":"Grupa WhatsApp","unit":"liczba członków"}
+  },
+  "whatsapp-wiadomosci": {
+    "comparison": true,
+    "source": {"kind":"manual","value":10000,"previous_value":8733,"reference":"Ploteczki · wartość 2026 przykładowa","as_of":"do uzupełnienia"},
+    "display": {"title":"Wiadomości na Ploteczkach","unit":"liczba wiadomości"}
+  },
+  "liczba-wspomnien": {
+    "comparison": true,
+    "source": {"kind":"local-memories","previous_value":68,"reference":"snapshot wspomnień · dane 2026 do weryfikacji","as_of":"stan zapisanego importu"},
+    "display": {"title":"Liczba wspomnień","unit":"zapisane wspomnienia"}
   },
   "eventy-region": {
     "comparison": true,

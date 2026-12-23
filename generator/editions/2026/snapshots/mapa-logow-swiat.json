@@ -1,0 +1,342 @@
+{
+    "source": {
+        "kind": "geopulse-world-map",
+        "from": "2026-01-01",
+        "to": "2026-12-31",
+        "excluded_sources": [
+            "external_import",
+            "krakow"
+        ],
+        "log_types": [
+            "found",
+            "attended"
+        ]
+    },
+    "fetched_at": "2026-12-23T21:32:29+00:00",
+    "missing_country_logs": 0,
+    "countries": {
+        "Albania": {
+            "count": 1,
+            "names": [
+                "ketjow17"
+            ]
+        },
+        "Australia": {
+            "count": 3,
+            "names": [
+                "ferdasss",
+                "Fishu",
+                "m2mPL"
+            ]
+        },
+        "Austria": {
+            "count": 19,
+            "names": []
+        },
+        "Belgium": {
+            "count": 5,
+            "names": [
+                "Fishu",
+                "m2mPL",
+                "Milk_Bandit",
+                "POKEMISTRZ",
+                "Radek06"
+            ]
+        },
+        "Bulgaria": {
+            "count": 7,
+            "names": []
+        },
+        "China": {
+            "count": 1,
+            "names": [
+                "Rysiu21"
+            ]
+        },
+        "Croatia": {
+            "count": 5,
+            "names": [
+                "kranfagel",
+                "leneia",
+                "nemrodek",
+                "ptaki_polski_13",
+                "Radek06"
+            ]
+        },
+        "Cyprus": {
+            "count": 4,
+            "names": [
+                "kretes",
+                "Milk_Bandit",
+                "Sandra_Piotr_BUKOWNO",
+                "silentium"
+            ]
+        },
+        "Czechia": {
+            "count": 30,
+            "names": []
+        },
+        "Denmark": {
+            "count": 1,
+            "names": [
+                "EbebPL"
+            ]
+        },
+        "Egypt": {
+            "count": 1,
+            "names": [
+                "Iluminatornia"
+            ]
+        },
+        "Estonia": {
+            "count": 7,
+            "names": []
+        },
+        "Finland": {
+            "count": 6,
+            "names": []
+        },
+        "France": {
+            "count": 9,
+            "names": []
+        },
+        "Germany": {
+            "count": 20,
+            "names": []
+        },
+        "Gibraltar": {
+            "count": 2,
+            "names": [
+                "Fishu",
+                "m2mPL"
+            ]
+        },
+        "Greece": {
+            "count": 2,
+            "names": [
+                "POKEMISTRZ",
+                "ptaki_polski_13"
+            ]
+        },
+        "Hungary": {
+            "count": 11,
+            "names": []
+        },
+        "Iceland": {
+            "count": 2,
+            "names": [
+                "daksya",
+                "PL_MASA"
+            ]
+        },
+        "Ireland": {
+            "count": 2,
+            "names": [
+                "Krecik40",
+                "Perla09"
+            ]
+        },
+        "Italy": {
+            "count": 22,
+            "names": []
+        },
+        "Kenya": {
+            "count": 2,
+            "names": [
+                "Fishu",
+                "m2mPL"
+            ]
+        },
+        "Latvia": {
+            "count": 3,
+            "names": [
+                "ajmdebest",
+                "Emson_",
+                "kretes"
+            ]
+        },
+        "Liechtenstein": {
+            "count": 9,
+            "names": []
+        },
+        "Lithuania": {
+            "count": 3,
+            "names": [
+                "Emson_",
+                "kranfagel",
+                "soratte"
+            ]
+        },
+        "Luxembourg": {
+            "count": 1,
+            "names": [
+                "Milk_Bandit"
+            ]
+        },
+        "Malaysia": {
+            "count": 2,
+            "names": [
+                "Fishu",
+                "m2mPL"
+            ]
+        },
+        "Malta": {
+            "count": 6,
+            "names": []
+        },
+        "Mexico": {
+            "count": 1,
+            "names": [
+                "soratte"
+            ]
+        },
+        "Monaco": {
+            "count": 1,
+            "names": [
+                "silentium"
+            ]
+        },
+        "Montenegro": {
+            "count": 2,
+            "names": [
+                "ajmdebest",
+                "ketjow17"
+            ]
+        },
+        "Morocco": {
+            "count": 2,
+            "names": [
+                "Fishu",
+                "m2mPL"
+            ]
+        },
+        "Namibia": {
+            "count": 1,
+            "names": [
+                "daksya"
+            ]
+        },
+        "Netherlands": {
+            "count": 4,
+            "names": [
+                "daksya",
+                "Fishu",
+                "m2mPL",
+                "Radek06"
+            ]
+        },
+        "New Zealand": {
+            "count": 4,
+            "names": [
+                "Fishu",
+                "Kosoff",
+                "m2mPL",
+                "Rysiu21"
+            ]
+        },
+        "North Macedonia": {
+            "count": 2,
+            "names": [
+                "ajmdebest",
+                "ketjow17"
+            ]
+        },
+        "Norway": {
+            "count": 6,
+            "names": []
+        },
+        "Poland": {
+            "count": 60,
+            "names": []
+        },
+        "Romania": {
+            "count": 5,
+            "names": [
+                "daksya",
+                "kranfagel",
+                "Krecik40",
+                "marcin3243",
+                "Perla09"
+            ]
+        },
+        "San Marino": {
+            "count": 3,
+            "names": [
+                "EkaSyr_Mantis",
+                "kranfagel",
+                "marcin3243"
+            ]
+        },
+        "Serbia": {
+            "count": 2,
+            "names": [
+                "ajmdebest",
+                "ketjow17"
+            ]
+        },
+        "Singapore": {
+            "count": 2,
+            "names": [
+                "Fishu",
+                "m2mPL"
+            ]
+        },
+        "Slovakia": {
+            "count": 24,
+            "names": []
+        },
+        "Slovenia": {
+            "count": 8,
+            "names": []
+        },
+        "Spain": {
+            "count": 8,
+            "names": []
+        },
+        "Sweden": {
+            "count": 3,
+            "names": [
+                "ketjow17",
+                "Krecik40",
+                "Perla09"
+            ]
+        },
+        "Switzerland": {
+            "count": 17,
+            "names": []
+        },
+        "Türkiye": {
+            "count": 3,
+            "names": [
+                "chest91",
+                "Fishu",
+                "m2mPL"
+            ]
+        },
+        "Ukraine": {
+            "count": 1,
+            "names": [
+                "ajmdebest"
+            ]
+        },
+        "United Kingdom": {
+            "count": 2,
+            "names": [
+                "ajmdebest",
+                "kranfagel"
+            ]
+        },
+        "United States": {
+            "count": 1,
+            "names": [
+                "ferdasss"
+            ]
+        },
+        "Vatican City State": {
+            "count": 1,
+            "names": [
+                "Sandra_Piotr_BUKOWNO"
+            ]
+        }
+    }
+}

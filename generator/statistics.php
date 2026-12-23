@@ -25,8 +25,9 @@ function statisticsDefinitions(string $dir): array {
         text($display['unit'] ?? null, "$id.display.unit", false);
         $comparison = $definition['comparison'] ?? false;
         if (!is_bool($comparison)) fail("Pole $id.comparison musi być wartością logiczną");
-        if ($kind === 'manual') {
-            if (!is_int($source['value'] ?? null) || $source['value'] < 0) fail("Niepoprawna wartość $id");
+        if ($kind === 'manual' || $kind === 'local-memories') {
+            if ($kind === 'manual' && (!is_int($source['value'] ?? null) || $source['value'] < 0)) fail("Niepoprawna wartość $id");
+            if ($comparison && (!is_int($source['previous_value'] ?? null) || $source['previous_value'] < 0)) fail("Niepoprawna poprzednia wartość $id");
             text($source['reference'] ?? null, "$id.source.reference");
             text($source['as_of'] ?? null, "$id.source.as_of");
             continue;
@@ -41,7 +42,15 @@ function statisticsDefinitions(string $dir): array {
             validateGeocacheRankingDefinition($source, $display, $id);
             continue;
         }
-        if (!in_array($kind, ['project-gc-top-finders', 'project-gc-profile-ranking', 'project-gc-area-count'], true)) fail("Nieznany rodzaj statystyki $id");
+        if ($kind === 'geopulse-world-map') {
+            foreach (['from', 'to'] as $key) {
+                $date = DateTimeImmutable::createFromFormat('!Y-m-d', text($source[$key] ?? null, "$id.source.$key"));
+                if (!$date || $date->format('Y-m-d') !== $source[$key]) fail("Niepoprawna data $id.source.$key");
+            }
+            if ($source['from'] > $source['to'] || $comparison || ($source['excluded_sources'] ?? null) !== ['external_import', 'krakow'] || ($source['log_types'] ?? null) !== ['found', 'attended']) fail("Niepoprawny zakres mapy $id");
+            continue;
+        }
+        if (!in_array($kind, ['project-gc-top-finders', 'project-gc-profile-ranking', 'project-gc-area-count', 'geopulse-log-ranking'], true)) fail("Nieznany rodzaj statystyki $id");
         text($source['country'] ?? null, "$id.source.country");
         if (isset($source['region'])) text($source['region'], "$id.source.region");
         $current = $kind === 'project-gc-profile-ranking' && ($source['period_semantics'] ?? null) === 'current';
@@ -60,6 +69,7 @@ function statisticsDefinitions(string $dir): array {
             if (array_key_exists('county', $source)) text($source['county'], "$id.source.county");
             continue;
         }
+        if ($kind === 'geopulse-log-ranking' && !in_array($source['log_type'] ?? null, ['dnf', 'om', 'oar'], true)) fail("Nieznany rodzaj logu $id");
         if ($kind === 'project-gc-profile-ranking') {
             if (!array_key_exists($source['base_type'] ?? '', rankingPeriods())) fail("Nieznana rodzina rankingu $id");
             $period = rankingPeriods()[$source['base_type']];
@@ -82,7 +92,7 @@ function statisticsDefinitions(string $dir): array {
         if (!is_int($display['top'] ?? null) || $display['top'] < 1 || $display['top'] > 300) fail("Top statystyki $id musi wynosić od 1 do 300");
         $perSlide = $display['per_slide'] ?? 20;
         if (!is_int($perSlide) || $perSlide < 1 || $perSlide > 30) fail("Liczba pozycji na slajdzie $id musi wynosić od 1 do 30");
-        if (!in_array($display['comparison_style'] ?? 'inline', ['inline', 'movement'], true)) fail("Nieznany sposób porównania rankingu $id");
+        if (!in_array($display['comparison_style'] ?? 'inline', ['inline', 'movement', 'movement-only'], true)) fail("Nieznany sposób porównania rankingu $id");
     }
     return $definitions;
 }
@@ -135,6 +145,37 @@ function importPloteczki(array $source): array {
         $value += $row['cnt'];
     }
     return ['source' => $source, 'value' => $value, 'fetched_at' => gmdate('c')];
+}
+
+function fetchGeoPulseLogRanking(array $source, string $config): array {
+    $pdo = db($config);
+    try {
+        $query = $pdo->prepare("SELECT u.id, u.username, COUNT(*) AS cnt
+            FROM geopulse_log l
+            JOIN geopulse_cache c ON c.gccode = l.gccode
+            JOIN geopulse_user u ON u.id = l.user_id
+            WHERE c.country = ? AND c.region = ? AND l.log_date >= ? AND l.log_date <= ?
+              AND l.log_type = ? AND u.blacklist = 0
+            GROUP BY u.id, u.username
+            ORDER BY cnt DESC, u.username ASC, u.id ASC");
+        $query->execute([$source['country'], $source['region'], $source['from'], $source['to'], $source['log_type']]);
+        $rows = [];
+        $total = 0;
+        while ($row = $query->fetch(PDO::FETCH_ASSOC)) {
+            $id = (int)$row['id'];
+            $count = (int)$row['cnt'];
+            if ($id < 1 || !is_string($row['username']) || trim($row['username']) === '' || $count < 1) fail('Niepoprawny wiersz rankingu logów GeoPulse');
+            if ($total < 300) $rows[] = ['id' => $id, 'name' => $row['username'], 'value' => $count];
+            $total++;
+        }
+        $pdo->rollBack();
+    } catch (Throwable $e) {
+        if ($pdo->inTransaction()) $pdo->rollBack();
+        fail('Nie udało się odczytać rankingu logów GeoPulse; sprawdź dostęp i schemat bazy');
+    }
+    if (!$rows) fail('Ranking logów jest pusty; nie zastąpiono poprzednich danych');
+    $timestamp = gmdate('c');
+    return ['source' => $source, 'generated_at' => $timestamp, 'fetched_at' => $timestamp, 'total' => $total, 'partial' => count($rows) < $total, 'rows' => $rows];
 }
 
 function pgcRequest(string $url, string $session, ?array $payload = null): array {
@@ -224,7 +265,9 @@ function previousYearSource(array $source): array {
 function validateComparison(array $definition, string $id, string $year): void {
     if (!($definition['comparison'] ?? false)) return;
     $source = $definition['source'];
-    if (!in_array($source['kind'], ['project-gc-top-finders', 'project-gc-area-count'], true)) fail("Porównanie $id nie obsługuje historycznych danych tego źródła");
+    if (in_array($source['kind'], ['manual', 'local-memories'], true)) return;
+    $countries = $source['kind'] === 'project-gc-profile-ranking' && ($source['base_type'] ?? null) === 'TopNumCountries' && ($source['comparable'] ?? false) === true;
+    if (!$countries && !in_array($source['kind'], ['project-gc-top-finders', 'project-gc-area-count'], true)) fail("Porównanie $id nie obsługuje historycznych danych tego źródła");
     if (!preg_match('/^[0-9]{4}$/D', $year) || (int)$year < 2 || ($source['from'] ?? null) !== "$year-01-01" || ($source['to'] ?? null) !== "$year-12-31") fail("Porównanie $id wymaga pełnego okresu roku edycji");
 }
 
@@ -275,12 +318,16 @@ function refreshStatistics(string $year, array $ids, string $config): void {
             validateComparison($definitions[$id], $id, $year);
             $source = $definitions[$id]['source'];
             $kind = $source['kind'];
-            if ($kind === 'manual') {
-                echo "$id: wartość ręczna pozostaje w konfiguracji\n";
+            if (in_array($kind, ['manual', 'local-memories'], true)) {
+                echo "$id: wartość dostępna lokalnie, bez odświeżania statystyki\n";
                 continue;
             }
             if ($kind === 'local-ploteczki') {
                 $snapshot = importPloteczki($source);
+            } elseif ($kind === 'geopulse-world-map') {
+                $snapshot = fetchWorldMap($source, $config);
+            } elseif ($kind === 'geopulse-log-ranking') {
+                $snapshot = fetchGeoPulseLogRanking($source, $config);
             } else {
                 $pdo = db($config);
                 try {
@@ -308,7 +355,7 @@ function refreshStatistics(string $year, array $ids, string $config): void {
                 $json = json_encode($snapshot, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";
                 if (file_put_contents($tmp, $json) !== strlen($json) || !rename($tmp, $path)) fail('Nie można zapisać snapshotu');
             } finally { if (is_file($tmp)) unlink($tmp); }
-            echo "$id: zaktualizowano " . (isset($snapshot['rows']) ? count($snapshot['rows']) . " z {$snapshot['total']} pozycji" : 'wartość ' . $snapshot['value']) . "\n";
+            echo "$id: zaktualizowano " . (isset($snapshot['countries']) ? count($snapshot['countries']) . ' krajów i obszarów' : (isset($snapshot['rows']) ? count($snapshot['rows']) . " z {$snapshot['total']} pozycji" : 'wartość ' . $snapshot['value'])) . "\n";
         } catch (Throwable $e) {
             $failed = true;
             $retained = 'dane niedostępne';
@@ -333,11 +380,17 @@ function refreshStatistics(string $year, array $ids, string $config): void {
 function statisticSlide(string $dir, string $id, array $definition): string {
     validateComparison($definition, $id, basename($dir));
     $source = $definition['source'];
+    if ($source['kind'] === 'geopulse-world-map') return worldMapSlide($dir, $id, $definition);
     if ($source['kind'] === 'project-gc-geocache-ranking') return geocacheRankingSlide($dir, $id, $definition);
-    if (in_array($source['kind'], ['project-gc-top-finders', 'project-gc-profile-ranking'], true)) return rankingSlide($dir, $id, $definition);
+    if (in_array($source['kind'], ['project-gc-top-finders', 'project-gc-profile-ranking', 'geopulse-log-ranking'], true)) return rankingSlide($dir, $id, $definition);
     $title = escape($definition['display']['title']);
-    if ($source['kind'] === 'manual') {
-        $value = $source['value'];
+    if (in_array($source['kind'], ['manual', 'local-memories'], true)) {
+        if ($source['kind'] === 'local-memories' && !is_file("$dir/snapshots/memories.json")) {
+            fwrite(STDERR, "$id: brak snapshotu wspomnień\n");
+            return "<section><h2>$title</h2><p>Dane niedostępne</p></section>";
+        }
+        $value = $source['kind'] === 'manual' ? $source['value'] : count(memorySnapshot($dir));
+        if ($definition['comparison'] ?? false) $previous = ['value' => $source['previous_value']];
         $reference = $source['reference'];
         $date = $source['as_of'];
     } else {
@@ -388,22 +441,29 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     $rows = $snapshot['rows'] ?? null;
     if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) fail("Niepoprawny snapshot $id");
     foreach ($rows as $row) if (!is_array($row) || !is_int($row['id'] ?? null) || !is_string($row['name'] ?? null) || !(is_int($row['value'] ?? null) || is_float($row['value'] ?? null)) || !is_finite((float)$row['value']) || $row['value'] < 0) fail("Niepoprawny wiersz snapshotu $id");
-    $url = text($snapshot['url'] ?? null, "$id.url");
+    $isGeoPulse = $definition['source']['kind'] === 'geopulse-log-ranking';
     $base = $definition['source']['base_type'] ?? 'TopFinders';
-    if (!str_starts_with($url, 'https://project-gc.com/Statistics/' . $base . '?')) fail("Niepoprawne źródło snapshotu $id");
+    if ($isGeoPulse) {
+        $reference = 'GeoPulse · dostępne logi';
+    } else {
+        $url = text($snapshot['url'] ?? null, "$id.url");
+        if (!str_starts_with($url, 'https://project-gc.com/Statistics/' . $base . '?')) fail("Niepoprawne źródło snapshotu $id");
+        $reference = '<a href="' . escape($url) . '">Project-GC</a>';
+    }
     $date = text($snapshot['generated_at'] ?? null, "$id.generated_at");
     $selected = array_slice($rows, 0, $definition['display']['top']);
     $currentPositions = rankingPositions($rows);
     if (count($selected) < min($definition['display']['top'], $snapshot['total'])) fwrite(STDERR, "$id: snapshot zawiera za mało pozycji dla wybranego Top; odśwież statystykę\n");
     $max = max(1, max(array_column($selected, 'value')));
     $perSlide = $definition['display']['per_slide'] ?? 20;
-    $movement = $previous !== null && ($definition['display']['comparison_style'] ?? 'inline') === 'movement';
+    $comparisonStyle = $definition['display']['comparison_style'] ?? 'inline';
+    $movement = $previous !== null && in_array($comparisonStyle, ['movement', 'movement-only'], true);
     if ($previous !== null && !$movement) $perSlide = min($perSlide, 15);
     $slides = '';
     foreach (array_chunk($selected, $perSlide) as $page => $chunk) {
         $range = count($selected) > $perSlide ? ' · ' . ($page * $perSlide + 1) . '–' . ($page * $perSlide + count($chunk)) : '';
         $unit = $definition['display']['unit'] !== '' ? '<p>' . escape($definition['display']['unit']) . '</p>' : '';
-        $modes = $movement ? ($page === 0 ? ['plain', 'movement'] : ['movement']) : [$previous !== null ? 'inline' : 'plain'];
+        $modes = $movement ? ($page === 0 && $comparisonStyle === 'movement' ? ['plain', 'movement'] : ['movement']) : [$previous !== null ? 'inline' : 'plain'];
         foreach ($modes as $mode) {
             $bars = '';
             foreach ($chunk as $index => $row) {
@@ -427,12 +487,13 @@ function rankingSlide(string $dir, string $id, array $definition): string {
                 $person = ($definition['display']['reveal_labels'] ?? false) ? ' class="person fragment" data-fragment-index="' . $index . '"' : ' class="person"';
                 $label = $row['name'] . (isset($row['achievement_date']) ? ' (' . text($row['achievement_date'], "$id.achievement_date") . ')' : '');
                 $value = str_replace('.', ',', (string)$row['value']) . ($base === 'TopFoundPercent' ? '%' : '');
-                $bars .= '<li><span' . $person . '>' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($label) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b' . $reveal . '>' . $value . $comparison . '</b></li>';
+                $avatar = $isGeoPulse ? memoryAvatarHtml($dir, $row['name']) : avatarHtml($dir, $row['id']);
+                $bars .= '<li><span' . $person . '>' . $avatar . '<span class="person-name">' . escape($label) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b' . $reveal . '>' . $value . $comparison . '</b></li>';
             }
             $compared = $mode !== 'plain';
             $legend = $mode === 'inline' ? ' · w nawiasie poprzedni rok' : '';
             $heading = $title . ($mode === 'movement' ? ' · porównanie do ' . escape(substr($previous['source']['from'], 0, 4)) : '') . $range;
-            $slides .= '<section class="ranking' . ($compared ? ' ranking-comparison' : '') . '"><h2>' . $heading . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . $legend . '</small></section>';
+            $slides .= '<section class="ranking' . ($compared ? ' ranking-comparison' : '') . '"><h2>' . $heading . '</h2>' . $unit . '<ol>' . $bars . '</ol><small>' . $reference . ' · wygenerowano ' . escape($date) . $legend . '</small></section>';
         }
     }
     return $slides;
@@ -460,6 +521,8 @@ function validateGeocacheRankingDefinition(array $source, array $display, string
     if (!in_array($display['style'] ?? null, ['bar', 'list'], true)) fail("Niepoprawny styl rankingu $id");
     $perSlide = $display['per_slide'] ?? 6;
     if (!is_int($perSlide) || $perSlide < 1 || $perSlide > 10) fail("Niepoprawna liczba keszy na slajdzie $id");
+    if (isset($display['reverse']) && !is_bool($display['reverse'])) fail("Niepoprawna kolejność rankingu $id");
+    if (isset($display['reverse_reveal']) && (!is_bool($display['reverse_reveal']) || $display['style'] !== 'list')) fail("Niepoprawna kolejność odsłaniania rankingu $id");
 }
 
 function fetchGeocacheRanking(array $source, string $session): array {
@@ -544,20 +607,24 @@ function geocacheRankingSlide(string $dir, string $id, array $definition): strin
     $selected = array_slice($rows, 0, $definition['display']['top']);
     if (count($selected) < min($definition['display']['top'], $snapshot['total'])) fwrite(STDERR, "$id: snapshot zawiera za mało pozycji dla wybranego Top; odśwież statystykę\n");
     $max = max(1, max(array_column($selected, 'value')));
+    $selected = array_map(fn($row, $index) => ['row' => $row, 'position' => $index + 1], $selected, array_keys($selected));
+    if ($definition['display']['reverse'] ?? false) $selected = array_reverse($selected);
     $perSlide = $definition['display']['per_slide'] ?? 6;
     $slides = '';
     foreach (array_chunk($selected, $perSlide) as $page => $chunk) {
         $items = '';
-        foreach ($chunk as $index => $row) {
+        foreach ($chunk as $index => $entry) {
+            $row = $entry['row'];
             $cacheUrl = 'https://coord.info/' . $row['code'];
             $owner = $row['owner'] !== null ? '<a href="https://www.geocaching.com/p/?u=' . rawurlencode($row['owner']) . '">' . escape($row['owner']) . '</a>' : 'właściciel niedostępny';
             $value = $base === 'TopFavWilson' ? number_format($row['value'], 2, ',', '') . '% · ' . $row['favorite_points'] . ' FP' : (string)$row['value'];
             $bar = $definition['display']['style'] === 'bar' ? '<div class="cache-bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%"></i></div>' : '';
-            $fragment = $definition['display']['style'] === 'list' ? ' class="fragment"' : '';
-            $items .= '<li' . $fragment . '><span class="cache-rank">' . ($page * $perSlide + $index + 1) . '.</span><span class="cache-description"><a href="' . escape($cacheUrl) . '">' . escape($row['code']) . '</a> <span class="cache-name">' . escape($row['name']) . '</span><span class="cache-owner">' . $owner . '</span>' . $bar . '</span><strong>' . $value . '</strong></li>';
+            $fragment = $definition['display']['style'] === 'list' ? ' class="fragment"' . (($definition['display']['reverse_reveal'] ?? false) ? ' data-fragment-index="' . (count($chunk) - 1 - $index) . '"' : '') : '';
+            $items .= '<li' . $fragment . '><span class="cache-rank">' . $entry['position'] . '.</span><span class="cache-description"><a href="' . escape($cacheUrl) . '">' . escape($row['code']) . '</a> <span class="cache-name">' . escape($row['name']) . '</span><span class="cache-owner">' . $owner . '</span>' . $bar . '</span><strong>' . $value . '</strong></li>';
         }
-        $range = count($selected) > $perSlide ? ' · ' . ($page * $perSlide + 1) . '–' . ($page * $perSlide + count($chunk)) : '';
-        $slides .= '<section class="geocache-ranking"><h2>' . $title . $range . '</h2><p>' . escape($definition['display']['unit']) . '</p><ol>' . $items . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . '</small></section>';
+        $range = count($selected) > $perSlide ? ' · ' . $chunk[0]['position'] . '–' . $chunk[count($chunk) - 1]['position'] : '';
+        $dense = count($chunk) > 6 ? ' geocache-ranking-dense' : '';
+        $slides .= '<section class="geocache-ranking' . $dense . '"><h2>' . $title . $range . '</h2><p>' . escape($definition['display']['unit']) . '</p><ol>' . $items . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . '</small></section>';
     }
     return $slides;
 }
