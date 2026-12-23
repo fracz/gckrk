@@ -13,6 +13,8 @@ function statisticsDefinitions(string $dir): array {
         $kind = $source['kind'] ?? null;
         text($display['title'] ?? null, "$id.display.title");
         text($display['unit'] ?? null, "$id.display.unit", false);
+        $comparison = $definition['comparison'] ?? false;
+        if (!is_bool($comparison)) fail("Pole $id.comparison musi być wartością logiczną");
         if ($kind === 'manual') {
             if (!is_int($source['value'] ?? null) || $source['value'] < 0) fail("Niepoprawna wartość $id");
             text($source['reference'] ?? null, "$id.source.reference");
@@ -144,6 +146,45 @@ function fetchRanking(array $definition, string $session): array {
     return ['source' => $source, 'url' => 'https://project-gc.com/Statistics/TopFinders?' . $query, 'generated_at' => gmdate('c', $generated), 'fetched_at' => gmdate('c'), 'total' => $size, 'partial' => count($rows) < $size, 'rows' => $rows];
 }
 
+function previousYearSource(array $source): array {
+    $year = (int)substr($source['from'], 0, 4) - 1;
+    $source['from'] = sprintf('%04d-01-01', $year);
+    $source['to'] = sprintf('%04d-12-31', $year);
+    return $source;
+}
+
+function validateComparison(array $definition, string $id, string $year): void {
+    if (!($definition['comparison'] ?? false)) return;
+    $source = $definition['source'];
+    if (!in_array($source['kind'], ['project-gc-top-finders', 'project-gc-area-count'], true)) fail("Porównanie $id nie obsługuje historycznych danych tego źródła");
+    if (!preg_match('/^[0-9]{4}$/D', $year) || (int)$year < 2 || ($source['from'] ?? null) !== "$year-01-01" || ($source['to'] ?? null) !== "$year-12-31") fail("Porównanie $id wymaga pełnego okresu roku edycji");
+}
+
+function validComparisonSide(array $snapshot, array $source): bool {
+    if (($snapshot['source'] ?? null) !== $source || !is_string($snapshot['generated_at'] ?? null) || !is_string($snapshot['fetched_at'] ?? null)) return false;
+    if ($source['kind'] === 'project-gc-area-count') return is_int($snapshot['value'] ?? null) && $snapshot['value'] >= 0;
+    $rows = $snapshot['rows'] ?? null;
+    if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) return false;
+    $ids = [];
+    foreach ($rows as $row) {
+        if (!is_array($row) || !is_int($row['id'] ?? null) || $row['id'] < 1 || isset($ids[$row['id']]) || !is_string($row['name'] ?? null) || $row['name'] === '' || !is_int($row['value'] ?? null) || $row['value'] < 0) return false;
+        $ids[$row['id']] = true;
+    }
+    return true;
+}
+
+function comparisonPrevious(array $snapshot, array $definition): ?array {
+    if (!($definition['comparison'] ?? false)) return null;
+    $previous = $snapshot['comparison']['previous'] ?? null;
+    return is_array($previous) && validComparisonSide($snapshot, $definition['source']) && validComparisonSide($previous, previousYearSource($definition['source'])) ? $previous : null;
+}
+
+function comparisonText(int $current, ?int $previous): string {
+    if ($previous === null) return 'Poprzedni rok: dane niedostępne';
+    $change = $current - $previous;
+    return 'Poprzedni rok: ' . $previous . ' · zmiana: ' . ($change > 0 ? '+' : '') . $change;
+}
+
 function refreshStatistics(string $year, array $ids, string $config): void {
     [$dir] = edition($year);
     $definitions = statisticsDefinitions($dir);
@@ -154,6 +195,7 @@ function refreshStatistics(string $year, array $ids, string $config): void {
     foreach (array_unique($ids) as $id) {
         $path = "$dir/snapshots/$id.json";
         try {
+            validateComparison($definitions[$id], $id, $year);
             $source = $definitions[$id]['source'];
             $kind = $source['kind'];
             if ($kind === 'manual') {
@@ -170,6 +212,13 @@ function refreshStatistics(string $year, array $ids, string $config): void {
                 } catch (Throwable $e) { fail('Nie udało się odczytać sesji Project-GC z bazy'); }
                 if (!is_string($session) || !preg_match('/^[a-zA-Z0-9,-]+$/D', $session)) fail('Brak poprawnej zapisanej sesji Project-GC');
                 $snapshot = $kind === 'project-gc-area-count' ? fetchAreaCount($source, $session) : fetchRanking($definitions[$id], $session);
+                if ($definitions[$id]['comparison'] ?? false) {
+                    $previousDefinition = $definitions[$id];
+                    $previousDefinition['source'] = previousYearSource($source);
+                    if ($kind === 'project-gc-top-finders') $previousDefinition['display']['top'] = 300;
+                    $previous = $kind === 'project-gc-area-count' ? fetchAreaCount($previousDefinition['source'], $session) : fetchRanking($previousDefinition, $session);
+                    $snapshot['comparison'] = ['previous' => $previous];
+                }
             }
             if (!is_dir("$dir/snapshots") && !mkdir("$dir/snapshots", 0775, true) && !is_dir("$dir/snapshots")) fail('Nie można utworzyć katalogu snapshotów');
             $tmp = tempnam("$dir/snapshots", '.ranking-');
@@ -181,13 +230,27 @@ function refreshStatistics(string $year, array $ids, string $config): void {
             echo "$id: zaktualizowano " . (isset($snapshot['rows']) ? count($snapshot['rows']) . " z {$snapshot['total']} pozycji" : 'wartość ' . $snapshot['value']) . "\n";
         } catch (Throwable $e) {
             $failed = true;
-            fwrite(STDERR, "$id: " . (is_file($path) ? 'zachowano poprzednie dane' : 'dane niedostępne') . " — {$e->getMessage()}\n");
+            $retained = 'dane niedostępne';
+            if (is_file($path)) {
+                try {
+                    $old = jsonFile($path);
+                    $date = $old['generated_at'] ?? $old['fetched_at'] ?? null;
+                    if (($definitions[$id]['comparison'] ?? false)) {
+                        $previous = comparisonPrevious($old, $definitions[$id]);
+                        if (($old['source'] ?? null) === $definitions[$id]['source'] && $previous !== null && is_string($date)) $retained = 'zachowano poprzednią parę: ' . $date . ' / ' . $previous['generated_at'];
+                    } else {
+                        $retained = 'zachowano poprzednie dane' . (is_string($date) ? ' z ' . $date : '');
+                    }
+                } catch (Throwable $ignored) {}
+            }
+            fwrite(STDERR, "$id: $retained — {$e->getMessage()}\n");
         }
     }
     if ($failed) fail('Nie wszystkie statystyki zostały odświeżone');
 }
 
 function statisticSlide(string $dir, string $id, array $definition): string {
+    validateComparison($definition, $id, basename($dir));
     $source = $definition['source'];
     if ($source['kind'] === 'project-gc-top-finders') return rankingSlide($dir, $id, $definition);
     $title = escape($definition['display']['title']);
@@ -203,6 +266,11 @@ function statisticSlide(string $dir, string $id, array $definition): string {
         }
         $snapshot = jsonFile($path);
         if (($snapshot['source'] ?? null) !== $source || !is_int($snapshot['value'] ?? null) || $snapshot['value'] < 0) fail("Niepoprawny lub nieaktualny snapshot $id");
+        $previous = comparisonPrevious($snapshot, $definition);
+        if (($definition['comparison'] ?? false) && $previous === null) {
+            fwrite(STDERR, "$id: kompletna para porównania niedostępna; uruchom odświeżanie\n");
+            return "<section><h2>$title</h2><p>Dane niedostępne</p></section>";
+        }
         $value = $snapshot['value'];
         $reference = $source['kind'] === 'local-ploteczki' ? $source['reference'] : 'Project-GC';
         $date = $source['kind'] === 'local-ploteczki' ? $source['as_of'] : text($snapshot['generated_at'] ?? null, "$id.generated_at");
@@ -213,7 +281,8 @@ function statisticSlide(string $dir, string $id, array $definition): string {
         }
     }
     if ($source['kind'] !== 'project-gc-area-count') $reference = escape($reference);
-    return '<section class="numeric"><h2>' . $title . '</h2><p class="numeric-value fragment custom">' . $value . '</p><p class="numeric-unit">' . escape($definition['display']['unit']) . '</p><small class="numeric-source">' . $reference . ' · ' . escape($date) . '</small></section>';
+    $comparisonHtml = isset($previous) ? '<p class="comparison-detail">' . escape(comparisonText($value, $previous['value'])) . '</p><small class="comparison-date">Poprzedni rok · wygenerowano ' . escape($previous['generated_at']) . '</small>' : '';
+    return '<section class="numeric"><h2>' . $title . '</h2><p class="numeric-value fragment custom">' . $value . '</p><p class="numeric-unit">' . escape($definition['display']['unit']) . '</p>' . $comparisonHtml . '<small class="numeric-source">' . $reference . ' · ' . escape($date) . '</small></section>';
 }
 
 function rankingSlide(string $dir, string $id, array $definition): string {
@@ -225,6 +294,13 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     }
     $snapshot = jsonFile($path);
     if (($snapshot['source'] ?? null) !== $definition['source']) fail("Snapshot $id dotyczy innego zakresu; odśwież statystykę");
+    $previous = comparisonPrevious($snapshot, $definition);
+    if (($definition['comparison'] ?? false) && $previous === null) {
+        fwrite(STDERR, "$id: kompletna para porównania niedostępna; uruchom odświeżanie\n");
+        return "<section><h2>$title</h2><p>Dane niedostępne</p></section>";
+    }
+    $previousValues = [];
+    if ($previous !== null) foreach ($previous['rows'] as $row) $previousValues[$row['id']] = $row['value'];
     $rows = $snapshot['rows'] ?? null;
     if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) fail("Niepoprawny snapshot $id");
     foreach ($rows as $row) if (!is_array($row) || !is_int($row['id'] ?? null) || !is_string($row['name'] ?? null) || !is_int($row['value'] ?? null) || $row['value'] < 0) fail("Niepoprawny wiersz snapshotu $id");
@@ -235,13 +311,18 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     if (count($selected) < min($definition['display']['top'], $snapshot['total'])) fwrite(STDERR, "$id: snapshot zawiera za mało pozycji dla wybranego Top; odśwież statystykę\n");
     $max = max(1, max(array_column($selected, 'value')));
     $perSlide = $definition['display']['per_slide'] ?? 20;
+    if ($previous !== null) $perSlide = min($perSlide, 15);
     $slides = '';
     foreach (array_chunk($selected, $perSlide) as $page => $chunk) {
         $bars = '';
-        foreach ($chunk as $index => $row) $bars .= '<li><span class="person">' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b>' . $row['value'] . '</b></li>';
+        foreach ($chunk as $index => $row) {
+            $comparison = $previous !== null ? '<span class="comparison">' . escape(isset($previousValues[$row['id']]) ? ' (' . $previousValues[$row['id']] . ')' : ' (brak danych)') . '</span>' : '';
+            $bars .= '<li><span class="person">' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b>' . $row['value'] . $comparison . '</b></li>';
+        }
         $range = count($selected) > $perSlide ? ' · ' . ($page * $perSlide + 1) . '–' . ($page * $perSlide + count($chunk)) : '';
         $unit = $definition['display']['unit'] !== '' ? '<p>' . escape($definition['display']['unit']) . '</p>' : '';
-        $slides .= '<section class="ranking"><h2>' . $title . $range . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . '</small></section>';
+        $previousDate = $previous !== null ? ' · poprzedni rok: ' . escape($previous['generated_at']) : '';
+        $slides .= '<section class="ranking' . ($previous !== null ? ' ranking-comparison' : '') . '"><h2>' . $title . $range . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . $previousDate . ($previous !== null ? ' · w nawiasie poprzedni rok' : '') . '</small></section>';
     }
     return $slides;
 }

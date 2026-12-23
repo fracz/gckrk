@@ -73,6 +73,12 @@ Pierwsze polecenie odświeża wszystkie definicje, drugie tylko wskazane identyf
 
 W `editions/2026/statistics.json` część `source` definiuje ranking mieszkańców kraju i regionu oraz okres znalezień; `display` określa tytuł, jednostkę, Top (1–300) i liczbę pozycji na slajdzie `per_slide` (1–30, domyślnie 20). Większy ranking jest dzielony na kolejne slajdy. Zmiana wyglądu i ponowny `build` nie łączą się z Project-GC. Zwiększenie Top ponad pobrany zakres wymaga odświeżenia; do tego czasu build ostrzega i pokazuje dostępny fragment. Snapshoty w `editions/2026/snapshots/` są trwałymi danymi do wersjonowania. Zawierają datę wygenerowania, datę pobrania, filtry, liczbę pozycji w źródle i informację o częściowości. Wykres nie sumuje wyników jako wyniku społeczności. Brak snapshotu jest widoczny jako niedostępność.
 
+### Porównanie z poprzednim rokiem
+
+Dodaj `"comparison": true` na poziomie wybranej definicji, obok `source` i `display`, po czym odśwież tę statystykę. Domyślnie porównanie jest wyłączone. Obsługiwane są roczne rankingi TopFinders oraz liczniki GeocachesPerArea z pełnym okresem roku edycji; wartości ręczne i lokalne nie mają automatycznie dostępnej historii. Inne okresy i źródła są jawnie odrzucane. Zmiana opcji wymaga odświeżenia: bez pełnej pary build pokaże niedostępność.
+
+Odświeżenie pobiera oba lata z tymi samymi filtrami, nie korzysta z archiwum 2025 i atomowo zapisuje obie strony w jednym snapshocie edycji. Błąd pozostawia poprzednią parę i nie blokuje innych statystyk. Raport podaje daty zachowanej pary; na slajdzie widoczne są daty wygenerowania obu stron. Ranking dopasowuje profile po identyfikatorze Project-GC; poprzedni rok pobiera do 300 pozycji, a brak dopasowania oznacza brak danych, nie zero. W nawiasie jest wynik poprzedniego roku, a nie poprzednia pozycja; dla czytelności slajd porównania ma maksymalnie 15 wierszy. Licznik pokazuje poprzednią wartość i zmianę liczbową. Build nie pobiera danych.
+
 ### Liczby i import lokalny
 
 `project-gc-area-count` (przykład `eventy-region`) liczy wszystkie obszary odpowiedzi GeocachesPerArea dla kraju, regionu, typów i przedziału **dat ukrycia**. Uwzględnia archiwalne kesze i minione eventy; pobiera wszystkie strony, nie sumuje Top N. Data na slajdzie jest datą wygenerowania danych Project-GC. Po zmianie filtrów wymagane jest ponowne odświeżenie.
