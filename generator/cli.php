@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 const ROOT = __DIR__;
+const EVENT_TYPES = [6, 13, 453, 3653, 1304];
 require_once ROOT . '/gallery.php';
 require_once ROOT . '/statistics.php';
 require_once ROOT . '/avatars.php';
@@ -72,6 +73,51 @@ function db(string $path): PDO {
     }
 }
 
+function refreshEventCatalogue(string $year, string $config): void {
+    edition($year);
+    $pdo = db($config);
+    try {
+        $placeholders = implode(', ', array_fill(0, count(EVENT_TYPES), '?'));
+        $query = $pdo->prepare("SELECT gccode, name, owner, event_start_date, event_end_date, cache_type, country, region, county
+            FROM geopulse_cache
+            WHERE region = ? AND cache_type IN ($placeholders)
+              AND ((event_start_date >= ? AND event_start_date < ?) OR event_start_date IS NULL)
+            ORDER BY event_start_date IS NULL, event_start_date, gccode");
+        $query->execute(['Małopolskie', ...EVENT_TYPES, "$year-01-01", ((int)$year + 1) . '-01-01']);
+        $rows = $query->fetchAll(PDO::FETCH_ASSOC);
+        $pdo->rollBack();
+    } catch (Throwable $e) {
+        fail('Nie udało się odczytać katalogu eventów. Sprawdź uprawnienia i schemat źródła.');
+    }
+    $events = [];
+    $undated = [];
+    foreach ($rows as $row) {
+        $gc = code((string)$row['gccode']);
+        $item = [
+            'code' => $gc, 'name' => $row['name'], 'owner' => $row['owner'],
+            'event_start_date' => $row['event_start_date'], 'event_end_date' => $row['event_end_date'],
+            'cache_type' => (int)$row['cache_type'], 'country' => $row['country'],
+            'region' => $row['region'], 'county' => $row['county'],
+            'source' => "https://www.geocaching.com/geocache/$gc",
+        ];
+        if ($row['event_start_date'] === null) $undated[] = $item;
+        else $events[] = $item;
+    }
+    $data = ['year' => (int)$year, 'region' => 'Małopolskie', 'refreshed_at' => gmdate('c'),
+        'events' => $events, 'undated_year_unknown' => $undated];
+    $json = json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n";
+    $directory = ROOT . "/cache/catalogues/$year";
+    if (!is_dir($directory) && !mkdir($directory, 0775, true) && !is_dir($directory)) fail('Nie można utworzyć katalogu cache');
+    $temp = tempnam($directory, '.catalogue-');
+    if ($temp === false) fail('Nie można utworzyć pliku tymczasowego katalogu');
+    $target = "$directory/events.json";
+    if (file_put_contents($temp, $json) !== strlen($json) || !rename($temp, $target)) {
+        @unlink($temp);
+        fail('Nie można zapisać katalogu; poprzednia wersja została zachowana');
+    }
+    echo "Katalog: $target — " . count($events) . " eventów w $year; " . count($undated) . " bez daty rozpoczęcia (rok nieznany).\n";
+}
+
 function collect(string $year, string $gc, string $config): void {
     [$dir] = edition($year);
     $gc = code($gc);
@@ -82,19 +128,21 @@ function collect(string $year, string $gc, string $config): void {
     }
     $pdo = db($config);
     try {
-        $query = $pdo->prepare('SELECT gccode, name, owner, event_start_date, hidden_date, cache_type FROM geopulse_cache WHERE gccode = ?');
+        $query = $pdo->prepare('SELECT gccode, name, owner, event_start_date, event_end_date, cache_type FROM geopulse_cache WHERE gccode = ?');
         $query->execute([$gc]);
         $row = $query->fetch(PDO::FETCH_ASSOC);
         $pdo->rollBack();
     } catch (Throwable $e) {
         fail('Nie udało się odczytać eventu z bazy. Sprawdź uprawnienia i schemat źródła.');
     }
-    if (!$row || !in_array((int)$row['cache_type'], [6, 13, 453, 3653, 1304], true)) fail("Nie znaleziono eventu $gc w bazie");
-    $date = $row['event_start_date'] ?: $row['hidden_date'];
+    if (!$row || !in_array((int)$row['cache_type'], EVENT_TYPES, true)) fail("Nie znaleziono eventu $gc w bazie");
+    if (!is_string($row['name']) || trim($row['name']) === '') fail("Event $gc nie ma nazwy w źródle; uzupełnij dane źródłowe przed importem");
+    $date = $row['event_start_date'];
     $data = [
         'code' => $gc, 'title' => $row['name'], 'date' => $date ? substr($date, 0, 10) : '',
         'organizers' => $row['owner'] ? [$row['owner']] : [], 'description' => '',
         'points' => [], 'photo' => '', 'source' => "https://www.geocaching.com/geocache/$gc",
+        'source_end_date' => $row['event_end_date'],
     ];
     if (!is_dir("$dir/events") && !mkdir("$dir/events", 0775, true)) fail('Nie można utworzyć katalogu eventów');
     $handle = @fopen($target, 'x');
@@ -105,6 +153,7 @@ function collect(string $year, string $gc, string $config): void {
         fail("Nie udało się zapisać $target");
     }
     echo "Zapisano $target. Uzupełnij treść i dodaj kod do edition.json; zdjęcie jest opcjonalne.\n";
+    if (!$date) echo "Brak daty rozpoczęcia w źródle; przed budowaniem wpisz sprawdzoną datę w JSON.\n";
 }
 
 function escape(string $value): string {
@@ -181,12 +230,13 @@ function build(string $year): void {
 }
 
 function usage(): never {
-    fail("Użycie:\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php refresh-memories ROK [NICK ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-statistics ROK [ID ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php refresh-memory-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
+    fail("Użycie:\n  php generator/cli.php refresh-event-catalogue ROK [/ścieżka/config.php]\n  php generator/cli.php collect ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php gallery ROK KOD_GC [/ścieżka/config.php]\n  php generator/cli.php refresh-memories ROK [NICK ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-statistics ROK [ID ...] [--config=/ścieżka/config.php]\n  php generator/cli.php refresh-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php refresh-memory-avatars ROK [/ścieżka/config.php]\n  php generator/cli.php build ROK\n  php generator/cli.php preview ROK [PORT]");
 }
 
 try {
     $command = $argv[1] ?? '';
-    if ($command === 'collect' && ($argc === 4 || $argc === 5)) collect($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    if ($command === 'refresh-event-catalogue' && ($argc === 3 || $argc === 4)) refreshEventCatalogue($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
+    elseif ($command === 'collect' && ($argc === 4 || $argc === 5)) collect($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'gallery' && ($argc === 4 || $argc === 5)) collectGallery($argv[2], $argv[3], $argv[4] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'refresh-avatars' && ($argc === 3 || $argc === 4)) refreshAvatars($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php');
     elseif ($command === 'refresh-memory-avatars' && ($argc === 3 || $argc === 4)) refreshAvatars($argv[2], $argv[3] ?? dirname(ROOT, 2) . '/geopulse/config.php', true);

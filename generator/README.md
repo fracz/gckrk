@@ -2,6 +2,14 @@
 
 Niezależna aplikacja CLI wymaga PHP 8.1+ z rozszerzeniami PDO MySQL, fileinfo, mbstring, GD, EXIF, cURL i DOM. Zawiera lokalną wersję Reveal.js 6.0.2 (licencja w `vendor/reveal-6.0.2/LICENSE`). Nie uruchamia GeoPulse.
 
+## Katalog i wybór wydarzeń
+
+```sh
+php generator/cli.php refresh-event-catalogue 2026
+```
+
+Wynik w `generator/cache/catalogues/2026/events.json` służy wyłącznie do wyboru: `events` zawiera wpisy z datą rozpoczęcia w wybranym roku, a `undated_year_unknown` wpisy z Małopolski bez daty rozpoczęcia, których roku nie można ustalić. Źródłem jest lokalna baza GeoPulse (`region = Małopolskie`, typy 6, 13, 453, 3653 i 1304); jej zawartość nie gwarantuje pełnego pokrycia platformy. Dostępne są kod, nazwa, właściciel, daty, typ, lokalizacja i odnośnik. Odświeżenie nie pobiera galerii ani nie zmienia konfiguracji eventów i prezentacji. Błąd zachowuje poprzedni katalog. Opcjonalny argument po roku wskazuje plik konfiguracji bazy.
+
 ## Jedno wydarzenie
 
 Polecenia poniżej uruchamiaj z katalogu repozytorium:
@@ -14,7 +22,7 @@ Polecenia poniżej uruchamiaj z katalogu repozytorium:
 
    Domyślnie używany jest `config.php` z katalogu `geopulse` sąsiadującego z repozytorium. Można wskazać inny plik jako ostatni argument: `php generator/cli.php collect 2026 GCXXXX /ścieżka/do/config.php`. Plik PHP musi zwracać tablicę z kluczami `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, tak jak konfiguracja GeoPulse. Traktuj go jako zaufany kod i przechowuj poza repozytorium; użyj konta z uprawnieniami tylko do odczytu. Odczyt odbywa się w transakcji tylko do odczytu. Ponowne wywołanie nie nadpisze istniejącego JSON ani nie odświeży go z bazy.
 
-2. W `generator/editions/2026/events/GCXXXX.json` edytuj `title`, `date` (YYYY-MM-DD), `organizers`, `description` i tablicę `points`. Zdjęcie jest opcjonalne: pozostaw `photo` puste albo skopiuj własne zdjęcie do `generator/editions/2026/media/` i wpisz w `photo` np. `media/moje.jpg`. Data pochodzi z daty rozpoczęcia eventu, a jeżeli jest niedostępna, z `hidden_date`; przed publikacją należy ją sprawdzić. Zdjęcia JPEG, PNG, WebP i GIF są kopiowane bez zmian, więc przed udostępnieniem sprawdź ich prawa oraz metadane.
+2. W `generator/editions/2026/events/GCXXXX.json` edytuj `title`, `date` (YYYY-MM-DD), `organizers`, `description` i tablicę `points`. Zdjęcie jest opcjonalne: pozostaw `photo` puste albo skopiuj własne zdjęcie do `generator/editions/2026/media/` i wpisz w `photo` np. `media/moje.jpg`. Data pochodzi z daty rozpoczęcia eventu; jeśli jej brak, wpisz sprawdzoną datę ręcznie przed budowaniem. Dostępna data końcowa jest zapisana w `source_end_date` informacyjnie, niezależnie od daty wyświetlanej. `collect` przyjmuje również kod spoza katalogu lub regionu, o ile event znajduje się w dostępnej bazie. Zdjęcia JPEG, PNG, WebP i GIF są kopiowane bez zmian, więc przed udostępnieniem sprawdź ich prawa oraz metadane.
 3. Dodaj kod do tablicy `events` w `generator/editions/2026/edition.json`. Kolejność tablicy określa kolejność slajdów. Zapisany plik eventu sam w sobie nie dodaje slajdu.
 4. Zbuduj i otwórz prezentację:
 
