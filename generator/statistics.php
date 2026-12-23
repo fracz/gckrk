@@ -42,6 +42,7 @@ function statisticsDefinitions(string $dir): array {
         if (!is_int($display['top'] ?? null) || $display['top'] < 1 || $display['top'] > 300) fail("Top statystyki $id musi wynosić od 1 do 300");
         $perSlide = $display['per_slide'] ?? 20;
         if (!is_int($perSlide) || $perSlide < 1 || $perSlide > 30) fail("Liczba pozycji na slajdzie $id musi wynosić od 1 do 30");
+        if (!in_array($display['comparison_style'] ?? 'inline', ['inline', 'movement'], true)) fail("Nieznany sposób porównania rankingu $id");
     }
     return $definitions;
 }
@@ -166,9 +167,12 @@ function validComparisonSide(array $snapshot, array $source): bool {
     $rows = $snapshot['rows'] ?? null;
     if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) return false;
     $ids = [];
+    $lastValue = null;
     foreach ($rows as $row) {
         if (!is_array($row) || !is_int($row['id'] ?? null) || $row['id'] < 1 || isset($ids[$row['id']]) || !is_string($row['name'] ?? null) || $row['name'] === '' || !is_int($row['value'] ?? null) || $row['value'] < 0) return false;
+        if ($lastValue !== null && $row['value'] > $lastValue) return false;
         $ids[$row['id']] = true;
+        $lastValue = $row['value'];
     }
     return true;
 }
@@ -183,6 +187,18 @@ function comparisonText(int $current, ?int $previous): string {
     if ($previous === null) return 'Poprzedni rok: dane niedostępne';
     $change = $current - $previous;
     return 'Poprzedni rok: ' . $previous . ' · zmiana: ' . ($change > 0 ? '+' : '') . $change;
+}
+
+function rankingPositions(array $rows): array {
+    $positions = [];
+    $lastValue = null;
+    $rank = 0;
+    foreach ($rows as $index => $row) {
+        if ($row['value'] !== $lastValue) $rank = $index + 1;
+        $positions[$row['id']] = ['rank' => $rank, 'value' => $row['value']];
+        $lastValue = $row['value'];
+    }
+    return $positions;
 }
 
 function refreshStatistics(string $year, array $ids, string $config): void {
@@ -299,8 +315,7 @@ function rankingSlide(string $dir, string $id, array $definition): string {
         fwrite(STDERR, "$id: kompletna para porównania niedostępna; uruchom odświeżanie\n");
         return "<section><h2>$title</h2><p>Dane niedostępne</p></section>";
     }
-    $previousValues = [];
-    if ($previous !== null) foreach ($previous['rows'] as $row) $previousValues[$row['id']] = $row['value'];
+    $previousPositions = $previous !== null ? rankingPositions($previous['rows']) : [];
     $rows = $snapshot['rows'] ?? null;
     if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) fail("Niepoprawny snapshot $id");
     foreach ($rows as $row) if (!is_array($row) || !is_int($row['id'] ?? null) || !is_string($row['name'] ?? null) || !is_int($row['value'] ?? null) || $row['value'] < 0) fail("Niepoprawny wiersz snapshotu $id");
@@ -308,21 +323,44 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     if (!str_starts_with($url, 'https://project-gc.com/Statistics/TopFinders?')) fail("Niepoprawne źródło snapshotu $id");
     $date = text($snapshot['generated_at'] ?? null, "$id.generated_at");
     $selected = array_slice($rows, 0, $definition['display']['top']);
+    $currentPositions = rankingPositions($rows);
     if (count($selected) < min($definition['display']['top'], $snapshot['total'])) fwrite(STDERR, "$id: snapshot zawiera za mało pozycji dla wybranego Top; odśwież statystykę\n");
     $max = max(1, max(array_column($selected, 'value')));
     $perSlide = $definition['display']['per_slide'] ?? 20;
-    if ($previous !== null) $perSlide = min($perSlide, 15);
+    $movement = $previous !== null && ($definition['display']['comparison_style'] ?? 'inline') === 'movement';
+    if ($previous !== null && !$movement) $perSlide = min($perSlide, 15);
     $slides = '';
     foreach (array_chunk($selected, $perSlide) as $page => $chunk) {
-        $bars = '';
-        foreach ($chunk as $index => $row) {
-            $comparison = $previous !== null ? '<span class="comparison">' . escape(isset($previousValues[$row['id']]) ? ' (' . $previousValues[$row['id']] . ')' : ' (brak danych)') . '</span>' : '';
-            $bars .= '<li><span class="person">' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b>' . $row['value'] . $comparison . '</b></li>';
-        }
         $range = count($selected) > $perSlide ? ' · ' . ($page * $perSlide + 1) . '–' . ($page * $perSlide + count($chunk)) : '';
         $unit = $definition['display']['unit'] !== '' ? '<p>' . escape($definition['display']['unit']) . '</p>' : '';
-        $previousDate = $previous !== null ? ' · poprzedni rok: ' . escape($previous['generated_at']) : '';
-        $slides .= '<section class="ranking' . ($previous !== null ? ' ranking-comparison' : '') . '"><h2>' . $title . $range . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . $previousDate . ($previous !== null ? ' · w nawiasie poprzedni rok' : '') . '</small></section>';
+        $modes = $movement ? ['plain', 'movement'] : [$previous !== null ? 'inline' : 'plain'];
+        foreach ($modes as $mode) {
+            $bars = '';
+            foreach ($chunk as $index => $row) {
+                $comparison = '';
+                $prior = $previousPositions[$row['id']] ?? null;
+                if ($mode === 'inline') {
+                    $comparison = '<span class="comparison">' . escape($prior !== null ? ' (' . $prior['value'] . ')' : ' (brak danych)') . '</span>';
+                } elseif ($mode === 'movement') {
+                    if ($prior === null) {
+                        $comparison = '<span class="comparison"> · brak danych</span>';
+                    } else {
+                        $delta = $row['value'] - $prior['value'];
+                        $move = $prior['rank'] - $currentPositions[$row['id']]['rank'];
+                        $arrow = $move > 0 ? '↑' : ($move < 0 ? '↓' : '↔');
+                        $deltaClass = $delta > 0 ? 'positive' : ($delta < 0 ? 'negative' : 'neutral');
+                        $moveClass = $move > 0 ? 'positive' : ($move < 0 ? 'negative' : 'neutral');
+                        $comparison = '<span class="comparison"> · <span class="' . $deltaClass . '">' . ($delta > 0 ? '+' : '') . $delta . '</span> · <span class="' . $moveClass . '">' . $arrow . abs($move) . '</span></span>';
+                    }
+                }
+                $bars .= '<li><span class="person">' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b>' . $row['value'] . $comparison . '</b></li>';
+            }
+            $compared = $mode !== 'plain';
+            $previousDate = $compared ? ' · poprzedni rok: ' . escape($previous['generated_at']) : '';
+            $legend = $mode === 'inline' ? ' · w nawiasie poprzedni rok' : '';
+            $heading = $title . ($mode === 'movement' ? ' · porównanie do ' . escape(substr($previous['source']['from'], 0, 4)) : '') . $range;
+            $slides .= '<section class="ranking' . ($compared ? ' ranking-comparison' : '') . '"><h2>' . $heading . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . $previousDate . $legend . '</small></section>';
+        }
     }
     return $slides;
 }

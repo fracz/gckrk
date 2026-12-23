@@ -1,5 +1,6 @@
 {
   "top-finders": {
+    "comparison": true,
     "source": {
       "kind": "project-gc-top-finders",
       "country": "Poland",
@@ -10,8 +11,9 @@
     "display": {
       "title": "Znalezienia",
       "unit": "",
-      "top": 25,
-      "per_slide": 25
+      "top": 50,
+      "per_slide": 25,
+      "comparison_style": "movement"
     }
   },
   "eventy-region": {

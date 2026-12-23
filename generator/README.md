@@ -79,6 +79,8 @@ Dodaj `"comparison": true` na poziomie wybranej definicji, obok `source` i `disp
 
 Odświeżenie pobiera oba lata z tymi samymi filtrami, nie korzysta z archiwum 2025 i atomowo zapisuje obie strony w jednym snapshocie edycji. Błąd pozostawia poprzednią parę i nie blokuje innych statystyk. Raport podaje daty zachowanej pary; na slajdzie widoczne są daty wygenerowania obu stron. Ranking dopasowuje profile po identyfikatorze Project-GC; poprzedni rok pobiera do 300 pozycji, a brak dopasowania oznacza brak danych, nie zero. W nawiasie jest wynik poprzedniego roku, a nie poprzednia pozycja; dla czytelności slajd porównania ma maksymalnie 15 wierszy. Licznik pokazuje poprzednią wartość i zmianę liczbową. Build nie pobiera danych.
 
+W rankingu `display.comparison_style` może mieć wartość `inline` (domyślną, wynik poprzedniego roku w nawiasie) albo `movement`. Wariant `movement` po każdym zwykłym slajdzie dodaje slajd porównania: bieżący wynik, zmianę liczby znalezień oraz ↑ lub ↓ i liczbę zmienionych pozycji (↔ oznacza tę samą pozycję). Remisy mają tę samą pozycję źródłową. Brak osoby w pobranym zakresie poprzedniego rankingu oznacza brak obu porównań, nie zero. W edycji 2026 wariant ten jest włączony dla `top-finders`.
+
 ### Liczby i import lokalny
 
 `project-gc-area-count` (przykład `eventy-region`) liczy wszystkie obszary odpowiedzi GeocachesPerArea dla kraju, regionu, typów i przedziału **dat ukrycia**. Uwzględnia archiwalne kesze i minione eventy; pobiera wszystkie strony, nie sumuje Top N. Data na slajdzie jest datą wygenerowania danych Project-GC. Po zmianie filtrów wymagane jest ponowne odświeżenie.
