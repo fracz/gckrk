@@ -1,6 +1,16 @@
 <?php
 declare(strict_types=1);
 
+function rankingPeriods(): array {
+    return [
+        'TopFinders' => 'log', 'TopHidden' => 'hidden', 'TopFTF' => 'published',
+        'TopNumCountries' => 'log', 'TopRegionFinders' => 'log', 'TopCountyFinders' => 'log',
+        'TopHiddenMonthLoggers' => 'log', 'TopFPLogged' => 'log', 'TopFPHIndex' => 'hidden',
+        'TopMDCachingPoints' => 'current', 'TopLogImageUploaders' => 'log',
+        'TopPointsDay' => 'log', 'TopGeocachesMonth' => 'log', 'TopFoundPercent' => 'current',
+    ];
+}
+
 function statisticsDefinitions(string $dir): array {
     $path = "$dir/statistics.json";
     if (!is_file($path)) return [];
@@ -28,12 +38,18 @@ function statisticsDefinitions(string $dir): array {
             continue;
         }
         if (!in_array($kind, ['project-gc-top-finders', 'project-gc-profile-ranking', 'project-gc-area-count'], true)) fail("Nieznany rodzaj statystyki $id");
-        foreach (['country', 'region', 'from', 'to'] as $key) text($source[$key] ?? null, "$id.source.$key");
-        foreach (['from', 'to'] as $key) {
-            $date = DateTimeImmutable::createFromFormat('!Y-m-d', $source[$key]);
-            if (!$date || $date->format('Y-m-d') !== $source[$key]) fail("Niepoprawna data $id.source.$key");
+        text($source['country'] ?? null, "$id.source.country");
+        if (isset($source['region'])) text($source['region'], "$id.source.region");
+        $current = $kind === 'project-gc-profile-ranking' && ($source['period_semantics'] ?? null) === 'current';
+        if ($current && (isset($source['from']) || isset($source['to']))) fail("Bieżący ranking $id nie przyjmuje okresu");
+        if (!$current) {
+            foreach (['region', 'from', 'to'] as $key) text($source[$key] ?? null, "$id.source.$key");
+            foreach (['from', 'to'] as $key) {
+                $date = DateTimeImmutable::createFromFormat('!Y-m-d', $source[$key]);
+                if (!$date || $date->format('Y-m-d') !== $source[$key]) fail("Niepoprawna data $id.source.$key");
+            }
+            if ($source['from'] > $source['to']) fail("Niepoprawny okres statystyki $id");
         }
-        if ($source['from'] > $source['to']) fail("Niepoprawny okres statystyki $id");
         if ($kind === 'project-gc-area-count') {
             if (!is_array($source['types'] ?? null) || !array_is_list($source['types']) || !$source['types']) fail("Podaj typy keszy $id");
             foreach ($source['types'] as $type) text($type, "$id.source.types");
@@ -41,9 +57,10 @@ function statisticsDefinitions(string $dir): array {
             continue;
         }
         if ($kind === 'project-gc-profile-ranking') {
-            if (!in_array($source['base_type'] ?? null, ['TopFinders', 'TopHidden', 'TopFTF'], true)) fail("Nieznana rodzina rankingu $id");
-            $period = ['TopFinders' => 'log', 'TopHidden' => 'hidden', 'TopFTF' => 'published'][$source['base_type']];
+            if (!array_key_exists($source['base_type'] ?? '', rankingPeriods())) fail("Nieznana rodzina rankingu $id");
+            $period = rankingPeriods()[$source['base_type']];
             if (($source['period_semantics'] ?? null) !== $period || !is_bool($source['comparable'] ?? null)) fail("Niepoprawne metadane okresu rankingu $id");
+            if ($period === 'current' && $source['comparable']) fail("Bieżący ranking $id nie obsługuje porównania historycznego");
             $filters = $source['filters'] ?? [];
             if (!is_array($filters)) fail("Niepoprawne filtry $id");
             $allowed = ['filter_crc_country', 'filter_crc_region', 'filter_crc_county', 'filter_ts_type', 'filter_ts_size', 'filter_hd_fromDate', 'filter_hd_toDate', 'filter_cf_customFilter'];
@@ -138,8 +155,11 @@ function pgcRequest(string $url, string $session, ?array $payload = null): array
 function fetchRanking(array $definition, string $session): array {
     $source = $definition['source'];
     $base = $source['base_type'] ?? 'TopFinders';
-    $period = ['TopFinders' => 'ld', 'TopHidden' => 'hd', 'TopFTF' => 'pd'][$base];
-    $filters = ['filter_prr_country' => $source['country'], 'filter_prr_region' => $source['region'], "filter_{$period}_fromDate" => $source['from'], "filter_{$period}_toDate" => $source['to']] + ($source['filters'] ?? []) + ['submit' => 'Filter'];
+    $period = ['log' => 'ld', 'hidden' => 'hd', 'published' => 'pd', 'current' => null][rankingPeriods()[$base]];
+    $filters = ['filter_prr_country' => $source['country']];
+    if (isset($source['region'])) $filters['filter_prr_region'] = $source['region'];
+    if ($period !== null) $filters += ["filter_{$period}_fromDate" => $source['from'], "filter_{$period}_toDate" => $source['to']];
+    $filters += ($source['filters'] ?? []) + ['submit' => 'Filter'];
     $expected = [];
     foreach ($filters as $key => $value) {
         if (!str_starts_with($key, 'filter_')) continue;
@@ -169,12 +189,20 @@ function fetchRanking(array $definition, string $session): array {
         $generated = $meta['generatedAt'];
         if (count($data) !== min(30, $size - $skip)) fail('Niekompletna strona rankingu Project-GC');
         foreach ($data as $row) {
-            if (!is_array($row) || !is_int($row['rank'] ?? null) || !is_int($row['profile']['id'] ?? null) || $row['profile']['id'] < 1 || !is_string($row['profile']['username'] ?? null) || $row['profile']['username'] === '' || !is_int($row['cnt'] ?? null) || $row['cnt'] < 0) fail('Niepoprawny wiersz rankingu Project-GC');
+            $number = $row['cnt'] ?? null;
+            $fractional = in_array($base, ['TopMDCachingPoints', 'TopPointsDay', 'TopFoundPercent'], true);
+            if (!is_array($row) || !is_int($row['rank'] ?? null) || !is_int($row['profile']['id'] ?? null) || $row['profile']['id'] < 1 || !is_string($row['profile']['username'] ?? null) || $row['profile']['username'] === '' || !(is_int($number) || ($fractional && is_float($number))) || !is_finite((float)$number) || $number < 0 || ($base === 'TopFoundPercent' && $number > 100)) fail('Niepoprawny wiersz rankingu Project-GC');
             $previous = $rows ? $rows[count($rows) - 1]['value'] : null;
-            $expectedRank = $previous === $row['cnt'] ? $previousRank : count($rows) + 1;
+            $expectedRank = $previous !== null && $previous == $row['cnt'] ? $previousRank : count($rows) + 1;
             if (($previous !== null && $row['cnt'] > $previous) || $row['rank'] !== $expectedRank) fail('Niepoprawna kolejność rankingu Project-GC');
             $previousRank = $row['rank'];
-            $rows[] = ['id' => $row['profile']['id'], 'name' => $row['profile']['username'], 'value' => $row['cnt']];
+            $entry = ['id' => $row['profile']['id'], 'name' => $row['profile']['username'], 'value' => $row['cnt']];
+            if (in_array($base, ['TopPointsDay', 'TopGeocachesMonth'], true)) {
+                $label = $row['extra']['_labelOverride'] ?? null;
+                if (!is_string($label) || !preg_match('/^' . preg_quote($entry['name'], '/') . ' \(([0-9]{4}-[0-9]{2}' . ($base === 'TopPointsDay' ? '-[0-9]{2}' : '') . ')\)$/uD', $label, $match)) fail('Brak daty wyniku rankingu Project-GC');
+                $entry['achievement_date'] = $match[1];
+            }
+            $rows[] = $entry;
         }
     } while (count($rows) < $needed && count($rows) < $size);
     if (!$rows) fail('Ranking jest pusty; nie zastąpiono poprzednich danych');
@@ -223,7 +251,7 @@ function rankingPositions(array $rows): array {
     $lastValue = null;
     $rank = 0;
     foreach ($rows as $index => $row) {
-        if ($row['value'] !== $lastValue) $rank = $index + 1;
+        if ($lastValue === null || $row['value'] != $lastValue) $rank = $index + 1;
         $positions[$row['id']] = ['rank' => $rank, 'value' => $row['value']];
         $lastValue = $row['value'];
     }
@@ -350,7 +378,7 @@ function rankingSlide(string $dir, string $id, array $definition): string {
     $previousPositions = $previous !== null ? rankingPositions($previous['rows']) : [];
     $rows = $snapshot['rows'] ?? null;
     if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) fail("Niepoprawny snapshot $id");
-    foreach ($rows as $row) if (!is_array($row) || !is_int($row['id'] ?? null) || !is_string($row['name'] ?? null) || !is_int($row['value'] ?? null) || $row['value'] < 0) fail("Niepoprawny wiersz snapshotu $id");
+    foreach ($rows as $row) if (!is_array($row) || !is_int($row['id'] ?? null) || !is_string($row['name'] ?? null) || !(is_int($row['value'] ?? null) || is_float($row['value'] ?? null)) || !is_finite((float)$row['value']) || $row['value'] < 0) fail("Niepoprawny wiersz snapshotu $id");
     $url = text($snapshot['url'] ?? null, "$id.url");
     $base = $definition['source']['base_type'] ?? 'TopFinders';
     if (!str_starts_with($url, 'https://project-gc.com/Statistics/' . $base . '?')) fail("Niepoprawne źródło snapshotu $id");
@@ -388,7 +416,9 @@ function rankingSlide(string $dir, string $id, array $definition): string {
                 }
                 $reveal = ($definition['display']['reveal_labels'] ?? false) ? ' class="fragment" data-fragment-index="' . $index . '"' : '';
                 $person = ($definition['display']['reveal_labels'] ?? false) ? ' class="person fragment" data-fragment-index="' . $index . '"' : ' class="person"';
-                $bars .= '<li><span' . $person . '>' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($row['name']) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b' . $reveal . '>' . $row['value'] . $comparison . '</b></li>';
+                $label = $row['name'] . (isset($row['achievement_date']) ? ' (' . text($row['achievement_date'], "$id.achievement_date") . ')' : '');
+                $value = str_replace('.', ',', (string)$row['value']) . ($base === 'TopFoundPercent' ? '%' : '');
+                $bars .= '<li><span' . $person . '>' . avatarHtml($dir, $row['id']) . '<span class="person-name">' . escape($label) . '</span></span><div class="bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%;--bar-index:' . $index . '"></i></div><b' . $reveal . '>' . $value . $comparison . '</b></li>';
             }
             $compared = $mode !== 'plain';
             $legend = $mode === 'inline' ? ' · w nawiasie poprzedni rok' : '';

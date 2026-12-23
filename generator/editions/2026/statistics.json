@@ -84,6 +84,54 @@
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":false,"filters":{"filter_cf_customFilter":"4"}},
     "display": {"title":"Znalezienia — Krowy","unit":"","top":10}
   },
+  "odwiedzone-kraje": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopNumCountries","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Odwiedzone kraje","unit":"kraje ze znalezieniem w 2026","top":15}
+  },
+  "odwiedzone-regiony": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopRegionFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Odwiedzone regiony","unit":"regiony ze znalezieniem w 2026","top":15}
+  },
+  "odwiedzone-powiaty": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopCountyFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Odwiedzone powiaty","unit":"powiaty ze znalezieniem w 2026","top":15}
+  },
+  "odwiedzone-powiaty-polska": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopCountyFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_crc_country":"Poland"}},
+    "display": {"title":"Odwiedzone powiaty w Polsce","unit":"powiaty ze znalezieniem w 2026","top":15}
+  },
+  "jasmer": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopHiddenMonthLoggers","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Znalezione miesiące (Jasmer)","unit":"miesiące ukrycia keszy znalezionych w 2026","top":15}
+  },
+  "top-fp": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFPLogged","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":false},
+    "display": {"title":"Top FP","unit":"punkty FP keszy znalezionych w 2026","top":10}
+  },
+  "fp-hindex": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFPHIndex","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"hidden","comparable":false},
+    "display": {"title":"H-index punktów FP","unit":"kesze ukryte w 2026; aktualne punkty FP","top":10}
+  },
+  "top-md": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopMDCachingPoints","country":"Poland","region":"Małopolskie","period_semantics":"current","comparable":false},
+    "display": {"title":"Top MD","unit":"punkty MD, stan bieżący","top":10}
+  },
+  "zdjecia-w-logach": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopLogImageUploaders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Liczba zdjęć","unit":"zdjęcia w logach z 2026","top":15}
+  },
+  "punkty-dzien": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopPointsDay","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Top D+T / dzień","unit":"suma D+T w najlepszym dniu 2026","top":15}
+  },
+  "najlepszy-miesiac": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopGeocachesMonth","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Najlepszy miesiąc","unit":"znalezienia w najlepszym miesiącu 2026","top":15}
+  },
+  "procent-krakowa": {
+    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFoundPercent","country":"Poland","period_semantics":"current","comparable":false,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków"}},
+    "display": {"title":"% Krakowa","unit":"znalezione kesze w Krakowie; profile z Polski, stan bieżący","top":20}
+  },
   "eventy-region": {
     "comparison": true,
     "source": {

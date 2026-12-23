@@ -1,0 +1,1819 @@
+{
+    "source": {
+        "kind": "project-gc-profile-ranking",
+        "base_type": "TopPointsDay",
+        "country": "Poland",
+        "region": "Małopolskie",
+        "from": "2026-01-01",
+        "to": "2026-12-31",
+        "period_semantics": "log",
+        "comparable": true
+    },
+    "url": "https://project-gc.com/Statistics/TopPointsDay?filter_prr_country=Poland&filter_prr_region=Ma%C5%82opolskie&filter_ld_fromDate=2026-01-01&filter_ld_toDate=2026-12-31&submit=Filter",
+    "generated_at": "2026-12-23T19:04:05+00:00",
+    "fetched_at": "2026-12-23T19:04:08+00:00",
+    "total": 3988,
+    "partial": true,
+    "rows": [
+        {
+            "id": 6096260,
+            "name": "holoskawina",
+            "value": 1357,
+            "achievement_date": "2026-05-17"
+        },
+        {
+            "id": 6150310,
+            "name": "dadoskawina",
+            "value": 918,
+            "achievement_date": "2026-05-17"
+        },
+        {
+            "id": 40977333,
+            "name": "wiewiórka500",
+            "value": 690.5,
+            "achievement_date": "2026-08-08"
+        },
+        {
+            "id": 18454930,
+            "name": "marcin3243",
+            "value": 683.5,
+            "achievement_date": "2026-08-08"
+        },
+        {
+            "id": 35530131,
+            "name": "kranfagel",
+            "value": 683.5,
+            "achievement_date": "2026-08-08"
+        },
+        {
+            "id": 3994479,
+            "name": "m2mPL",
+            "value": 616.5,
+            "achievement_date": "2026-10-25"
+        },
+        {
+            "id": 7512515,
+            "name": "Emson_",
+            "value": 616.5,
+            "achievement_date": "2026-10-25"
+        },
+        {
+            "id": 20516271,
+            "name": "daksya",
+            "value": 616.5,
+            "achievement_date": "2026-10-25"
+        },
+        {
+            "id": 8131598,
+            "name": "Zuśka_Kluśka",
+            "value": 610.5,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 9675879,
+            "name": "najlepsi<3",
+            "value": 604,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 12854605,
+            "name": "EbebPL",
+            "value": 602.5,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 44605457,
+            "name": "Milk_Bandit",
+            "value": 588,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 47297082,
+            "name": "kluczdoskarbu",
+            "value": 552.5,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 48730171,
+            "name": "Rysiu21",
+            "value": 549.5,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 18357547,
+            "name": "POKEMISTRZ",
+            "value": 548.5,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 10074438,
+            "name": "Pogliś",
+            "value": 539.5,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 48740995,
+            "name": "EkaSyr_Mantis",
+            "value": 515,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 13141528,
+            "name": "Einsztein27",
+            "value": 512,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 17431497,
+            "name": "Radek06",
+            "value": 512,
+            "achievement_date": "2026-10-03"
+        },
+        {
+            "id": 14079413,
+            "name": "A&MP",
+            "value": 505,
+            "achievement_date": "2026-06-04"
+        },
+        {
+            "id": 10141683,
+            "name": "karmati",
+            "value": 487.5,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 16651545,
+            "name": "Sandra_Piotr_BUKOWNO",
+            "value": 482.5,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 53668200,
+            "name": "Kotek2015",
+            "value": 480,
+            "achievement_date": "2026-06-14"
+        },
+        {
+            "id": 8298144,
+            "name": "Q_inka",
+            "value": 475,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 56143574,
+            "name": "Trusix",
+            "value": 471.5,
+            "achievement_date": "2026-08-24"
+        },
+        {
+            "id": 14249978,
+            "name": "Naphilim",
+            "value": 466,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 4506711,
+            "name": "Fishu",
+            "value": 462,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 43056734,
+            "name": "TomekS1976",
+            "value": 428,
+            "achievement_date": "2026-09-13"
+        },
+        {
+            "id": 13788563,
+            "name": "Dominisia_krk",
+            "value": 422.5,
+            "achievement_date": "2026-02-01"
+        },
+        {
+            "id": 3735368,
+            "name": "holdasy",
+            "value": 413,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 47249582,
+            "name": "Team_SirWonski",
+            "value": 407,
+            "achievement_date": "2026-07-25"
+        },
+        {
+            "id": 21708295,
+            "name": "Prezes201",
+            "value": 402,
+            "achievement_date": "2026-02-01"
+        },
+        {
+            "id": 26965268,
+            "name": "Amalteaa",
+            "value": 402,
+            "achievement_date": "2026-02-01"
+        },
+        {
+            "id": 18560658,
+            "name": "Cysiek1991",
+            "value": 390.5,
+            "achievement_date": "2026-06-20"
+        },
+        {
+            "id": 1600615,
+            "name": "soratte",
+            "value": 387.5,
+            "achievement_date": "2026-01-31"
+        },
+        {
+            "id": 49007154,
+            "name": "GhostDiamond",
+            "value": 382,
+            "achievement_date": "2026-08-04"
+        },
+        {
+            "id": 23314834,
+            "name": "kingagren22",
+            "value": 379.5,
+            "achievement_date": "2026-01-31"
+        },
+        {
+            "id": 8084766,
+            "name": "Svarträv",
+            "value": 370.5,
+            "achievement_date": "2026-06-13"
+        },
+        {
+            "id": 12073211,
+            "name": "piechurek7",
+            "value": 350.5,
+            "achievement_date": "2026-01-31"
+        },
+        {
+            "id": 16766587,
+            "name": "Kosoff",
+            "value": 348,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 10123221,
+            "name": "macqu",
+            "value": 299.5,
+            "achievement_date": "2026-04-01"
+        },
+        {
+            "id": 8150702,
+            "name": "Jonatan7",
+            "value": 290,
+            "achievement_date": "2026-03-24"
+        },
+        {
+            "id": 9327569,
+            "name": "roburoz",
+            "value": 283,
+            "achievement_date": "2026-10-18"
+        },
+        {
+            "id": 44144153,
+            "name": "Bogumilo",
+            "value": 280,
+            "achievement_date": "2026-02-15"
+        },
+        {
+            "id": 7798054,
+            "name": "Anderith",
+            "value": 267.5,
+            "achievement_date": "2026-02-15"
+        },
+        {
+            "id": 19803411,
+            "name": "Perla09",
+            "value": 259,
+            "achievement_date": "2026-04-20"
+        },
+        {
+            "id": 19856658,
+            "name": "Krecik40",
+            "value": 259,
+            "achievement_date": "2026-04-20"
+        },
+        {
+            "id": 9093855,
+            "name": "Krjomi",
+            "value": 249,
+            "achievement_date": "2026-06-20"
+        },
+        {
+            "id": 26298415,
+            "name": "chest91",
+            "value": 245.5,
+            "achievement_date": "2026-10-24"
+        },
+        {
+            "id": 46467782,
+            "name": "PL_MASA",
+            "value": 245.5,
+            "achievement_date": "2026-10-24"
+        },
+        {
+            "id": 49826702,
+            "name": "wojtekm462",
+            "value": 245.5,
+            "achievement_date": "2026-10-24"
+        },
+        {
+            "id": 52226399,
+            "name": "martrekk",
+            "value": 245.5,
+            "achievement_date": "2026-10-24"
+        },
+        {
+            "id": 49007691,
+            "name": "Martynka371",
+            "value": 244.5,
+            "achievement_date": "2026-03-23"
+        },
+        {
+            "id": 30953662,
+            "name": "1990ds",
+            "value": 240.5,
+            "achievement_date": "2026-09-02"
+        },
+        {
+            "id": 49666927,
+            "name": "UnicornCacherPL",
+            "value": 231.5,
+            "achievement_date": "2026-06-07"
+        },
+        {
+            "id": 26983367,
+            "name": "yuve",
+            "value": 225.5,
+            "achievement_date": "2026-02-15"
+        },
+        {
+            "id": 22259005,
+            "name": "bojsiu17",
+            "value": 220.5,
+            "achievement_date": "2026-08-22"
+        },
+        {
+            "id": 3116573,
+            "name": "masaj",
+            "value": 215,
+            "achievement_date": "2026-03-28"
+        },
+        {
+            "id": 11306245,
+            "name": "toporki",
+            "value": 214.5,
+            "achievement_date": "2026-09-26"
+        },
+        {
+            "id": 16517557,
+            "name": "Tubylec",
+            "value": 210.5,
+            "achievement_date": "2026-05-06"
+        },
+        {
+            "id": 37780666,
+            "name": "stara_baba",
+            "value": 208,
+            "achievement_date": "2026-05-30"
+        },
+        {
+            "id": 15827354,
+            "name": "Kermi12",
+            "value": 206.5,
+            "achievement_date": "2026-06-13"
+        },
+        {
+            "id": 8923978,
+            "name": "seba54",
+            "value": 205,
+            "achievement_date": "2026-04-05"
+        },
+        {
+            "id": 13062746,
+            "name": "Geryint",
+            "value": 204.5,
+            "achievement_date": "2026-05-09"
+        },
+        {
+            "id": 37401602,
+            "name": "SiasiaUnicorn",
+            "value": 202,
+            "achievement_date": "2026-05-30"
+        },
+        {
+            "id": 10930738,
+            "name": "kretes",
+            "value": 200.5,
+            "achievement_date": "2026-07-11"
+        },
+        {
+            "id": 7912685,
+            "name": "Krzosz",
+            "value": 197,
+            "achievement_date": "2026-08-29"
+        },
+        {
+            "id": 5745536,
+            "name": "apatyt",
+            "value": 196,
+            "achievement_date": "2026-03-14"
+        },
+        {
+            "id": 48746447,
+            "name": "falcon1984pl",
+            "value": 191.5,
+            "achievement_date": "2026-04-12"
+        },
+        {
+            "id": 7935447,
+            "name": "marcinooo",
+            "value": 191.5,
+            "achievement_date": "2026-09-28"
+        },
+        {
+            "id": 55729226,
+            "name": "SzAbLa23",
+            "value": 187,
+            "achievement_date": "2026-11-11"
+        },
+        {
+            "id": 48669136,
+            "name": "Asyafed",
+            "value": 184,
+            "achievement_date": "2026-06-05"
+        },
+        {
+            "id": 55081382,
+            "name": "DashiMaxo",
+            "value": 180,
+            "achievement_date": "2026-04-18"
+        },
+        {
+            "id": 30559776,
+            "name": "emode",
+            "value": 177.5,
+            "achievement_date": "2026-04-04"
+        },
+        {
+            "id": 12554848,
+            "name": "Piętaszek",
+            "value": 167,
+            "achievement_date": "2026-06-13"
+        },
+        {
+            "id": 42490463,
+            "name": "_DKR",
+            "value": 165,
+            "achievement_date": "2026-07-21"
+        },
+        {
+            "id": 51806033,
+            "name": "Gufi1234",
+            "value": 163.5,
+            "achievement_date": "2026-05-04"
+        },
+        {
+            "id": 18214531,
+            "name": "nikoninja",
+            "value": 163.5,
+            "achievement_date": "2026-08-23"
+        },
+        {
+            "id": 54349006,
+            "name": "Tassle_hoff",
+            "value": 158,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 14963271,
+            "name": "Majki_Obbi",
+            "value": 153.5,
+            "achievement_date": "2026-03-14"
+        },
+        {
+            "id": 7499335,
+            "name": "catnh",
+            "value": 152,
+            "achievement_date": "2026-08-28"
+        },
+        {
+            "id": 19088073,
+            "name": "xMt",
+            "value": 151.5,
+            "achievement_date": "2026-10-20"
+        },
+        {
+            "id": 46598171,
+            "name": "Anestezja",
+            "value": 147,
+            "achievement_date": "2026-09-10"
+        },
+        {
+            "id": 50668031,
+            "name": "Wagnies",
+            "value": 147,
+            "achievement_date": "2026-09-10"
+        },
+        {
+            "id": 45111298,
+            "name": "WUJCIAS",
+            "value": 145.5,
+            "achievement_date": "2026-03-14"
+        },
+        {
+            "id": 18522422,
+            "name": "Justyna94",
+            "value": 138,
+            "achievement_date": "2026-10-04"
+        },
+        {
+            "id": 38837582,
+            "name": "Quard32",
+            "value": 137.5,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 38845452,
+            "name": "udar2",
+            "value": 137.5,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 39065243,
+            "name": "Kasia_2014",
+            "value": 137.5,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 54153240,
+            "name": "Bijuj",
+            "value": 137.5,
+            "achievement_date": "2026-07-30"
+        },
+        {
+            "id": 11281612,
+            "name": "Ruda_Mała_Mi",
+            "value": 137,
+            "achievement_date": "2026-01-06"
+        },
+        {
+            "id": 54426964,
+            "name": "matizz333",
+            "value": 136,
+            "achievement_date": "2026-07-25"
+        },
+        {
+            "id": 54915291,
+            "name": "LexCuber",
+            "value": 136,
+            "achievement_date": "2026-07-25"
+        },
+        {
+            "id": 36284827,
+            "name": "Dominik_112",
+            "value": 130.5,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 46448496,
+            "name": "MinaShyn",
+            "value": 130,
+            "achievement_date": "2026-07-17"
+        },
+        {
+            "id": 25888494,
+            "name": "Edyletka",
+            "value": 128.5,
+            "achievement_date": "2026-11-15"
+        },
+        {
+            "id": 28068693,
+            "name": "SuperAnnaH",
+            "value": 128.5,
+            "achievement_date": "2026-11-15"
+        },
+        {
+            "id": 36290008,
+            "name": "SuperKrzys",
+            "value": 128.5,
+            "achievement_date": "2026-11-15"
+        },
+        {
+            "id": 21208180,
+            "name": "Iluminatornia",
+            "value": 125.5,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 10936999,
+            "name": "SirPryncypalka",
+            "value": 117.5,
+            "achievement_date": "2026-08-13"
+        },
+        {
+            "id": 28113092,
+            "name": "gcm_",
+            "value": 117.5,
+            "achievement_date": "2026-08-13"
+        },
+        {
+            "id": 12459059,
+            "name": "MK-15",
+            "value": 115,
+            "achievement_date": "2026-05-15"
+        },
+        {
+            "id": 55968829,
+            "name": "Itz_Madzia",
+            "value": 114.5,
+            "achievement_date": "2026-08-13"
+        },
+        {
+            "id": 9314833,
+            "name": "Gothrukk",
+            "value": 114.5,
+            "achievement_date": "2026-09-13"
+        },
+        {
+            "id": 7886531,
+            "name": "nati165",
+            "value": 114,
+            "achievement_date": "2026-03-01"
+        },
+        {
+            "id": 32685383,
+            "name": "KasiaiDawid",
+            "value": 114,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 52961571,
+            "name": "Tymek234",
+            "value": 114,
+            "achievement_date": "2026-11-02"
+        },
+        {
+            "id": 34989204,
+            "name": "Wietrzyki",
+            "value": 113.5,
+            "achievement_date": "2026-04-12"
+        },
+        {
+            "id": 46890362,
+            "name": "Patryk911",
+            "value": 113.5,
+            "achievement_date": "2026-05-23"
+        },
+        {
+            "id": 31406838,
+            "name": "Bog_dan",
+            "value": 109.5,
+            "achievement_date": "2026-09-27"
+        },
+        {
+            "id": 8777394,
+            "name": "barucci",
+            "value": 109,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 51895581,
+            "name": "NaniSam",
+            "value": 109,
+            "achievement_date": "2026-04-17"
+        },
+        {
+            "id": 32932925,
+            "name": "bartollomeo_9",
+            "value": 108,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 20058795,
+            "name": "pocztapp",
+            "value": 106,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 794494,
+            "name": "elales",
+            "value": 105.5,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 55134449,
+            "name": "zuz1a4",
+            "value": 105,
+            "achievement_date": "2026-04-28"
+        },
+        {
+            "id": 55914952,
+            "name": "Olciakov",
+            "value": 104,
+            "achievement_date": "2026-07-25"
+        },
+        {
+            "id": 46260652,
+            "name": "gutexy4",
+            "value": 101.5,
+            "achievement_date": "2026-04-12"
+        },
+        {
+            "id": 43979098,
+            "name": "leneia",
+            "value": 101,
+            "achievement_date": "2026-04-06"
+        },
+        {
+            "id": 7423938,
+            "name": "Mishot",
+            "value": 99.5,
+            "achievement_date": "2026-04-06"
+        },
+        {
+            "id": 52506239,
+            "name": "88HopeRoad",
+            "value": 99.5,
+            "achievement_date": "2026-04-06"
+        },
+        {
+            "id": 54366570,
+            "name": "DamianGlowacz",
+            "value": 99,
+            "achievement_date": "2026-04-03"
+        },
+        {
+            "id": 54366615,
+            "name": "kacperglowacz",
+            "value": 99,
+            "achievement_date": "2026-04-03"
+        },
+        {
+            "id": 11978777,
+            "name": "M&O&P",
+            "value": 99,
+            "achievement_date": "2026-08-29"
+        },
+        {
+            "id": 48988133,
+            "name": "hanixanaa",
+            "value": 98.5,
+            "achievement_date": "2026-04-28"
+        },
+        {
+            "id": 45371739,
+            "name": "geowasu",
+            "value": 97.5,
+            "achievement_date": "2026-06-14"
+        },
+        {
+            "id": 32621232,
+            "name": "ptaki_polski_13",
+            "value": 97,
+            "achievement_date": "2026-10-18"
+        },
+        {
+            "id": 52131579,
+            "name": "Meri4554",
+            "value": 96.5,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 28717272,
+            "name": "mgm147",
+            "value": 95.5,
+            "achievement_date": "2026-06-21"
+        },
+        {
+            "id": 24302157,
+            "name": "madzik91",
+            "value": 94,
+            "achievement_date": "2026-08-15"
+        },
+        {
+            "id": 27769483,
+            "name": "gorgony",
+            "value": 94,
+            "achievement_date": "2026-10-23"
+        },
+        {
+            "id": 43462543,
+            "name": "BUBENICK",
+            "value": 93.5,
+            "achievement_date": "2026-05-23"
+        },
+        {
+            "id": 29685692,
+            "name": "Nastapali",
+            "value": 93.5,
+            "achievement_date": "2026-08-15"
+        },
+        {
+            "id": 53807672,
+            "name": "JurandZeSpychowa",
+            "value": 93,
+            "achievement_date": "2026-11-15"
+        },
+        {
+            "id": 54699914,
+            "name": "kretoborsuki",
+            "value": 91,
+            "achievement_date": "2026-05-02"
+        },
+        {
+            "id": 11055634,
+            "name": "chovanii",
+            "value": 87.5,
+            "achievement_date": "2026-04-05"
+        },
+        {
+            "id": 18450051,
+            "name": "jodelka",
+            "value": 87.5,
+            "achievement_date": "2026-06-02"
+        },
+        {
+            "id": 55630072,
+            "name": "MoKrY13",
+            "value": 87,
+            "achievement_date": "2026-10-10"
+        },
+        {
+            "id": 41438879,
+            "name": "dimidimi2",
+            "value": 86.5,
+            "achievement_date": "2026-07-23"
+        },
+        {
+            "id": 55857027,
+            "name": "KarolinaiDamian",
+            "value": 86.5,
+            "achievement_date": "2026-07-23"
+        },
+        {
+            "id": 50609441,
+            "name": "Soniadora",
+            "value": 86,
+            "achievement_date": "2026-06-27"
+        },
+        {
+            "id": 46754640,
+            "name": "zuzix_854",
+            "value": 85.5,
+            "achievement_date": "2026-05-24"
+        },
+        {
+            "id": 7319698,
+            "name": "IzabelaiSzymon",
+            "value": 85.5,
+            "achievement_date": "2026-08-22"
+        },
+        {
+            "id": 55954858,
+            "name": "ninjajamnik",
+            "value": 84.5,
+            "achievement_date": "2026-09-06"
+        },
+        {
+            "id": 55052576,
+            "name": "maskashsu",
+            "value": 84,
+            "achievement_date": "2026-04-25"
+        },
+        {
+            "id": 46601353,
+            "name": "Gedeonik",
+            "value": 84,
+            "achievement_date": "2026-07-25"
+        },
+        {
+            "id": 15118997,
+            "name": "zolnierz",
+            "value": 84,
+            "achievement_date": "2026-10-25"
+        },
+        {
+            "id": 54514457,
+            "name": "szybki_J",
+            "value": 82.5,
+            "achievement_date": "2026-02-07"
+        },
+        {
+            "id": 15422710,
+            "name": "kara-kum",
+            "value": 82.5,
+            "achievement_date": "2026-06-19"
+        },
+        {
+            "id": 5811781,
+            "name": "morsik Team",
+            "value": 82,
+            "achievement_date": "2026-03-20"
+        },
+        {
+            "id": 11238897,
+            "name": "Michał N.",
+            "value": 82,
+            "achievement_date": "2026-03-22"
+        },
+        {
+            "id": 44935931,
+            "name": "Ravko",
+            "value": 82,
+            "achievement_date": "2026-03-22"
+        },
+        {
+            "id": 55968932,
+            "name": "kojula",
+            "value": 81,
+            "achievement_date": "2026-10-10"
+        },
+        {
+            "id": 55742675,
+            "name": "husiaxx",
+            "value": 81,
+            "achievement_date": "2026-10-14"
+        },
+        {
+            "id": 24738674,
+            "name": "Karotkas",
+            "value": 80.5,
+            "achievement_date": "2026-04-19"
+        },
+        {
+            "id": 6130706,
+            "name": "Ryży",
+            "value": 79,
+            "achievement_date": "2026-08-17"
+        },
+        {
+            "id": 40866769,
+            "name": "HugeBeck",
+            "value": 78,
+            "achievement_date": "2026-08-21"
+        },
+        {
+            "id": 52565115,
+            "name": "Daniel1Wielki",
+            "value": 77,
+            "achievement_date": "2026-03-20"
+        },
+        {
+            "id": 52021408,
+            "name": "tobol666",
+            "value": 75.5,
+            "achievement_date": "2026-07-20"
+        },
+        {
+            "id": 20815400,
+            "name": "iwwonka",
+            "value": 75.5,
+            "achievement_date": "2026-08-14"
+        },
+        {
+            "id": 15598097,
+            "name": "sgaczol",
+            "value": 75,
+            "achievement_date": "2026-04-06"
+        },
+        {
+            "id": 56259234,
+            "name": "Olus_xx",
+            "value": 75,
+            "achievement_date": "2026-10-10"
+        },
+        {
+            "id": 55691023,
+            "name": "chiron2137",
+            "value": 73.5,
+            "achievement_date": "2026-06-18"
+        },
+        {
+            "id": 22462549,
+            "name": "Maniejszyn",
+            "value": 73,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 23889081,
+            "name": "zxvcv",
+            "value": 73,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 10970128,
+            "name": "Hanka Solo",
+            "value": 73,
+            "achievement_date": "2026-08-01"
+        },
+        {
+            "id": 19991000,
+            "name": "edytak84",
+            "value": 72.5,
+            "achievement_date": "2026-06-21"
+        },
+        {
+            "id": 55425972,
+            "name": "Orson19",
+            "value": 72,
+            "achievement_date": "2026-07-29"
+        },
+        {
+            "id": 44593641,
+            "name": "gryfuse",
+            "value": 70,
+            "achievement_date": "2026-08-15"
+        },
+        {
+            "id": 48596693,
+            "name": "Volver008",
+            "value": 69.5,
+            "achievement_date": "2026-07-24"
+        },
+        {
+            "id": 54811647,
+            "name": "NEO_88",
+            "value": 69.5,
+            "achievement_date": "2026-08-02"
+        },
+        {
+            "id": 54196126,
+            "name": "JadziaNaTropie",
+            "value": 69.5,
+            "achievement_date": "2026-11-09"
+        },
+        {
+            "id": 18642655,
+            "name": "tstrach",
+            "value": 68.5,
+            "achievement_date": "2026-10-10"
+        },
+        {
+            "id": 49902960,
+            "name": "AsereczeKK",
+            "value": 68,
+            "achievement_date": "2026-01-03"
+        },
+        {
+            "id": 55047765,
+            "name": "Krzys8824",
+            "value": 68,
+            "achievement_date": "2026-04-25"
+        },
+        {
+            "id": 40906284,
+            "name": "Stokuba11",
+            "value": 68,
+            "achievement_date": "2026-07-11"
+        },
+        {
+            "id": 24217777,
+            "name": "Adso123",
+            "value": 66,
+            "achievement_date": "2026-04-25"
+        },
+        {
+            "id": 46994407,
+            "name": "julkasko",
+            "value": 66,
+            "achievement_date": "2026-04-25"
+        },
+        {
+            "id": 56250746,
+            "name": "Marycha1",
+            "value": 65,
+            "achievement_date": "2026-08-25"
+        },
+        {
+            "id": 48795986,
+            "name": "milosztoja_",
+            "value": 64.5,
+            "achievement_date": "2026-07-11"
+        },
+        {
+            "id": 49212233,
+            "name": "Kiernik123",
+            "value": 64.5,
+            "achievement_date": "2026-09-06"
+        },
+        {
+            "id": 44107411,
+            "name": "MorowyDzik",
+            "value": 64,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 44133533,
+            "name": "Beata1988",
+            "value": 64,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 47501238,
+            "name": "Kocik2016",
+            "value": 64,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 54087863,
+            "name": "SkórekZogórek",
+            "value": 64,
+            "achievement_date": "2026-08-16"
+        },
+        {
+            "id": 37463581,
+            "name": "Kuleczek8",
+            "value": 63.5,
+            "achievement_date": "2026-02-09"
+        },
+        {
+            "id": 11348026,
+            "name": "karibud",
+            "value": 63,
+            "achievement_date": "2026-05-01"
+        },
+        {
+            "id": 26308831,
+            "name": "Pawlak407",
+            "value": 63,
+            "achievement_date": "2026-07-26"
+        },
+        {
+            "id": 13310304,
+            "name": "monikashell",
+            "value": 63,
+            "achievement_date": "2026-10-17"
+        },
+        {
+            "id": 35493359,
+            "name": "GuzikizPyzówki",
+            "value": 62.5,
+            "achievement_date": "2026-05-30"
+        },
+        {
+            "id": 56043189,
+            "name": "Jan_DEV",
+            "value": 62,
+            "achievement_date": "2026-07-27"
+        },
+        {
+            "id": 34413557,
+            "name": "Xilonen2",
+            "value": 61.5,
+            "achievement_date": "2026-03-08"
+        },
+        {
+            "id": 7233462,
+            "name": "DESANTZŁY",
+            "value": 61,
+            "achievement_date": "2026-04-24"
+        },
+        {
+            "id": 7922943,
+            "name": "kasmart@",
+            "value": 60.5,
+            "achievement_date": "2026-06-13"
+        },
+        {
+            "id": 55753308,
+            "name": "Swestuga",
+            "value": 60,
+            "achievement_date": "2026-08-23"
+        },
+        {
+            "id": 56152304,
+            "name": "ALUSZKA1234",
+            "value": 60,
+            "achievement_date": "2026-08-25"
+        },
+        {
+            "id": 42541224,
+            "name": "TSManiusRKS2115",
+            "value": 59.5,
+            "achievement_date": "2026-08-02"
+        },
+        {
+            "id": 55587979,
+            "name": "TomaszKRK",
+            "value": 59,
+            "achievement_date": "2026-08-30"
+        },
+        {
+            "id": 47574225,
+            "name": "SoniaMania",
+            "value": 58.5,
+            "achievement_date": "2026-02-06"
+        },
+        {
+            "id": 53195165,
+            "name": "aleqsa_",
+            "value": 58.5,
+            "achievement_date": "2026-04-07"
+        },
+        {
+            "id": 53195233,
+            "name": "wikasyslo7",
+            "value": 58.5,
+            "achievement_date": "2026-04-07"
+        },
+        {
+            "id": 40793264,
+            "name": "Kocilapki",
+            "value": 58.5,
+            "achievement_date": "2026-04-18"
+        },
+        {
+            "id": 56137716,
+            "name": "_Myszarek_",
+            "value": 58.5,
+            "achievement_date": "2026-08-12"
+        },
+        {
+            "id": 56704827,
+            "name": "PedzaceLiski",
+            "value": 58.5,
+            "achievement_date": "2026-11-15"
+        },
+        {
+            "id": 38797212,
+            "name": "SlawekKurnik",
+            "value": 57.5,
+            "achievement_date": "2026-02-28"
+        },
+        {
+            "id": 18222903,
+            "name": "janek45",
+            "value": 57.5,
+            "achievement_date": "2026-05-06"
+        },
+        {
+            "id": 52788462,
+            "name": "Najs411",
+            "value": 57,
+            "achievement_date": "2026-07-06"
+        },
+        {
+            "id": 52789095,
+            "name": "Matematyka17",
+            "value": 57,
+            "achievement_date": "2026-07-06"
+        },
+        {
+            "id": 41378590,
+            "name": "olkaa09",
+            "value": 57,
+            "achievement_date": "2026-09-27"
+        },
+        {
+            "id": 55185758,
+            "name": "Kevin636",
+            "value": 56.5,
+            "achievement_date": "2026-04-27"
+        },
+        {
+            "id": 35134436,
+            "name": "i85q",
+            "value": 56.5,
+            "achievement_date": "2026-08-04"
+        },
+        {
+            "id": 34485486,
+            "name": "AliszaK",
+            "value": 56,
+            "achievement_date": "2026-03-08"
+        },
+        {
+            "id": 48174885,
+            "name": "PawelMM",
+            "value": 56,
+            "achievement_date": "2026-05-05"
+        },
+        {
+            "id": 28627218,
+            "name": "Shinerai",
+            "value": 56,
+            "achievement_date": "2026-05-10"
+        },
+        {
+            "id": 16679007,
+            "name": "Kaka1983",
+            "value": 56,
+            "achievement_date": "2026-06-16"
+        },
+        {
+            "id": 559245,
+            "name": "nemrodek",
+            "value": 56,
+            "achievement_date": "2026-08-01"
+        },
+        {
+            "id": 53601908,
+            "name": "Bibandys",
+            "value": 55,
+            "achievement_date": "2026-07-12"
+        },
+        {
+            "id": 41388635,
+            "name": "Koalapandax8766",
+            "value": 55,
+            "achievement_date": "2026-07-19"
+        },
+        {
+            "id": 10638702,
+            "name": "iza&marcin",
+            "value": 55,
+            "achievement_date": "2026-10-18"
+        },
+        {
+            "id": 28344303,
+            "name": "Austmaniek",
+            "value": 54.5,
+            "achievement_date": "2026-04-12"
+        },
+        {
+            "id": 54411059,
+            "name": "gggfff891",
+            "value": 54,
+            "achievement_date": "2026-01-04"
+        },
+        {
+            "id": 9037495,
+            "name": "Lamotrygina",
+            "value": 54,
+            "achievement_date": "2026-09-06"
+        },
+        {
+            "id": 44039363,
+            "name": "aforyzm",
+            "value": 54,
+            "achievement_date": "2026-12-01"
+        },
+        {
+            "id": 29140159,
+            "name": "cosmic_virus",
+            "value": 53.5,
+            "achievement_date": "2026-11-08"
+        },
+        {
+            "id": 51472449,
+            "name": "Jaga2702",
+            "value": 53,
+            "achievement_date": "2026-10-02"
+        },
+        {
+            "id": 52758584,
+            "name": "Mafiusz",
+            "value": 52.5,
+            "achievement_date": "2026-03-01"
+        },
+        {
+            "id": 50910799,
+            "name": "Justa250",
+            "value": 52.5,
+            "achievement_date": "2026-03-17"
+        },
+        {
+            "id": 55771586,
+            "name": "lukass_0668",
+            "value": 52.5,
+            "achievement_date": "2026-08-16"
+        },
+        {
+            "id": 55786627,
+            "name": "PiterSki",
+            "value": 52.5,
+            "achievement_date": "2026-08-16"
+        },
+        {
+            "id": 8278656,
+            "name": "Kasiątko",
+            "value": 52.5,
+            "achievement_date": "2026-10-10"
+        },
+        {
+            "id": 55186849,
+            "name": "MichalZSAB",
+            "value": 52,
+            "achievement_date": "2026-04-27"
+        },
+        {
+            "id": 55930246,
+            "name": "anitarutka",
+            "value": 52,
+            "achievement_date": "2026-08-21"
+        },
+        {
+            "id": 55797172,
+            "name": "DzikieGaski",
+            "value": 52,
+            "achievement_date": "2026-10-18"
+        },
+        {
+            "id": 53077678,
+            "name": "jakupek11",
+            "value": 52,
+            "achievement_date": "2026-11-29"
+        },
+        {
+            "id": 45771061,
+            "name": "driaNn_",
+            "value": 51.5,
+            "achievement_date": "2026-07-28"
+        },
+        {
+            "id": 23571304,
+            "name": "wismamami",
+            "value": 51,
+            "achievement_date": "2026-05-29"
+        },
+        {
+            "id": 53920040,
+            "name": "rewela274",
+            "value": 51,
+            "achievement_date": "2026-09-12"
+        },
+        {
+            "id": 53372432,
+            "name": "MARYSUSs",
+            "value": 50.5,
+            "achievement_date": "2026-01-04"
+        },
+        {
+            "id": 31631902,
+            "name": "przemek899",
+            "value": 50,
+            "achievement_date": "2026-06-23"
+        },
+        {
+            "id": 52377134,
+            "name": "MarioIgor",
+            "value": 49,
+            "achievement_date": "2026-04-25"
+        },
+        {
+            "id": 35862939,
+            "name": "Siilva",
+            "value": 48.5,
+            "achievement_date": "2026-04-18"
+        },
+        {
+            "id": 56052082,
+            "name": "Jasio5267",
+            "value": 48.5,
+            "achievement_date": "2026-10-04"
+        },
+        {
+            "id": 36979556,
+            "name": "MaSONik",
+            "value": 48,
+            "achievement_date": "2026-05-02"
+        },
+        {
+            "id": 56049463,
+            "name": "Le_nab",
+            "value": 48,
+            "achievement_date": "2026-07-28"
+        },
+        {
+            "id": 56052409,
+            "name": "Ulka_Dziabulka",
+            "value": 48,
+            "achievement_date": "2026-07-28"
+        },
+        {
+            "id": 56221028,
+            "name": "pekos09",
+            "value": 48,
+            "achievement_date": "2026-08-25"
+        },
+        {
+            "id": 36945682,
+            "name": "Rozer29",
+            "value": 47.5,
+            "achievement_date": "2026-03-16"
+        },
+        {
+            "id": 56035622,
+            "name": "Gigafiga",
+            "value": 47.5,
+            "achievement_date": "2026-08-16"
+        },
+        {
+            "id": 52246136,
+            "name": "maqwek",
+            "value": 47,
+            "achievement_date": "2026-03-27"
+        },
+        {
+            "id": 53227314,
+            "name": "M131618",
+            "value": 47,
+            "achievement_date": "2026-05-10"
+        },
+        {
+            "id": 3942659,
+            "name": "hedonic",
+            "value": 46.5,
+            "achievement_date": "2026-03-14"
+        },
+        {
+            "id": 55386903,
+            "name": "majaemi1984",
+            "value": 46.5,
+            "achievement_date": "2026-05-24"
+        },
+        {
+            "id": 6929416,
+            "name": "Jajco",
+            "value": 46.5,
+            "achievement_date": "2026-11-17"
+        },
+        {
+            "id": 45517457,
+            "name": "GEOFOXDAD",
+            "value": 45.5,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 54674944,
+            "name": "dm101v",
+            "value": 45.5,
+            "achievement_date": "2026-07-29"
+        },
+        {
+            "id": 43307145,
+            "name": "jjacek_kaczmarczyk",
+            "value": 45.5,
+            "achievement_date": "2026-08-15"
+        },
+        {
+            "id": 56006185,
+            "name": "kszl",
+            "value": 45.5,
+            "achievement_date": "2026-11-08"
+        },
+        {
+            "id": 56006392,
+            "name": "MPSZ14",
+            "value": 45.5,
+            "achievement_date": "2026-11-08"
+        },
+        {
+            "id": 56006409,
+            "name": "Alunia14",
+            "value": 45.5,
+            "achievement_date": "2026-11-08"
+        },
+        {
+            "id": 56006460,
+            "name": "Hanusia28",
+            "value": 45.5,
+            "achievement_date": "2026-11-08"
+        },
+        {
+            "id": 52400479,
+            "name": "Piotr_kubiela",
+            "value": 45,
+            "achievement_date": "2026-05-09"
+        },
+        {
+            "id": 34353277,
+            "name": "JanekDzbanek123",
+            "value": 44.5,
+            "achievement_date": "2026-01-03"
+        },
+        {
+            "id": 53390142,
+            "name": "iwOna66anOwi",
+            "value": 44,
+            "achievement_date": "2026-04-19"
+        },
+        {
+            "id": 46131257,
+            "name": "Kombatki",
+            "value": 43,
+            "achievement_date": "2026-02-10"
+        },
+        {
+            "id": 46153014,
+            "name": "Westa",
+            "value": 43,
+            "achievement_date": "2026-02-10"
+        },
+        {
+            "id": 41097281,
+            "name": "jakubkbal",
+            "value": 43,
+            "achievement_date": "2026-03-24"
+        },
+        {
+            "id": 54016874,
+            "name": "Karol175",
+            "value": 43,
+            "achievement_date": "2026-05-10"
+        },
+        {
+            "id": 55745309,
+            "name": "Kanapka_",
+            "value": 43,
+            "achievement_date": "2026-07-14"
+        },
+        {
+            "id": 56201874,
+            "name": "JaskierO",
+            "value": 43,
+            "achievement_date": "2026-08-17"
+        },
+        {
+            "id": 50248801,
+            "name": "_Nemix_",
+            "value": 42.5,
+            "achievement_date": "2026-08-11"
+        },
+        {
+            "id": 8981860,
+            "name": "Zator&Sak",
+            "value": 42,
+            "achievement_date": "2026-03-09"
+        },
+        {
+            "id": 25582755,
+            "name": "KamIka444",
+            "value": 42,
+            "achievement_date": "2026-06-08"
+        },
+        {
+            "id": 55606155,
+            "name": "KaziorSikora",
+            "value": 42,
+            "achievement_date": "2026-06-11"
+        },
+        {
+            "id": 17737595,
+            "name": "sudi88",
+            "value": 42,
+            "achievement_date": "2026-09-27"
+        },
+        {
+            "id": 56595394,
+            "name": "igusia87",
+            "value": 42,
+            "achievement_date": "2026-10-21"
+        },
+        {
+            "id": 25264196,
+            "name": "ifi93",
+            "value": 41.5,
+            "achievement_date": "2026-05-03"
+        },
+        {
+            "id": 8248271,
+            "name": "oranje.",
+            "value": 41.5,
+            "achievement_date": "2026-06-04"
+        },
+        {
+            "id": 15624623,
+            "name": "wite322",
+            "value": 41.5,
+            "achievement_date": "2026-07-11"
+        },
+        {
+            "id": 22234775,
+            "name": "LeAPiMi",
+            "value": 41.5,
+            "achievement_date": "2026-07-20"
+        },
+        {
+            "id": 53391204,
+            "name": "ilypopus",
+            "value": 41,
+            "achievement_date": "2026-02-08"
+        },
+        {
+            "id": 52949160,
+            "name": "Baluk5",
+            "value": 41,
+            "achievement_date": "2026-08-06"
+        },
+        {
+            "id": 38138590,
+            "name": "karololek286",
+            "value": 41,
+            "achievement_date": "2026-11-14"
+        },
+        {
+            "id": 8378180,
+            "name": "Kocina",
+            "value": 40.5,
+            "achievement_date": "2026-03-21"
+        },
+        {
+            "id": 8577494,
+            "name": "Miszczus",
+            "value": 40.5,
+            "achievement_date": "2026-05-31"
+        },
+        {
+            "id": 13899645,
+            "name": "Voinaut",
+            "value": 40.5,
+            "achievement_date": "2026-08-09"
+        },
+        {
+            "id": 14604865,
+            "name": "Abramelin",
+            "value": 40.5,
+            "achievement_date": "2026-08-18"
+        },
+        {
+            "id": 46283861,
+            "name": "Gwiazdeczka_",
+            "value": 40.5,
+            "achievement_date": "2026-08-18"
+        },
+        {
+            "id": 46004585,
+            "name": "Bartek_X",
+            "value": 40,
+            "achievement_date": "2026-07-28"
+        },
+        {
+            "id": 8383410,
+            "name": "Kropka1",
+            "value": 39.5,
+            "achievement_date": "2026-03-15"
+        },
+        {
+            "id": 56022726,
+            "name": "Milena_chleb",
+            "value": 39.5,
+            "achievement_date": "2026-08-23"
+        },
+        {
+            "id": 46728636,
+            "name": "Carmelek54321",
+            "value": 39.5,
+            "achievement_date": "2026-08-24"
+        },
+        {
+            "id": 12538039,
+            "name": "kshemynsky01",
+            "value": 38.5,
+            "achievement_date": "2026-05-03"
+        },
+        {
+            "id": 8073038,
+            "name": "bezsenna",
+            "value": 38.5,
+            "achievement_date": "2026-07-04"
+        },
+        {
+            "id": 28076050,
+            "name": "zuzajska",
+            "value": 38,
+            "achievement_date": "2026-01-01"
+        },
+        {
+            "id": 49447158,
+            "name": "Cichy94",
+            "value": 38,
+            "achievement_date": "2026-03-22"
+        },
+        {
+            "id": 49447875,
+            "name": "meladiwy",
+            "value": 38,
+            "achievement_date": "2026-03-22"
+        },
+        {
+            "id": 55187030,
+            "name": "pablsos",
+            "value": 38,
+            "achievement_date": "2026-04-27"
+        },
+        {
+            "id": 43798020,
+            "name": "gruszka1007",
+            "value": 38,
+            "achievement_date": "2026-07-29"
+        },
+        {
+            "id": 49900640,
+            "name": "Fifi25",
+            "value": 38,
+            "achievement_date": "2026-09-27"
+        },
+        {
+            "id": 49560056,
+            "name": "XGrzelu",
+            "value": 37.5,
+            "achievement_date": "2026-03-01"
+        }
+    ]
+}
