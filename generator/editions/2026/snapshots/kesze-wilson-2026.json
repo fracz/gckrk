@@ -1,0 +1,2419 @@
+{
+    "source": {
+        "kind": "project-gc-geocache-ranking",
+        "base_type": "TopFavWilson",
+        "country": "Poland",
+        "region": "Małopolskie",
+        "hidden_from": "2026-01-01",
+        "hidden_to": "2026-12-31",
+        "period_semantics": "current-hidden-cohort",
+        "comparable": false
+    },
+    "url": "https://project-gc.com/Statistics/TopFavWilson?filter_crc_country=Poland&filter_crc_region=Ma%C5%82opolskie&filter_hd_fromDate=2026-01-01&filter_hd_toDate=2026-12-31&submit=Filter",
+    "generated_at": "2026-12-23T19:44:35+00:00",
+    "fetched_at": "2026-12-23T19:44:37+00:00",
+    "total": 487,
+    "partial": true,
+    "rows": [
+        {
+            "id": 10418585,
+            "code": "GCBPG6A",
+            "name": "🐰 Uszaty Szlak #10 Bonus Nora Uszatego",
+            "owner": "GhostDiamond",
+            "value": 74.115998,
+            "favorite_points": 11
+        },
+        {
+            "id": 10331108,
+            "code": "GCBKJ5F",
+            "name": "Marchewkowy Skok",
+            "owner": "GhostDiamond",
+            "value": 72.245983,
+            "favorite_points": 10
+        },
+        {
+            "id": 10260292,
+            "code": "GCBH6F3",
+            "name": "Herb Krakowa | Coat of Arms",
+            "owner": "elales",
+            "value": 67.520937,
+            "favorite_points": 23
+        },
+        {
+            "id": 10537803,
+            "code": "GCBVG82",
+            "name": "Kopiec Krakusa | Krakus Mound",
+            "owner": "elales",
+            "value": 66.485932,
+            "favorite_points": 28
+        },
+        {
+            "id": 10430369,
+            "code": "GCBPXEE",
+            "name": "Spacer po lesie # W dzicz",
+            "owner": "TomekS1976",
+            "value": 64.566116,
+            "favorite_points": 7
+        },
+        {
+            "id": 10450036,
+            "code": "GCBQHXW",
+            "name": "DWÓR ZIELENIEWSKICH",
+            "owner": "karmati",
+            "value": 62.263537,
+            "favorite_points": 10
+        },
+        {
+            "id": 10351333,
+            "code": "GCBM86X",
+            "name": "Park kieszonkowy na Osiedlu Młodości",
+            "owner": "Majki_Obbi",
+            "value": 60.965697,
+            "favorite_points": 6
+        },
+        {
+            "id": 10531568,
+            "code": "GCBV9QY",
+            "name": "Grimm: Siedem Kluczy Krzyżowców",
+            "owner": "Sowa7",
+            "value": 59.584361,
+            "favorite_points": 9
+        },
+        {
+            "id": 10373244,
+            "code": "GCBN00P",
+            "name": "Do Diabła z tym AI #100",
+            "owner": "Anderith",
+            "value": 58.241164,
+            "favorite_points": 34
+        },
+        {
+            "id": 10518230,
+            "code": "GCBTVWN",
+            "name": "Kesz na MOPie",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 56.665286,
+            "favorite_points": 15
+        },
+        {
+            "id": 10350437,
+            "code": "GCBM790",
+            "name": "Piekarskie Skałki BONUS",
+            "owner": "wojtekm462",
+            "value": 56.550851,
+            "favorite_points": 5
+        },
+        {
+            "id": 10537323,
+            "code": "GCBVFQJ",
+            "name": "Jaśkowa Arka",
+            "owner": "seba54",
+            "value": 51.009998,
+            "favorite_points": 4
+        },
+        {
+            "id": 10232240,
+            "code": "GCBG896",
+            "name": "Plac Inwalidów",
+            "owner": "Milk_Bandit",
+            "value": 50.612779,
+            "favorite_points": 83
+        },
+        {
+            "id": 10430227,
+            "code": "GCBPX9W",
+            "name": "Spacer po lesie # Ptaki",
+            "owner": "TomekS1976",
+            "value": 48.68655,
+            "favorite_points": 6
+        },
+        {
+            "id": 10593685,
+            "code": "GCBXCCP",
+            "name": "Srawa",
+            "owner": "pocztapp",
+            "value": 48.68655,
+            "favorite_points": 6
+        },
+        {
+            "id": 10688995,
+            "code": "GCC0JJ7",
+            "name": "Gaik - Tonie Finał",
+            "owner": "Krjomi",
+            "value": 46.768966,
+            "favorite_points": 9
+        },
+        {
+            "id": 10490815,
+            "code": "GCBRYBA",
+            "name": "Nessie",
+            "owner": "kranfagel",
+            "value": 46.01001,
+            "favorite_points": 13
+        },
+        {
+            "id": 10688884,
+            "code": "GCC0JEM",
+            "name": "Gaik - Tonie #11",
+            "owner": "Krjomi",
+            "value": 45.350459,
+            "favorite_points": 10
+        },
+        {
+            "id": 10413045,
+            "code": "GCBPADK",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 0 ",
+            "owner": "TomekS1976",
+            "value": 45.258334,
+            "favorite_points": 7
+        },
+        {
+            "id": 10247358,
+            "code": "GCBGR0W",
+            "name": "Co z Ciebie wyrośnie?",
+            "owner": "marcin3243",
+            "value": 45.258334,
+            "favorite_points": 7
+        },
+        {
+            "id": 10304856,
+            "code": "GCBJNVM",
+            "name": "sucha retencja #7 - przepust kolejowy",
+            "owner": "pocztapp",
+            "value": 43.749069,
+            "favorite_points": 12
+        },
+        {
+            "id": 10579766,
+            "code": "GCBWXXP",
+            "name": "👮‍♂️35 lat Straży Miejskiej Miasta Krakowa👮‍♂️",
+            "owner": "Piętaszek",
+            "value": 43.749069,
+            "favorite_points": 12
+        },
+        {
+            "id": 10674757,
+            "code": "GCC03QY",
+            "name": "Kolejna PET-ka pod mostem",
+            "owner": "aforyzm",
+            "value": 43.649056,
+            "favorite_points": 5
+        },
+        {
+            "id": 10248099,
+            "code": "GCBGRRR",
+            "name": "Gołąb gruu-grru-grrrru",
+            "owner": "Q_inka",
+            "value": 43.485683,
+            "favorite_points": 22
+        },
+        {
+            "id": 10070374,
+            "code": "GCBATVP",
+            "name": "Program telewizyjny",
+            "owner": "daksya",
+            "value": 40.926988,
+            "favorite_points": 6
+        },
+        {
+            "id": 10215658,
+            "code": "GCBFP19",
+            "name": "Power of 19",
+            "owner": "Milk_Bandit",
+            "value": 40.926988,
+            "favorite_points": 6
+        },
+        {
+            "id": 9880795,
+            "code": "GCB4EJ8",
+            "name": "Terenowela #04 [biltema]",
+            "owner": "Dominisia_krk",
+            "value": 40.878296,
+            "favorite_points": 13
+        },
+        {
+            "id": 10415498,
+            "code": "GCBPCZQ",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 8",
+            "owner": "TomekS1976",
+            "value": 39.677322,
+            "favorite_points": 7
+        },
+        {
+            "id": 10348829,
+            "code": "GCBM5K4",
+            "name": "Szlakiem Tarnowskiej Biedronki",
+            "owner": "Einsztein27",
+            "value": 37.77188,
+            "favorite_points": 17
+        },
+        {
+            "id": 10647211,
+            "code": "GCBZ63B",
+            "name": "💀 Halloween Challenge 💀",
+            "owner": "Q_inka",
+            "value": 37.552826,
+            "favorite_points": 4
+        },
+        {
+            "id": 10645221,
+            "code": "GCBZ415",
+            "name": "Kolory #05 Szary",
+            "owner": "GhostDiamond",
+            "value": 35.892909,
+            "favorite_points": 5
+        },
+        {
+            "id": 9480261,
+            "code": "GCAP0RT",
+            "name": "Chomsky",
+            "owner": "kranfagel",
+            "value": 35.892909,
+            "favorite_points": 5
+        },
+        {
+            "id": 10313628,
+            "code": "GCBJZZK",
+            "name": "Godzilla kontra Kesz",
+            "owner": "pocztapp",
+            "value": 35.522481,
+            "favorite_points": 8
+        },
+        {
+            "id": 10413570,
+            "code": "GCBPAZH",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 3",
+            "owner": "TomekS1976",
+            "value": 35.419735,
+            "favorite_points": 6
+        },
+        {
+            "id": 10643864,
+            "code": "GCBZ2KC",
+            "name": "Arbuz 🍉",
+            "owner": "Milk_Bandit",
+            "value": 35.419735,
+            "favorite_points": 6
+        },
+        {
+            "id": 10055451,
+            "code": "GCBAAAA",
+            "name": "Rynek",
+            "owner": "kranfagel",
+            "value": 35.00595,
+            "favorite_points": 435
+        },
+        {
+            "id": 10246154,
+            "code": "GCBGPR1",
+            "name": "MNK - Sukiennice 2.0 [PL/EN]",
+            "owner": "holdasy",
+            "value": 34.243974,
+            "favorite_points": 91
+        },
+        {
+            "id": 10569924,
+            "code": "GCBWJN7",
+            "name": "Fantastyczne zwierzęta NIUCHACZ",
+            "owner": "Sylvins",
+            "value": 34.237195,
+            "favorite_points": 2
+        },
+        {
+            "id": 10652534,
+            "code": "GCBZBM2",
+            "name": "Hold as the mighty Holdas!",
+            "owner": "najlepsi<3",
+            "value": 34.237195,
+            "favorite_points": 2
+        },
+        {
+            "id": 10717815,
+            "code": "GCC1HHX",
+            "name": "Punkt widokowy na lotnisko Balice",
+            "owner": "EkaSyr_Mantis",
+            "value": 34.237195,
+            "favorite_points": 2
+        },
+        {
+            "id": 10541976,
+            "code": "GCBVMJN",
+            "name": "Lotnisko Tarnów",
+            "owner": "dimidimi2",
+            "value": 34.237195,
+            "favorite_points": 2
+        },
+        {
+            "id": 10547811,
+            "code": "GCBVVMX",
+            "name": "Spacer po parku #2",
+            "owner": "MichuCache",
+            "value": 34.237195,
+            "favorite_points": 2
+        },
+        {
+            "id": 10355742,
+            "code": "GCBMCT4",
+            "name": "Kapliczka Sobieskiego",
+            "owner": "wojtekm462",
+            "value": 34.237195,
+            "favorite_points": 2
+        },
+        {
+            "id": 10427490,
+            "code": "GCBPTEJ",
+            "name": "Żarty się skończyły! ",
+            "owner": "Q_inka",
+            "value": 33.716069,
+            "favorite_points": 10
+        },
+        {
+            "id": 10688841,
+            "code": "GCC0JD8",
+            "name": "Gaik - Tonie #4",
+            "owner": "Krjomi",
+            "value": 33.178196,
+            "favorite_points": 9
+        },
+        {
+            "id": 10688843,
+            "code": "GCC0JDA",
+            "name": "Gaik - Tonie #5",
+            "owner": "Krjomi",
+            "value": 33.178196,
+            "favorite_points": 9
+        },
+        {
+            "id": 10314496,
+            "code": "GCBK0WK",
+            "name": "Kolarstwo grawitacyjne: downhill",
+            "owner": "EbebPL",
+            "value": 32.96243,
+            "favorite_points": 12
+        },
+        {
+            "id": 10333077,
+            "code": "GCBKM70",
+            "name": "Klucze",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 32.060306,
+            "favorite_points": 13
+        },
+        {
+            "id": 10230164,
+            "code": "GCBG647",
+            "name": "Wieści spod Góry św. Marcina #2025",
+            "owner": "xMt",
+            "value": 31.950734,
+            "favorite_points": 7
+        },
+        {
+            "id": 10416149,
+            "code": "GCBPDMQ",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 10",
+            "owner": "TomekS1976",
+            "value": 31.266955,
+            "favorite_points": 6
+        },
+        {
+            "id": 10413204,
+            "code": "GCBPAJQ",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 1",
+            "owner": "TomekS1976",
+            "value": 31.266955,
+            "favorite_points": 6
+        },
+        {
+            "id": 10646538,
+            "code": "GCBZ5CM",
+            "name": "Hold as legends do!",
+            "owner": "najlepsi<3",
+            "value": 30.573785,
+            "favorite_points": 5
+        },
+        {
+            "id": 10589034,
+            "code": "GCBX7HN",
+            "name": "Kapliczkowa 17/4 - Krzyż Pod Ekspresówką",
+            "owner": "Dominik_112",
+            "value": 30.573785,
+            "favorite_points": 5
+        },
+        {
+            "id": 10688923,
+            "code": "GCC0JFX",
+            "name": "Gaik - Tonie #14",
+            "owner": "Krjomi",
+            "value": 30.11663,
+            "favorite_points": 8
+        },
+        {
+            "id": 10422347,
+            "code": "GCBPM3N",
+            "name": "Krakoskie challenge - 5+ Kontynentów",
+            "owner": "Fishu",
+            "value": 30.063605,
+            "favorite_points": 3
+        },
+        {
+            "id": 10539959,
+            "code": "GCBVJFK",
+            "name": "Fantastyczne zwierzęta AKROMANTULA",
+            "owner": "Sylvins",
+            "value": 30.063605,
+            "favorite_points": 3
+        },
+        {
+            "id": 10399910,
+            "code": "GCBNWQX",
+            "name": "Kolarstwo grawitacyjne: freeride (bonus)",
+            "owner": "EbebPL",
+            "value": 30.063605,
+            "favorite_points": 3
+        },
+        {
+            "id": 10584407,
+            "code": "GCBX2QD",
+            "name": "Leśna polana",
+            "owner": "IgooGG",
+            "value": 30.063605,
+            "favorite_points": 3
+        },
+        {
+            "id": 10684733,
+            "code": "GCC0E4Q",
+            "name": "Golkowice Łaziska",
+            "owner": "pocztapp",
+            "value": 29.998832,
+            "favorite_points": 4
+        },
+        {
+            "id": 10411401,
+            "code": "GCBP8PJ",
+            "name": "Z widokiem na ptaki 4: rebusy",
+            "owner": "EbebPL",
+            "value": 29.143432,
+            "favorite_points": 7
+        },
+        {
+            "id": 10246807,
+            "code": "GCBGQE3",
+            "name": "Latarnia umarłych - Kapliczka św. Gertrudy",
+            "owner": "Milk_Bandit",
+            "value": 28.362558,
+            "favorite_points": 125
+        },
+        {
+            "id": 10688871,
+            "code": "GCC0JE7",
+            "name": "Gaik - Tonie #9",
+            "owner": "Krjomi",
+            "value": 26.798868,
+            "favorite_points": 7
+        },
+        {
+            "id": 10415138,
+            "code": "GCBPCK4",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 6",
+            "owner": "TomekS1976",
+            "value": 26.664735,
+            "favorite_points": 5
+        },
+        {
+            "id": 10416138,
+            "code": "GCBPDMC",
+            "name": " CHAŁTCOROWO-HARDKOROWA SERIA # 9",
+            "owner": "TomekS1976",
+            "value": 26.664735,
+            "favorite_points": 5
+        },
+        {
+            "id": 10430447,
+            "code": "GCBPXGZ",
+            "name": "Spacer po lesie # Piknik",
+            "owner": "TomekS1976",
+            "value": 26.664735,
+            "favorite_points": 5
+        },
+        {
+            "id": 10464452,
+            "code": "GCBR1XX",
+            "name": "zagrajmy w... Rotodraw",
+            "owner": "yuve",
+            "value": 25.377817,
+            "favorite_points": 6
+        },
+        {
+            "id": 10311015,
+            "code": "GCBJX8A",
+            "name": "[1000] Diamentowe Cięcie",
+            "owner": "GhostDiamond",
+            "value": 25.377817,
+            "favorite_points": 6
+        },
+        {
+            "id": 10411197,
+            "code": "GCBP8G0",
+            "name": "Z widokiem na ptaki 2: jolka",
+            "owner": "EbebPL",
+            "value": 25.377817,
+            "favorite_points": 6
+        },
+        {
+            "id": 10290294,
+            "code": "GCBJ6NX",
+            "name": "Hrabskie Buty",
+            "owner": "seba54",
+            "value": 25.377817,
+            "favorite_points": 6
+        },
+        {
+            "id": 10298379,
+            "code": "GCBJF3P",
+            "name": "Do diabła z tym AI! #80",
+            "owner": "Emson_",
+            "value": 25.107885,
+            "favorite_points": 17
+        },
+        {
+            "id": 10660005,
+            "code": "GCBZKD2",
+            "name": "where2go",
+            "owner": "Milk_Bandit",
+            "value": 25.045423,
+            "favorite_points": 4
+        },
+        {
+            "id": 10427665,
+            "code": "GCBPTM7",
+            "name": "Dominisia_krk jeszcze ten!",
+            "owner": "najlepsi<3",
+            "value": 23.658959,
+            "favorite_points": 5
+        },
+        {
+            "id": 10688866,
+            "code": "GCC0JE2",
+            "name": "Gaik - Tonie #8",
+            "owner": "Krjomi",
+            "value": 23.205754,
+            "favorite_points": 6
+        },
+        {
+            "id": 10314504,
+            "code": "GCBK0WW",
+            "name": "Kolarstwo grawitacyjne: pumptrack",
+            "owner": "EbebPL",
+            "value": 23.14162,
+            "favorite_points": 8
+        },
+        {
+            "id": 10352809,
+            "code": "GCBM9QG",
+            "name": "Jaskinia Jasna",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 23.098363,
+            "favorite_points": 7
+        },
+        {
+            "id": 10474458,
+            "code": "GCBRCAN",
+            "name": "Legion Czechów i Słowaków [CZ|SK]",
+            "owner": "elales",
+            "value": 23.098363,
+            "favorite_points": 7
+        },
+        {
+            "id": 10586544,
+            "code": "GCBX4ZB",
+            "name": "Krakoskie Challenge, Hi! Five Europe, Spain",
+            "owner": "m2mPL",
+            "value": 23.071993,
+            "favorite_points": 3
+        },
+        {
+            "id": 10370889,
+            "code": "GCBMXHQ",
+            "name": "Dolina Prądnika I",
+            "owner": "TymsonStef",
+            "value": 21.610786,
+            "favorite_points": 7
+        },
+        {
+            "id": 10497072,
+            "code": "GCBT4W5",
+            "name": "Amonit w Skale",
+            "owner": "nazerinio",
+            "value": 21.521253,
+            "favorite_points": 4
+        },
+        {
+            "id": 10255808,
+            "code": "GCBH1TE",
+            "name": "sucha retencja #4 - zbiornik Serafa 2",
+            "owner": "pocztapp",
+            "value": 21.38051,
+            "favorite_points": 6
+        },
+        {
+            "id": 10415238,
+            "code": "GCBPCPB",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 7",
+            "owner": "TomekS1976",
+            "value": 21.270958,
+            "favorite_points": 5
+        },
+        {
+            "id": 10350427,
+            "code": "GCBM78N",
+            "name": "Fudalowa Skała",
+            "owner": "wojtekm462",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10478248,
+            "code": "GCBRG8Y",
+            "name": "Co to jest uskok?",
+            "owner": "Coralgol",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10511630,
+            "code": "GCBTM0R",
+            "name": "Czajka - bonus lab",
+            "owner": "cygan76",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10604355,
+            "code": "GCBXQFX",
+            "name": "Spacer wokół Zalewu w Skrzyszowie - Lab Bonus",
+            "owner": "xMt",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10690263,
+            "code": "GCC0KX4",
+            "name": "Přímo z Československa mezi trávou a mechem",
+            "owner": "Milk_Bandit",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10402887,
+            "code": "GCBNZVY",
+            "name": "Krakoskie Challenge - Dzień bez paszportu",
+            "owner": "holdasy",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10494549,
+            "code": "GCBT27R",
+            "name": "Chodź popływać! - Przylasek Rusiecki",
+            "owner": "i85q",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10511717,
+            "code": "GCBTM3J",
+            "name": "Na Grunwald",
+            "owner": "cygan76",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10599660,
+            "code": "GCBXJKE",
+            "name": "Krakoskie Challenge, Hi! Five Europe, France",
+            "owner": "Fishu",
+            "value": 20.765496,
+            "favorite_points": 2
+        },
+        {
+            "id": 10370566,
+            "code": "GCBMX7A",
+            "name": "Gleba Roku 2025",
+            "owner": "Anhedonia669",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10477305,
+            "code": "GCBRF9G",
+            "name": "Polana Sucha",
+            "owner": "Quercus_Team",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10579080,
+            "code": "GCBWX6J",
+            "name": "Fantastyczne zwierzęta SMOKI Rogogon Węgierski",
+            "owner": "Sylvins",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10516178,
+            "code": "GCBTRQF",
+            "name": "Hold as always!",
+            "owner": "najlepsi<3",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10652517,
+            "code": "GCBZBKG",
+            "name": "Hold as strong as ever!",
+            "owner": "najlepsi<3",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10538406,
+            "code": "GCBVGWG",
+            "name": "Skarb Dziczy",
+            "owner": "Jan_DEV",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10548439,
+            "code": "GCBVWA5",
+            "name": "    Panorama Lipinek",
+            "owner": "MichuCache",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10635186,
+            "code": "GCBYRJE",
+            "name": "Las Michałowski #3 - finał!",
+            "owner": "husiaxx",
+            "value": 20.654329,
+            "favorite_points": 1
+        },
+        {
+            "id": 10350602,
+            "code": "GCBM7EA",
+            "name": "🔊",
+            "owner": "kluczdoskarbu",
+            "value": 19.325746,
+            "favorite_points": 5
+        },
+        {
+            "id": 10563864,
+            "code": "GCBWCBQ",
+            "name": "Log & Roll 2026 – Kranfagel Nie Ma Spania",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 19.230296,
+            "favorite_points": 10
+        },
+        {
+            "id": 10023255,
+            "code": "GCB97TQ",
+            "name": "Targ Olkuski",
+            "owner": "Milk_Bandit",
+            "value": 19.149272,
+            "favorite_points": 7
+        },
+        {
+            "id": 10133119,
+            "code": "GCBCY4Q",
+            "name": "Fort 52a \"Łapianka\" - ognisko",
+            "owner": "i85q",
+            "value": 19.149272,
+            "favorite_points": 7
+        },
+        {
+            "id": 10414980,
+            "code": "GCBPCE1",
+            "name": "Spacer po lesie # Trupielec",
+            "owner": "TomekS1976",
+            "value": 18.877543,
+            "favorite_points": 4
+        },
+        {
+            "id": 10628915,
+            "code": "GCBYJ25",
+            "name": "Jagielskiego",
+            "owner": "pocztapp",
+            "value": 18.877543,
+            "favorite_points": 4
+        },
+        {
+            "id": 10310205,
+            "code": "GCBJWD6",
+            "name": "Pamiątka po \"GEOrientuj się pod Drabożem\"",
+            "owner": "seba54",
+            "value": 18.761281,
+            "favorite_points": 3
+        },
+        {
+            "id": 10304667,
+            "code": "GCBJNMH",
+            "name": "Kocioł eworsyjny ",
+            "owner": "Coralgol",
+            "value": 18.761281,
+            "favorite_points": 3
+        },
+        {
+            "id": 10406782,
+            "code": "GCBP3XJ",
+            "name": "Rebus w Wieliczce",
+            "owner": "ptaki_polski_13",
+            "value": 18.480983,
+            "favorite_points": 6
+        },
+        {
+            "id": 10688951,
+            "code": "GCC0JGT",
+            "name": "Gaik - Tonie # 17",
+            "owner": "Krjomi",
+            "value": 17.709447,
+            "favorite_points": 5
+        },
+        {
+            "id": 10418933,
+            "code": "GCBPGHH",
+            "name": "Z widokiem na ptaki 7: wyliczanka",
+            "owner": "EbebPL",
+            "value": 17.709447,
+            "favorite_points": 5
+        },
+        {
+            "id": 9880896,
+            "code": "GCB4ENG",
+            "name": "Terenowela #32 - Wklejka challenge [biltema]",
+            "owner": "Dominisia_krk",
+            "value": 17.194536,
+            "favorite_points": 7
+        },
+        {
+            "id": 10255812,
+            "code": "GCBH1TJ",
+            "name": "sucha retencja #5 - zbiornik Bieżanów",
+            "owner": "pocztapp",
+            "value": 17.194536,
+            "favorite_points": 7
+        },
+        {
+            "id": 10429119,
+            "code": "GCBPW54",
+            "name": "Spacer po lesie # Pod Ostryszem",
+            "owner": "TomekS1976",
+            "value": 16.817758,
+            "favorite_points": 4
+        },
+        {
+            "id": 10429215,
+            "code": "GCBPW87",
+            "name": "Spacer po lesie # Literatura",
+            "owner": "TomekS1976",
+            "value": 16.817758,
+            "favorite_points": 4
+        },
+        {
+            "id": 10589104,
+            "code": "GCBX7KY",
+            "name": "Zawór kulowy 2.0",
+            "owner": "EbebPL",
+            "value": 16.817758,
+            "favorite_points": 4
+        },
+        {
+            "id": 10582905,
+            "code": "GCBX15Z",
+            "name": "Błonia Krakowskie ",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 16.746452,
+            "favorite_points": 12
+        },
+        {
+            "id": 10471292,
+            "code": "GCBR91H",
+            "name": "(NIE) punkt przecięcia",
+            "owner": "pocztapp",
+            "value": 16.278554,
+            "favorite_points": 6
+        },
+        {
+            "id": 10373716,
+            "code": "GCBN0FY",
+            "name": "Buk-Sła-Bol",
+            "owner": "WUJCIAS",
+            "value": 15.821692,
+            "favorite_points": 3
+        },
+        {
+            "id": 10429274,
+            "code": "GCBPWA4",
+            "name": "Spacer po lesie # Glichowiec",
+            "owner": "TomekS1976",
+            "value": 15.821692,
+            "favorite_points": 3
+        },
+        {
+            "id": 10472438,
+            "code": "GCBRA7G",
+            "name": "Challenge Dla Statsiarzy - Mystery Matrix",
+            "owner": "kluczdoskarbu",
+            "value": 15.821692,
+            "favorite_points": 3
+        },
+        {
+            "id": 10311897,
+            "code": "GCBJY5R",
+            "name": "Kolarstwo grawitacyjne: slopestyle",
+            "owner": "EbebPL",
+            "value": 15.364171,
+            "favorite_points": 6
+        },
+        {
+            "id": 10333337,
+            "code": "GCBKMFC",
+            "name": "GPZ LAB - Bonus",
+            "owner": "najlepsi<3",
+            "value": 15.003571,
+            "favorite_points": 2
+        },
+        {
+            "id": 10684880,
+            "code": "GCC0E9F",
+            "name": "Cmentarz choleryczny - Golkowice",
+            "owner": "pocztapp",
+            "value": 15.003571,
+            "favorite_points": 2
+        },
+        {
+            "id": 10341169,
+            "code": "GCBKXM1",
+            "name": "Skawińskie challenge - ludna wyspa",
+            "owner": "holoskawina",
+            "value": 15.003571,
+            "favorite_points": 2
+        },
+        {
+            "id": 10484965,
+            "code": "GCBRQ8K",
+            "name": "Żabi mostek",
+            "owner": "Pandemiax",
+            "value": 15.003571,
+            "favorite_points": 2
+        },
+        {
+            "id": 10587464,
+            "code": "GCBX5Y1",
+            "name": "The Lost Treasure of Błonia",
+            "owner": "Milk_Bandit",
+            "value": 14.929366,
+            "favorite_points": 11
+        },
+        {
+            "id": 10285351,
+            "code": "GCBJ1HE",
+            "name": "Olkuski Rynek - Lab Cache Bonus",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 14.698581,
+            "favorite_points": 8
+        },
+        {
+            "id": 10370799,
+            "code": "GCBMXEV",
+            "name": "Dolne Koszary",
+            "owner": "Einsztein27",
+            "value": 14.698581,
+            "favorite_points": 8
+        },
+        {
+            "id": 10596738,
+            "code": "GCBXFJ6",
+            "name": "Zawór kulowy 2.1",
+            "owner": "EbebPL",
+            "value": 13.811784,
+            "favorite_points": 4
+        },
+        {
+            "id": 10272172,
+            "code": "GCBHJVA",
+            "name": "Gmina BISKUPICE tour #2 - Sułów",
+            "owner": "Peter880",
+            "value": 13.684176,
+            "favorite_points": 3
+        },
+        {
+            "id": 10367524,
+            "code": "GCBMT26",
+            "name": "Kryspinów - to tu!",
+            "owner": "EkaSyr_Mantis",
+            "value": 13.684176,
+            "favorite_points": 3
+        },
+        {
+            "id": 10583661,
+            "code": "GCBX1ZB",
+            "name": "NIEDŹWIEDŹ WOJTEK",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 13.170208,
+            "favorite_points": 7
+        },
+        {
+            "id": 10270833,
+            "code": "GCBHHE4",
+            "name": "Jurajski Ocean przy Dworcu ( PL / EN )",
+            "owner": "barucci",
+            "value": 13.068596,
+            "favorite_points": 25
+        },
+        {
+            "id": 10269313,
+            "code": "GCBHFW3",
+            "name": "Kolej wąskotorowa Bukowno - Bolesław",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 12.680497,
+            "favorite_points": 4
+        },
+        {
+            "id": 10268391,
+            "code": "GCBHEXB",
+            "name": "Klasztor Franciszkanów",
+            "owner": "pocztapp",
+            "value": 12.065737,
+            "favorite_points": 8
+        },
+        {
+            "id": 10412390,
+            "code": "GCBP9QF",
+            "name": "Spacer po lesie # Brzoza",
+            "owner": "TomekS1976",
+            "value": 12.05816,
+            "favorite_points": 3
+        },
+        {
+            "id": 10430237,
+            "code": "GCBPXA6",
+            "name": "Spacer po lesie # Korzenie",
+            "owner": "TomekS1976",
+            "value": 12.05816,
+            "favorite_points": 3
+        },
+        {
+            "id": 10355685,
+            "code": "GCBMCQ9",
+            "name": "‎‎G‎raj ‌D‌alej",
+            "owner": "Milk_Bandit",
+            "value": 12.05816,
+            "favorite_points": 3
+        },
+        {
+            "id": 10342290,
+            "code": "GCBKYT6",
+            "name": "Skawińskie challenge - sprzęt wspinaczkowy",
+            "owner": "holoskawina",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10293686,
+            "code": "GCBJA7A",
+            "name": "Dolina Raby",
+            "owner": "Krzosz",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10521120,
+            "code": "GCBTYWX",
+            "name": "✨👾Sekret Andrychowskiego Parku🏞️",
+            "owner": "GIKONEK",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10304650,
+            "code": "GCBJNM0",
+            "name": "Jakie fałdy?",
+            "owner": "Coralgol",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10387628,
+            "code": "GCBNEZP",
+            "name": "Konkrecja vs synkrecja. Marglista vs krzemionkowa.",
+            "owner": "Coralgol",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10195075,
+            "code": "GCBF0KA",
+            "name": "Sunday Matrix Challenge",
+            "owner": "kranfagel",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10343305,
+            "code": "GCBKZVY",
+            "name": "Skawińskie challenge - trudne multaki",
+            "owner": "holoskawina",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10567613,
+            "code": "GCBWG8N",
+            "name": "Paryski Słup Eiffla",
+            "owner": "karmati",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10586534,
+            "code": "GCBX4Z1",
+            "name": "Krakoskie Challenge, Hi! Five Europe, Malta",
+            "owner": "m2mPL",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10557311,
+            "code": "GCBW5HB",
+            "name": "Malowanki Justynki",
+            "owner": "dami70",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10435649,
+            "code": "GCBQ2YR",
+            "name": "Woda i ogień",
+            "owner": "TomPL",
+            "value": 11.761823,
+            "favorite_points": 2
+        },
+        {
+            "id": 10383411,
+            "code": "GCBNAJN",
+            "name": "sucha retencja #10 - koryto rzeki",
+            "owner": "pocztapp",
+            "value": 11.721188,
+            "favorite_points": 4
+        },
+        {
+            "id": 10425014,
+            "code": "GCBPPWP",
+            "name": "Doktor i Sebastian - siódme notatki",
+            "owner": "daksya",
+            "value": 11.186005,
+            "favorite_points": 5
+        },
+        {
+            "id": 10411378,
+            "code": "GCBP8NV",
+            "name": "Z widokiem na ptaki 3: puzzle",
+            "owner": "EbebPL",
+            "value": 10.897276,
+            "favorite_points": 4
+        },
+        {
+            "id": 10411111,
+            "code": "GCBP8D7",
+            "name": "Z widokiem na ptaki 1: rozgrzewka",
+            "owner": "EbebPL",
+            "value": 10.897276,
+            "favorite_points": 4
+        },
+        {
+            "id": 10418885,
+            "code": "GCBPGG0",
+            "name": "Z widokiem na ptaki 6: bajka",
+            "owner": "EbebPL",
+            "value": 10.897276,
+            "favorite_points": 4
+        },
+        {
+            "id": 10413402,
+            "code": "GCBPAT4",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 2",
+            "owner": "TomekS1976",
+            "value": 10.778929,
+            "favorite_points": 3
+        },
+        {
+            "id": 10413708,
+            "code": "GCBPB40",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 4",
+            "owner": "TomekS1976",
+            "value": 10.778929,
+            "favorite_points": 3
+        },
+        {
+            "id": 10338038,
+            "code": "GCBKTC1",
+            "name": "Skawińskie challenge - Kraków bez krowy",
+            "owner": "holoskawina",
+            "value": 10.778929,
+            "favorite_points": 3
+        },
+        {
+            "id": 10413745,
+            "code": "GCBPB56",
+            "name": "Spacer po lesie # Potężna sosna",
+            "owner": "TomekS1976",
+            "value": 10.778929,
+            "favorite_points": 3
+        },
+        {
+            "id": 10652900,
+            "code": "GCBZC0W",
+            "name": "Krowa na Bielansach",
+            "owner": "kranfagel",
+            "value": 10.778929,
+            "favorite_points": 3
+        },
+        {
+            "id": 10684804,
+            "code": "GCC0E71",
+            "name": "Golkowice Górka",
+            "owner": "pocztapp",
+            "value": 10.778929,
+            "favorite_points": 3
+        },
+        {
+            "id": 10314501,
+            "code": "GCBK0WR",
+            "name": "Kolarstwo grawitacyjne: enduro",
+            "owner": "EbebPL",
+            "value": 10.627856,
+            "favorite_points": 5
+        },
+        {
+            "id": 10298342,
+            "code": "GCBJF2G",
+            "name": "Do diabła z tym AI! #59",
+            "owner": "Emson_",
+            "value": 10.415816,
+            "favorite_points": 9
+        },
+        {
+            "id": 10298333,
+            "code": "GCBJF27",
+            "name": "Do diabła z tym AI! #54",
+            "owner": "Emson_",
+            "value": 10.415816,
+            "favorite_points": 9
+        },
+        {
+            "id": 10688672,
+            "code": "GCC0J7T",
+            "name": "Gaik - Tonie #3",
+            "owner": "Krjomi",
+            "value": 10.181902,
+            "favorite_points": 4
+        },
+        {
+            "id": 10291586,
+            "code": "GCBJ81J",
+            "name": "MEMORIES",
+            "owner": "Leire8",
+            "value": 10.066119,
+            "favorite_points": 17
+        },
+        {
+            "id": 10344030,
+            "code": "GCBM0KA",
+            "name": "Blue #K1",
+            "owner": "najlepsi<3",
+            "value": 10.042319,
+            "favorite_points": 7
+        },
+        {
+            "id": 10402207,
+            "code": "GCBNZ50",
+            "name": "Blue #M54",
+            "owner": "najlepsi<3",
+            "value": 9.845937,
+            "favorite_points": 6
+        },
+        {
+            "id": 10608244,
+            "code": "GCBXWHB",
+            "name": "Zagadka Smokobrodego",
+            "owner": "Milk_Bandit",
+            "value": 9.745881,
+            "favorite_points": 3
+        },
+        {
+            "id": 10569498,
+            "code": "GCBWJ7F",
+            "name": "Między Liśćmi Ruczaju #3",
+            "owner": "Ziemniaczek574",
+            "value": 9.745881,
+            "favorite_points": 3
+        },
+        {
+            "id": 10325718,
+            "code": "GCBKCHK",
+            "name": "Śmierdzi bomba",
+            "owner": "GEOFOXPL",
+            "value": 9.745881,
+            "favorite_points": 3
+        },
+        {
+            "id": 10623322,
+            "code": "GCBYC7Q",
+            "name": "¿Solo 을 위한 πολύγλωσσους;",
+            "owner": "stara_baba",
+            "value": 9.676933,
+            "favorite_points": 2
+        },
+        {
+            "id": 10339001,
+            "code": "GCBKVC3",
+            "name": "Jakie konkrecje?",
+            "owner": "Coralgol",
+            "value": 9.676933,
+            "favorite_points": 2
+        },
+        {
+            "id": 10686655,
+            "code": "GCC0G4Q",
+            "name": "Golkowice Działki",
+            "owner": "pocztapp",
+            "value": 9.676933,
+            "favorite_points": 2
+        },
+        {
+            "id": 10688660,
+            "code": "GCC0J7D",
+            "name": "Gaik - Tonie #2",
+            "owner": "Krjomi",
+            "value": 9.554889,
+            "favorite_points": 4
+        },
+        {
+            "id": 10289453,
+            "code": "GCBJ5TR",
+            "name": "Morskie Oko Virtual Reward 5.0",
+            "owner": "Fishu",
+            "value": 9.504978,
+            "favorite_points": 6
+        },
+        {
+            "id": 10294359,
+            "code": "GCBJAY1",
+            "name": "Skawińskie challenge - śląskie kopalnie",
+            "owner": "holoskawina",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10451874,
+            "code": "GCBQKV5",
+            "name": "Skawińskie challenge - morskie pomorskie",
+            "owner": "holoskawina",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10455791,
+            "code": "GCBQQXG",
+            "name": "Kosoff jeszcze TEN!",
+            "owner": "najlepsi<3",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10547837,
+            "code": "GCBVVNQ",
+            "name": "Spacer po parku #3",
+            "owner": "MichuCache",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10658194,
+            "code": "GCBZHGM",
+            "name": "Challenge Dla Statsiarzy - 😎 Cool Matrix 😎",
+            "owner": "kluczdoskarbu",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10678754,
+            "code": "GCC07XW",
+            "name": "Bżoza",
+            "owner": "Milk_Bandit",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10682800,
+            "code": "GCC0C4C",
+            "name": "Gmina BISKUPICE tour #5 - Tomaszkowice",
+            "owner": "pocztapp",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10701217,
+            "code": "GCC109F",
+            "name": "Gmina BISKUPICE tour #6 - Łazany",
+            "owner": "Peter880",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10714857,
+            "code": "GCC1EFF",
+            "name": "Bez kozery powiem pińcet jeden",
+            "owner": "karmati",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10719474,
+            "code": "GCC1K9D",
+            "name": "Suchy Jar (Kanar) - zwykła petka",
+            "owner": "daksya",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10451879,
+            "code": "GCBQKVA",
+            "name": "Skawińskie challenge - podlaskie lasy",
+            "owner": "holoskawina",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10508746,
+            "code": "GCBTH0Q",
+            "name": "Parking w drodze na Łysulę",
+            "owner": "i85q",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10549173,
+            "code": "GCBVX2V",
+            "name": "Punkt widokowy Wójtowa",
+            "owner": "MichuCache",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10660901,
+            "code": "GCBZMAZ",
+            "name": "Przełęcz Jama",
+            "owner": "Quercus_Team",
+            "value": 9.452865,
+            "favorite_points": 1
+        },
+        {
+            "id": 10515737,
+            "code": "GCBTR98",
+            "name": "To se nevrátí",
+            "owner": "barucci",
+            "value": 9.000782,
+            "favorite_points": 4
+        },
+        {
+            "id": 10264228,
+            "code": "GCBHAJ2",
+            "name": "Fiku-wymyku",
+            "owner": "EbebPL",
+            "value": 9.000782,
+            "favorite_points": 4
+        },
+        {
+            "id": 10346049,
+            "code": "GCBM2PE",
+            "name": "stara czwórka ",
+            "owner": "pocztapp",
+            "value": 8.894004,
+            "favorite_points": 3
+        },
+        {
+            "id": 10636845,
+            "code": "GCBYV9Z",
+            "name": "Geomemory",
+            "owner": "husiaxx",
+            "value": 8.894004,
+            "favorite_points": 3
+        },
+        {
+            "id": 10364812,
+            "code": "GCBMP7P",
+            "name": "Niebieskim na Brzankę #11",
+            "owner": "Emson_",
+            "value": 8.745303,
+            "favorite_points": 7
+        },
+        {
+            "id": 10298921,
+            "code": "GCBJFN6",
+            "name": "Do diabła z tym AI #40",
+            "owner": "Q_inka",
+            "value": 8.69541,
+            "favorite_points": 8
+        },
+        {
+            "id": 10560635,
+            "code": "GCBW90J",
+            "name": "Wapienne Zęby - Stylolit (PL/EN)",
+            "owner": "Bartek_X",
+            "value": 8.69257,
+            "favorite_points": 9
+        },
+        {
+            "id": 10618615,
+            "code": "GCBY7AX",
+            "name": "Save trees ",
+            "owner": "cosmic_virus",
+            "value": 8.315811,
+            "favorite_points": 7
+        },
+        {
+            "id": 10430278,
+            "code": "GCBPXBG",
+            "name": "Spacer po lesie # Toponimia",
+            "owner": "TomekS1976",
+            "value": 8.221717,
+            "favorite_points": 2
+        },
+        {
+            "id": 10430391,
+            "code": "GCBPXF5",
+            "name": "Spacer po lesie # Podmiejskie lasy",
+            "owner": "TomekS1976",
+            "value": 8.221717,
+            "favorite_points": 2
+        },
+        {
+            "id": 10430408,
+            "code": "GCBPXFP",
+            "name": "Spacer po lesie # Maliny",
+            "owner": "TomekS1976",
+            "value": 8.221717,
+            "favorite_points": 2
+        },
+        {
+            "id": 10578184,
+            "code": "GCBWW8N",
+            "name": "Pola 13",
+            "owner": "wiewiórka500",
+            "value": 8.221717,
+            "favorite_points": 2
+        },
+        {
+            "id": 9852997,
+            "code": "GCB3GMH",
+            "name": "Maszkaron \"Wynalazca\"",
+            "owner": "Gwiazdeczka_",
+            "value": 8.221717,
+            "favorite_points": 2
+        },
+        {
+            "id": 10526692,
+            "code": "GCBV4NM",
+            "name": "ku pamięci piekarni",
+            "owner": "dimidimi2",
+            "value": 8.221717,
+            "favorite_points": 2
+        },
+        {
+            "id": 10418552,
+            "code": "GCBPG58",
+            "name": "🐰 Uszaty Szlak #03 Ślad w Mchu",
+            "owner": "GhostDiamond",
+            "value": 8.179379,
+            "favorite_points": 3
+        },
+        {
+            "id": 10459646,
+            "code": "GCBQWXW",
+            "name": "Trójkąt Bermudzki - Bonus Lab",
+            "owner": "cygan76",
+            "value": 8.179379,
+            "favorite_points": 3
+        },
+        {
+            "id": 10688935,
+            "code": "GCC0JG9",
+            "name": "Gaik - Tonie #15",
+            "owner": "Krjomi",
+            "value": 8.179379,
+            "favorite_points": 3
+        },
+        {
+            "id": 10583310,
+            "code": "GCBX1K1",
+            "name": "Laby to ZUO - Bonus",
+            "owner": "Milk_Bandit",
+            "value": 8.179379,
+            "favorite_points": 3
+        },
+        {
+            "id": 10298361,
+            "code": "GCBJF34",
+            "name": "Do diabła z tym AI! #66",
+            "owner": "Emson_",
+            "value": 7.926577,
+            "favorite_points": 7
+        },
+        {
+            "id": 10372520,
+            "code": "GCBMZ8B",
+            "name": "Blue #M22",
+            "owner": "najlepsi<3",
+            "value": 7.878386,
+            "favorite_points": 5
+        },
+        {
+            "id": 10315564,
+            "code": "GCBK202",
+            "name": "Do diabła z tym AI #49",
+            "owner": "Q_inka",
+            "value": 7.745325,
+            "favorite_points": 7
+        },
+        {
+            "id": 10346417,
+            "code": "GCBM33A",
+            "name": "A po tiramisu chodziłem na drzewa",
+            "owner": "najlepsi<3",
+            "value": 7.571248,
+            "favorite_points": 3
+        },
+        {
+            "id": 10457650,
+            "code": "GCBQTVF",
+            "name": "Kolory #02 Czarny",
+            "owner": "GhostDiamond",
+            "value": 7.147769,
+            "favorite_points": 2
+        },
+        {
+            "id": 10685226,
+            "code": "GCC0EMM",
+            "name": "The Secrets of Wawel – Sekrety Wawelu",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 7.147769,
+            "favorite_points": 2
+        },
+        {
+            "id": 10429838,
+            "code": "GCBPWXA",
+            "name": "Z widokiem na ptaki 9: słuchowisko",
+            "owner": "EbebPL",
+            "value": 7.147769,
+            "favorite_points": 2
+        },
+        {
+            "id": 10688851,
+            "code": "GCC0JDJ",
+            "name": "Gaik - Tonie #6",
+            "owner": "Krjomi",
+            "value": 7.047421,
+            "favorite_points": 3
+        },
+        {
+            "id": 10381512,
+            "code": "GCBN8KD",
+            "name": "Elven Trail #16: Eärendil",
+            "owner": "EkaSyr_Mantis",
+            "value": 7.047421,
+            "favorite_points": 3
+        },
+        {
+            "id": 10517574,
+            "code": "GCBTV6G",
+            "name": "Wokół Błoń 360° 🌿",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 6.97854,
+            "favorite_points": 4
+        },
+        {
+            "id": 10258072,
+            "code": "GCBH45F",
+            "name": "Kapliczka słupowa ",
+            "owner": "Krecik40",
+            "value": 6.678568,
+            "favorite_points": 4
+        },
+        {
+            "id": 10688896,
+            "code": "GCC0JF1",
+            "name": "Gaik - Tonie #12",
+            "owner": "Krjomi",
+            "value": 6.591479,
+            "favorite_points": 3
+        },
+        {
+            "id": 10414551,
+            "code": "GCBPC06",
+            "name": "Z widokiem na ptaki 5: rymowanka",
+            "owner": "EbebPL",
+            "value": 6.591479,
+            "favorite_points": 3
+        },
+        {
+            "id": 10379427,
+            "code": "GCBN6E5",
+            "name": "¿?",
+            "owner": "PL_MASA",
+            "value": 6.322376,
+            "favorite_points": 2
+        },
+        {
+            "id": 10451306,
+            "code": "GCBQK7V",
+            "name": "3000",
+            "owner": "Team_SirWonski",
+            "value": 6.322376,
+            "favorite_points": 2
+        },
+        {
+            "id": 10415164,
+            "code": "GCBPCKZ",
+            "name": "Spacer po lesie # Pod górkę",
+            "owner": "TomekS1976",
+            "value": 6.322376,
+            "favorite_points": 2
+        },
+        {
+            "id": 10418573,
+            "code": "GCBPG5Y",
+            "name": "🐰 Uszaty Szlak #08 Zaginiony Trop",
+            "owner": "GhostDiamond",
+            "value": 6.322376,
+            "favorite_points": 2
+        },
+        {
+            "id": 10466477,
+            "code": "GCBR417",
+            "name": "Ksenolity w granicie – Muzyczna Ławka w Zakopanem",
+            "owner": "Aaquist",
+            "value": 6.149934,
+            "favorite_points": 4
+        },
+        {
+            "id": 10421585,
+            "code": "GCBPKA3",
+            "name": "Babica 728m",
+            "owner": "seba54",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10409176,
+            "code": "GCBP6CT",
+            "name": "Challenge Dla Statsiarzy - Mystery Maniac",
+            "owner": "kluczdoskarbu",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10196929,
+            "code": "GCBF2H4",
+            "name": "Skawińskie challenge - lubię Lublin",
+            "owner": "holoskawina",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10451878,
+            "code": "GCBQKV9",
+            "name": "Skawińskie challenge - łódź w Łodzi",
+            "owner": "holoskawina",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10451876,
+            "code": "GCBQKV7",
+            "name": "Skawińskie challenge - lotniska",
+            "owner": "holoskawina",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10537273,
+            "code": "GCBVFNZ",
+            "name": "Jaszczurowa Góra 753m",
+            "owner": "seba54",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10568832,
+            "code": "GCBWHH0",
+            "name": "🐪Jak wielbłąd Sar zapadł w sen",
+            "owner": "Anhedonia669",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10650454,
+            "code": "GCBZ9EZ",
+            "name": "Hold as one!",
+            "owner": "szybki_J",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10592518,
+            "code": "GCBXB62",
+            "name": "Challenge - Czy zawsze masz pełny zasięg?",
+            "owner": "PL_MASA",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10451881,
+            "code": "GCBQKVC",
+            "name": "Skawińskie challenge - biało-czerwona flaga",
+            "owner": "holoskawina",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10451884,
+            "code": "GCBQKVF",
+            "name": "Skawińskie challenge - prywatne województwa",
+            "owner": "holoskawina",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10581492,
+            "code": "GCBWZPC",
+            "name": "Mały kawałek wielkiej historii",
+            "owner": "xMt",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10329929,
+            "code": "GCBKGYE",
+            "name": "Wieża widokowa-Witów",
+            "owner": "Dorian126",
+            "value": 6.149032,
+            "favorite_points": 1
+        },
+        {
+            "id": 10283171,
+            "code": "GCBHZ94",
+            "name": "Do Diabła z tym AI #14",
+            "owner": "TomekS1976",
+            "value": 5.984523,
+            "favorite_points": 6
+        },
+        {
+            "id": 9880893,
+            "code": "GCB4END",
+            "name": "Terenowela #30 - Regiony poza szlakiem challenge",
+            "owner": "Dominisia_krk",
+            "value": 5.83647,
+            "favorite_points": 3
+        },
+        {
+            "id": 9880823,
+            "code": "GCB4EK5",
+            "name": "Terenowela #09",
+            "owner": "Dominisia_krk",
+            "value": 5.698913,
+            "favorite_points": 4
+        },
+        {
+            "id": 10413344,
+            "code": "GCBPAQ8",
+            "name": "Spacer po lesie # Bobry",
+            "owner": "TomekS1976",
+            "value": 5.668095,
+            "favorite_points": 2
+        },
+        {
+            "id": 10413767,
+            "code": "GCBPB5X",
+            "name": "CHAŁTCOROWO-HARDKOROWA SERIA # 5",
+            "owner": "TomekS1976",
+            "value": 5.668095,
+            "favorite_points": 2
+        },
+        {
+            "id": 10521566,
+            "code": "GCBTZB9",
+            "name": "Kanonierzy",
+            "owner": "daksya",
+            "value": 5.668095,
+            "favorite_points": 2
+        },
+        {
+            "id": 10365822,
+            "code": "GCBMQ99",
+            "name": "SZKOŁA - CHEMIA",
+            "owner": "Milk_Bandit",
+            "value": 5.520371,
+            "favorite_points": 3
+        },
+        {
+            "id": 10290085,
+            "code": "GCBJ6F5",
+            "name": "Bania w Tarnowie",
+            "owner": "Emson_",
+            "value": 5.520371,
+            "favorite_points": 3
+        },
+        {
+            "id": 10522373,
+            "code": "GCBV06A",
+            "name": "Skwer Kory",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 5.396896,
+            "favorite_points": 6
+        },
+        {
+            "id": 10402200,
+            "code": "GCBNZ4R",
+            "name": "Blue #M52",
+            "owner": "najlepsi<3",
+            "value": 5.309569,
+            "favorite_points": 4
+        },
+        {
+            "id": 10372380,
+            "code": "GCBMZ3V",
+            "name": "Blue #M1",
+            "owner": "najlepsi<3",
+            "value": 5.309569,
+            "favorite_points": 4
+        },
+        {
+            "id": 10390005,
+            "code": "GCBNHEC",
+            "name": "Odsłonięcie na Czerwieńcu",
+            "owner": "1990ds",
+            "value": 5.236779,
+            "favorite_points": 3
+        },
+        {
+            "id": 10415174,
+            "code": "GCBPCM9",
+            "name": "Spacer po lesie # Punkt widokowy",
+            "owner": "TomekS1976",
+            "value": 5.13666,
+            "favorite_points": 2
+        },
+        {
+            "id": 10275191,
+            "code": "GCBHNZP",
+            "name": "Brak danych #2",
+            "owner": "Team_SirWonski",
+            "value": 5.13666,
+            "favorite_points": 2
+        },
+        {
+            "id": 10466996,
+            "code": "GCBR4HZ",
+            "name": "Kolory #03 Pomarańczowy",
+            "owner": "GhostDiamond",
+            "value": 5.13666,
+            "favorite_points": 2
+        },
+        {
+            "id": 10523047,
+            "code": "GCBV0X2",
+            "name": "uroczysko Kantorowice ",
+            "owner": "Lunciax",
+            "value": 5.13666,
+            "favorite_points": 2
+        },
+        {
+            "id": 10298905,
+            "code": "GCBJFMN",
+            "name": "Do diabła z tym AI #30",
+            "owner": "Q_inka",
+            "value": 5.070353,
+            "favorite_points": 5
+        },
+        {
+            "id": 10327386,
+            "code": "GCBKE9D",
+            "name": "Do diabła z tym AI #92",
+            "owner": "Q_inka",
+            "value": 4.733076,
+            "favorite_points": 5
+        },
+        {
+            "id": 10406780,
+            "code": "GCBP3XG",
+            "name": "najlepsi<3 jeszcze ten",
+            "owner": "Milk_Bandit",
+            "value": 4.696415,
+            "favorite_points": 2
+        },
+        {
+            "id": 10418562,
+            "code": "GCBPG5J",
+            "name": "🐰 Uszaty Szlak #06 Cień w Lesie",
+            "owner": "GhostDiamond",
+            "value": 4.696415,
+            "favorite_points": 2
+        },
+        {
+            "id": 10418567,
+            "code": "GCBPG5Q",
+            "name": "🐰 Uszaty Szlak #07 Nocny Skok",
+            "owner": "GhostDiamond",
+            "value": 4.696415,
+            "favorite_points": 2
+        },
+        {
+            "id": 10454655,
+            "code": "GCBQPPW",
+            "name": "Kolory  #01 Czerwony",
+            "owner": "GhostDiamond",
+            "value": 4.696415,
+            "favorite_points": 2
+        },
+        {
+            "id": 10516205,
+            "code": "GCBTRRB",
+            "name": "Kosiarz z Sandowiczki",
+            "owner": "LexCuber",
+            "value": 4.696415,
+            "favorite_points": 2
+        },
+        {
+            "id": 10341894,
+            "code": "GCBKYCD",
+            "name": "Gmina BISKUPICE tour #3 - Jawczyce",
+            "owner": "Peter880",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10533513,
+            "code": "GCBVBRN",
+            "name": "🪐💧Planetary Geology on Earth – Echoes of Water ",
+            "owner": "Anhedonia669",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10694173,
+            "code": "GCC0QZ8",
+            "name": "Kolory #07 Różowy",
+            "owner": "GhostDiamond",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10711798,
+            "code": "GCC1B9T",
+            "name": "Kolory #10 Złoty",
+            "owner": "GhostDiamond",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10261609,
+            "code": "GCBH7VJ",
+            "name": "Gmina BISKUPICE tour #1 - Biskupice",
+            "owner": "pocztapp",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10420039,
+            "code": "GCBPHP7",
+            "name": "Smrekowica 901m",
+            "owner": "seba54",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10573579,
+            "code": "GCBWPF4",
+            "name": "Młyn w Woli Filipowskiej",
+            "owner": "marekijacek",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10603977,
+            "code": "GCBXQ3P",
+            "name": "Muczmyy! – Challenge Cache",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 4.558606,
+            "favorite_points": 1
+        },
+        {
+            "id": 10381510,
+            "code": "GCBN8KB",
+            "name": "Elven Trail #15: Turgon",
+            "owner": "EkaSyr_Mantis",
+            "value": 4.537577,
+            "favorite_points": 3
+        },
+        {
+            "id": 10298918,
+            "code": "GCBJFN3",
+            "name": "Do diabła z tym AI #39",
+            "owner": "Q_inka",
+            "value": 4.437889,
+            "favorite_points": 5
+        },
+        {
+            "id": 10344133,
+            "code": "GCBM0PM",
+            "name": "Blue #K15",
+            "owner": "najlepsi<3",
+            "value": 4.344255,
+            "favorite_points": 3
+        },
+        {
+            "id": 10688942,
+            "code": "GCC0JGG",
+            "name": "Gaik - Tonie #16",
+            "owner": "Krjomi",
+            "value": 4.325726,
+            "favorite_points": 2
+        },
+        {
+            "id": 10506365,
+            "code": "GCBTEGY",
+            "name": "Strach to iluzja #2",
+            "owner": "najlepsi<3",
+            "value": 4.325726,
+            "favorite_points": 2
+        },
+        {
+            "id": 10509509,
+            "code": "GCBTHTB",
+            "name": "Wieża widokowa",
+            "owner": "Probezecik",
+            "value": 4.325726,
+            "favorite_points": 2
+        },
+        {
+            "id": 10344060,
+            "code": "GCBM0M9",
+            "name": "Blue #K5",
+            "owner": "najlepsi<3",
+            "value": 4.166741,
+            "favorite_points": 3
+        },
+        {
+            "id": 9880903,
+            "code": "GCB4ENQ",
+            "name": "Terenowela #35 - Górska wyprawa challenge",
+            "owner": "Dominisia_krk",
+            "value": 4.166741,
+            "favorite_points": 3
+        },
+        {
+            "id": 10395722,
+            "code": "GCBNQCT",
+            "name": "Bonus do Labów Odkryj Chełmek w 5 krokach #2",
+            "owner": "Martynka371",
+            "value": 4.009307,
+            "favorite_points": 2
+        },
+        {
+            "id": 10442139,
+            "code": "GCBQ9P4",
+            "name": "Strach to iluzja",
+            "owner": "najlepsi<3",
+            "value": 3.851965,
+            "favorite_points": 3
+        },
+        {
+            "id": 10381490,
+            "code": "GCBN8JP",
+            "name": "Elven Trail #06: Finrod",
+            "owner": "EkaSyr_Mantis",
+            "value": 3.851965,
+            "favorite_points": 3
+        },
+        {
+            "id": 10027474,
+            "code": "GCB9C6V",
+            "name": "31/7 Challenge - stacja piąta",
+            "owner": "piechurek7",
+            "value": 3.736047,
+            "favorite_points": 2
+        },
+        {
+            "id": 10569516,
+            "code": "GCBWJ82",
+            "name": "Między Liśćmi Ruczaju #4",
+            "owner": "Ziemniaczek574",
+            "value": 3.736047,
+            "favorite_points": 2
+        },
+        {
+            "id": 10457494,
+            "code": "GCBQTNE",
+            "name": "Czołem Panie Generale",
+            "owner": "Hiszpania145",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10582258,
+            "code": "GCBX0G3",
+            "name": "Krakoskie Challenge, Hi! Five Europe, Austria.",
+            "owner": "Perla09",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10586353,
+            "code": "GCBX4R6",
+            "name": "Krakoskie Challenge - Hi! Five Europe, Hungary",
+            "owner": "Q_inka",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10652514,
+            "code": "GCBZBKD",
+            "name": "Hold as a champion!",
+            "owner": "szybki_J",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10698062,
+            "code": "GCC0X0P",
+            "name": "Kolory #08 Granatowy",
+            "owner": "GhostDiamond",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10650452,
+            "code": "GCBZ9EX",
+            "name": "Hold as long as you can!",
+            "owner": "szybki_J",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10422492,
+            "code": "GCBPM8B",
+            "name": "Dziwna niedokończona chatka",
+            "owner": "pochec100",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10451882,
+            "code": "GCBQKVD",
+            "name": "Skawińskie challenge - potężna 3",
+            "owner": "holoskawina",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10458301,
+            "code": "GCBQVGF",
+            "name": "Prom Rzeczny Jeziorzany",
+            "owner": "wojtekm462",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10456345,
+            "code": "GCBQRFC",
+            "name": "Ostatnia kładka na Białej ( S -> N )",
+            "owner": "xMt",
+            "value": 3.622316,
+            "favorite_points": 1
+        },
+        {
+            "id": 10283129,
+            "code": "GCBHZ7R",
+            "name": "Do Diabła z tym AI #4",
+            "owner": "TomekS1976",
+            "value": 3.592161,
+            "favorite_points": 4
+        },
+        {
+            "id": 10683301,
+            "code": "GCC0CMH",
+            "name": "Gaik - Tonie #1",
+            "owner": "Krjomi",
+            "value": 3.497675,
+            "favorite_points": 2
+        },
+        {
+            "id": 9880874,
+            "code": "GCB4EMT",
+            "name": "Terenowela #23 - Park Jurajski challenge",
+            "owner": "Dominisia_krk",
+            "value": 3.497675,
+            "favorite_points": 2
+        },
+        {
+            "id": 10617739,
+            "code": "GCBY6DM",
+            "name": "jakoooo",
+            "owner": "Daaria14",
+            "value": 3.497675,
+            "favorite_points": 2
+        },
+        {
+            "id": 10367193,
+            "code": "GCBMRPG",
+            "name": "Na Grapie ",
+            "owner": "kubik002",
+            "value": 3.497675,
+            "favorite_points": 2
+        },
+        {
+            "id": 10372376,
+            "code": "GCBMZ3P",
+            "name": "Blue #K44",
+            "owner": "najlepsi<3",
+            "value": 3.459926,
+            "favorite_points": 3
+        },
+        {
+            "id": 10283152,
+            "code": "GCBHZ8G",
+            "name": "Do Diabła z tym AI #10",
+            "owner": "TomekS1976",
+            "value": 3.433531,
+            "favorite_points": 4
+        },
+        {
+            "id": 10282874,
+            "code": "GCBHYZH",
+            "name": "Do Diabła z tym AI #90",
+            "owner": "Anderith",
+            "value": 3.359358,
+            "favorite_points": 4
+        },
+        {
+            "id": 10340297,
+            "code": "GCBKWPX",
+            "name": "Skawińskie challenge - 5*5*5",
+            "owner": "holoskawina",
+            "value": 3.005259,
+            "favorite_points": 1
+        }
+    ]
+}

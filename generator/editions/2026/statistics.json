@@ -132,6 +132,18 @@
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFoundPercent","country":"Poland","period_semantics":"current","comparable":false,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków"}},
     "display": {"title":"% Krakowa","unit":"znalezione kesze w Krakowie; profile z Polski, stan bieżący","top":20}
   },
+  "kesze-znalezienia": {
+    "source": {"kind":"project-gc-geocache-ranking","base_type":"TopLoggedGeocaches","country":"Poland","region":"Małopolskie","log_from":"2026-01-01","log_to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Najczęściej znajdowane kesze","unit":"znalezienia w Małopolsce w 2026","top":6,"style":"bar"}
+  },
+  "kesze-znalezienia-2026": {
+    "source": {"kind":"project-gc-geocache-ranking","base_type":"TopLoggedGeocaches","country":"Poland","region":"Małopolskie","log_from":"2026-01-01","log_to":"2026-12-31","hidden_from":"2026-01-01","hidden_to":"2026-12-31","period_semantics":"log","comparable":true},
+    "display": {"title":"Znalezienia keszy z 2026","unit":"znalezienia w 2026 · kesze ukryte w 2026 w Małopolsce","top":6,"style":"bar"}
+  },
+  "kesze-wilson-2026": {
+    "source": {"kind":"project-gc-geocache-ranking","base_type":"TopFavWilson","country":"Poland","region":"Małopolskie","hidden_from":"2026-01-01","hidden_to":"2026-12-31","period_semantics":"current-hidden-cohort","comparable":false},
+    "display": {"title":"Top kesze 2026 (Wilson)","unit":"kesze ukryte w 2026 w Małopolsce · aktualny wynik Wilsona i FP","top":10,"per_slide":5,"style":"list"}
+  },
   "eventy-region": {
     "comparison": true,
     "source": {

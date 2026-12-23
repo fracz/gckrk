@@ -1,0 +1,2121 @@
+{
+    "source": {
+        "kind": "project-gc-geocache-ranking",
+        "base_type": "TopLoggedGeocaches",
+        "country": "Poland",
+        "region": "Małopolskie",
+        "log_from": "2026-01-01",
+        "log_to": "2026-12-31",
+        "hidden_from": "2026-01-01",
+        "hidden_to": "2026-12-31",
+        "period_semantics": "log",
+        "comparable": true
+    },
+    "url": "https://project-gc.com/Statistics/TopLoggedGeocaches?filter_crc_country=Poland&filter_crc_region=Ma%C5%82opolskie&filter_ld_fromDate=2026-01-01&filter_ld_toDate=2026-12-31&filter_hd_fromDate=2026-01-01&filter_hd_toDate=2026-12-31&submit=Filter",
+    "generated_at": "2026-12-23T19:44:33+00:00",
+    "fetched_at": "2026-12-23T19:44:35+00:00",
+    "total": 1133,
+    "partial": true,
+    "rows": [
+        {
+            "id": 10055451,
+            "code": "GCBAAAA",
+            "name": "Rynek",
+            "owner": "kranfagel",
+            "value": 2094
+        },
+        {
+            "id": 9936936,
+            "code": "GCB6B08",
+            "name": "Wieże Katedry Wawelskiej",
+            "owner": "nemrodek",
+            "value": 797
+        },
+        {
+            "id": 10246807,
+            "code": "GCBGQE3",
+            "name": "Latarnia umarłych - Kapliczka św. Gertrudy",
+            "owner": "Milk_Bandit",
+            "value": 408
+        },
+        {
+            "id": 10246154,
+            "code": "GCBGPR1",
+            "name": "MNK - Sukiennice 2.0 [PL/EN]",
+            "owner": "holdasy",
+            "value": 255
+        },
+        {
+            "id": 10232240,
+            "code": "GCBG896",
+            "name": "Plac Inwalidów",
+            "owner": "Milk_Bandit",
+            "value": 159
+        },
+        {
+            "id": 10270833,
+            "code": "GCBHHE4",
+            "name": "Jurajski Ocean przy Dworcu ( PL / EN )",
+            "owner": "barucci",
+            "value": 151
+        },
+        {
+            "id": 10518340,
+            "code": "GCBTW07",
+            "name": "Krakow-Poland",
+            "owner": "NarutePower",
+            "value": 133
+        },
+        {
+            "id": 10518902,
+            "code": "GCBTWJB",
+            "name": "Auschwitz Birkenau",
+            "owner": "NarutePower",
+            "value": 124
+        },
+        {
+            "id": 10291586,
+            "code": "GCBJ81J",
+            "name": "MEMORIES",
+            "owner": "Leire8",
+            "value": 122
+        },
+        {
+            "id": 10522373,
+            "code": "GCBV06A",
+            "name": "Skwer Kory",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 103
+        },
+        {
+            "id": 10519418,
+            "code": "GCBTX40",
+            "name": "Trakt Solny w Wieliczce / Salt Route in Wieliczka ",
+            "owner": "pocztapp",
+            "value": 78
+        },
+        {
+            "id": 10507810,
+            "code": "GCBTG1H",
+            "name": "chodniczek górali",
+            "owner": "Blanka67_plakal",
+            "value": 73
+        },
+        {
+            "id": 10538034,
+            "code": "GCBVGFG",
+            "name": "ul. Dębnicka",
+            "owner": "michal0767",
+            "value": 69
+        },
+        {
+            "id": 10445400,
+            "code": "GCBQD3A",
+            "name": "ul. Stroma",
+            "owner": "stara_baba",
+            "value": 63
+        },
+        {
+            "id": 10460713,
+            "code": "GCBQY19",
+            "name": "fajna pompa wodna",
+            "owner": "Kot_Kremik",
+            "value": 63
+        },
+        {
+            "id": 10443969,
+            "code": "GCBQBK5",
+            "name": "The Liberator Mural (Hetmańska 4)",
+            "owner": "MPadison",
+            "value": 63
+        },
+        {
+            "id": 10434097,
+            "code": "GCBQ1AP",
+            "name": "II LO im. Króla Jana III Sobieskiego",
+            "owner": "Tassle_hoff",
+            "value": 63
+        },
+        {
+            "id": 10283198,
+            "code": "GCBHZA0",
+            "name": "Do Diabła z tym AI #19",
+            "owner": "TomekS1976",
+            "value": 62
+        },
+        {
+            "id": 10582905,
+            "code": "GCBX15Z",
+            "name": "Błonia Krakowskie ",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 61
+        },
+        {
+            "id": 10560635,
+            "code": "GCBW90J",
+            "name": "Wapienne Zęby - Stylolit (PL/EN)",
+            "owner": "Bartek_X",
+            "value": 61
+        },
+        {
+            "id": 10283148,
+            "code": "GCBHZ8C",
+            "name": "Do Diabła z tym AI #9",
+            "owner": "TomekS1976",
+            "value": 61
+        },
+        {
+            "id": 10283196,
+            "code": "GCBHZ9Y",
+            "name": "Do Diabła z tym AI #18",
+            "owner": "TomekS1976",
+            "value": 61
+        },
+        {
+            "id": 10571890,
+            "code": "GCBWMPM",
+            "name": "Kacpers carparking Paradise ",
+            "owner": "hmpsseekers",
+            "value": 60
+        },
+        {
+            "id": 10283152,
+            "code": "GCBHZ8G",
+            "name": "Do Diabła z tym AI #10",
+            "owner": "TomekS1976",
+            "value": 59
+        },
+        {
+            "id": 10283194,
+            "code": "GCBHZ9W",
+            "name": "Do Diabła z tym AI #17",
+            "owner": "TomekS1976",
+            "value": 59
+        },
+        {
+            "id": 10618615,
+            "code": "GCBY7AX",
+            "name": "Save trees ",
+            "owner": "cosmic_virus",
+            "value": 58
+        },
+        {
+            "id": 10283172,
+            "code": "GCBHZ95",
+            "name": "Do Diabła z tym AI #15",
+            "owner": "TomekS1976",
+            "value": 58
+        },
+        {
+            "id": 10283176,
+            "code": "GCBHZ99",
+            "name": "Do Diabła z tym AI #16",
+            "owner": "TomekS1976",
+            "value": 58
+        },
+        {
+            "id": 10282881,
+            "code": "GCBHYZR",
+            "name": "Do Diabła z tym AI #98",
+            "owner": "Anderith",
+            "value": 58
+        },
+        {
+            "id": 10538006,
+            "code": "GCBVGEK",
+            "name": "Budowniczym mistrzejowickiego kościoła ",
+            "owner": "Gieroy",
+            "value": 57
+        },
+        {
+            "id": 10535089,
+            "code": "GCBVDDG",
+            "name": "Zielona Budka ",
+            "owner": "Gieroy",
+            "value": 57
+        },
+        {
+            "id": 10283200,
+            "code": "GCBHZA2",
+            "name": "Do Diabła z tym AI #20",
+            "owner": "TomekS1976",
+            "value": 57
+        },
+        {
+            "id": 10283209,
+            "code": "GCBHZAB",
+            "name": "Do Diabła z tym AI #22",
+            "owner": "TomekS1976",
+            "value": 57
+        },
+        {
+            "id": 10283171,
+            "code": "GCBHZ94",
+            "name": "Do Diabła z tym AI #14",
+            "owner": "TomekS1976",
+            "value": 57
+        },
+        {
+            "id": 10298918,
+            "code": "GCBJFN3",
+            "name": "Do diabła z tym AI #39",
+            "owner": "Q_inka",
+            "value": 57
+        },
+        {
+            "id": 10282882,
+            "code": "GCBHYZT",
+            "name": "Do Diabła z tym AI #99",
+            "owner": "Anderith",
+            "value": 57
+        },
+        {
+            "id": 10282391,
+            "code": "GCBHYEZ",
+            "name": "Do Diabła z tym AI #34",
+            "owner": "Anderith",
+            "value": 57
+        },
+        {
+            "id": 10283161,
+            "code": "GCBHZ8T",
+            "name": "Do Diabła z tym AI #12",
+            "owner": "TomekS1976",
+            "value": 56
+        },
+        {
+            "id": 10315559,
+            "code": "GCBK1ZX",
+            "name": "Do diabła z tym AI #48",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10327372,
+            "code": "GCBKE8Z",
+            "name": "Do diabła z tym AI #52",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10315568,
+            "code": "GCBK206",
+            "name": "Do diabła z tym AI #50",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10298333,
+            "code": "GCBJF27",
+            "name": "Do diabła z tym AI! #54",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298336,
+            "code": "GCBJF2A",
+            "name": "Do diabła z tym AI! #55",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298337,
+            "code": "GCBJF2B",
+            "name": "Do diabła z tym AI! #56",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298338,
+            "code": "GCBJF2C",
+            "name": "Do diabła z tym AI! #57",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298921,
+            "code": "GCBJFN6",
+            "name": "Do diabła z tym AI #40",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10283206,
+            "code": "GCBHZA8",
+            "name": "Do Diabła z tym AI #21",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283130,
+            "code": "GCBHZ7T",
+            "name": "Do Diabła z tym AI #5",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283140,
+            "code": "GCBHZ84",
+            "name": "Do Diabła z tym AI #7",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283141,
+            "code": "GCBHZ85",
+            "name": "Do Diabła z tym AI #8",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283158,
+            "code": "GCBHZ8P",
+            "name": "Do Diabła z tym AI #11",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283230,
+            "code": "GCBHZB1",
+            "name": "Do Diabła z tym AI #28",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10301298,
+            "code": "GCBJJ4W",
+            "name": "Do diabła z tym AI #45",
+            "owner": "Q_inka",
+            "value": 55
+        },
+        {
+            "id": 10298342,
+            "code": "GCBJF2G",
+            "name": "Do diabła z tym AI! #59",
+            "owner": "Emson_",
+            "value": 55
+        },
+        {
+            "id": 10298898,
+            "code": "GCBJFME",
+            "name": "Do diabła z tym AI #29",
+            "owner": "Q_inka",
+            "value": 55
+        },
+        {
+            "id": 10327381,
+            "code": "GCBKE98",
+            "name": "Do diabła z tym AI #86",
+            "owner": "Q_inka",
+            "value": 55
+        },
+        {
+            "id": 10282874,
+            "code": "GCBHYZH",
+            "name": "Do Diabła z tym AI #90",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10282879,
+            "code": "GCBHYZP",
+            "name": "Do Diabła z tym AI #96",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10282880,
+            "code": "GCBHYZQ",
+            "name": "Do Diabła z tym AI #97",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10282388,
+            "code": "GCBHYEW",
+            "name": "Do Diabła z tym AI #02",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10402224,
+            "code": "GCBNZ5H",
+            "name": "Blue #M59",
+            "owner": "najlepsi<3",
+            "value": 54
+        },
+        {
+            "id": 10402229,
+            "code": "GCBNZ5P",
+            "name": "Blue #M60",
+            "owner": "najlepsi<3",
+            "value": 54
+        },
+        {
+            "id": 10373244,
+            "code": "GCBN00P",
+            "name": "Do Diabła z tym AI #100",
+            "owner": "Anderith",
+            "value": 54
+        },
+        {
+            "id": 10283226,
+            "code": "GCBHZAX",
+            "name": "Do Diabła z tym AI #27",
+            "owner": "TomekS1976",
+            "value": 54
+        },
+        {
+            "id": 10327389,
+            "code": "GCBKE9G",
+            "name": "Do diabła z tym AI #93",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10298332,
+            "code": "GCBJF26",
+            "name": "Do diabła z tym AI! #53",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298343,
+            "code": "GCBJF2H",
+            "name": "Do diabła z tym AI! #60",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298345,
+            "code": "GCBJF2K",
+            "name": "Do diabła z tym AI! #61",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298350,
+            "code": "GCBJF2R",
+            "name": "Do diabła z tym AI! #62",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298351,
+            "code": "GCBJF2T",
+            "name": "Do diabła z tym AI! #63",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298353,
+            "code": "GCBJF2W",
+            "name": "Do diabła z tym AI! #64",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298916,
+            "code": "GCBJFN1",
+            "name": "Do diabła z tym AI #38",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10315564,
+            "code": "GCBK202",
+            "name": "Do diabła z tym AI #49",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10327386,
+            "code": "GCBKE9D",
+            "name": "Do diabła z tym AI #92",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10282878,
+            "code": "GCBHYZN",
+            "name": "Do Diabła z tym AI #95",
+            "owner": "Anderith",
+            "value": 54
+        },
+        {
+            "id": 10282396,
+            "code": "GCBHYF4",
+            "name": "Do Diabła z tym AI #36",
+            "owner": "Anderith",
+            "value": 54
+        },
+        {
+            "id": 10283124,
+            "code": "GCBHZ7K",
+            "name": "Do Diabła z tym AI #3",
+            "owner": "TomekS1976",
+            "value": 53
+        },
+        {
+            "id": 10283129,
+            "code": "GCBHZ7R",
+            "name": "Do Diabła z tym AI #4",
+            "owner": "TomekS1976",
+            "value": 53
+        },
+        {
+            "id": 10315555,
+            "code": "GCBK1ZR",
+            "name": "Do diabła z tym AI #47",
+            "owner": "Q_inka",
+            "value": 53
+        },
+        {
+            "id": 10327370,
+            "code": "GCBKE8X",
+            "name": "Do diabła z tym AI #51",
+            "owner": "Q_inka",
+            "value": 53
+        },
+        {
+            "id": 10298356,
+            "code": "GCBJF2Z",
+            "name": "Do diabła z tym AI! #65",
+            "owner": "Emson_",
+            "value": 53
+        },
+        {
+            "id": 10327378,
+            "code": "GCBKE95",
+            "name": "Do diabła z tym AI #85",
+            "owner": "Q_inka",
+            "value": 53
+        },
+        {
+            "id": 10282872,
+            "code": "GCBHYZF",
+            "name": "Do Diabła z tym AI #89",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282877,
+            "code": "GCBHYZM",
+            "name": "Do Diabła z tym AI #94",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282400,
+            "code": "GCBHYF8",
+            "name": "Do Diabła z tym AI #37",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282413,
+            "code": "GCBHYFN",
+            "name": "Do Diabła z tym AI #72",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282421,
+            "code": "GCBHYFY",
+            "name": "Do Diabła z tym AI #87",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282422,
+            "code": "GCBHYFZ",
+            "name": "Do Diabła z tym AI #88",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10425615,
+            "code": "GCBPQG3",
+            "name": "MOP Widoma Zachód",
+            "owner": "Piętaszek",
+            "value": 52
+        },
+        {
+            "id": 10283136,
+            "code": "GCBHZ80",
+            "name": "Do Diabła z tym AI #6",
+            "owner": "TomekS1976",
+            "value": 52
+        },
+        {
+            "id": 10301303,
+            "code": "GCBJJ51",
+            "name": "Do diabła z tym AI #46",
+            "owner": "Q_inka",
+            "value": 52
+        },
+        {
+            "id": 10298913,
+            "code": "GCBJFMY",
+            "name": "Do diabła z tym AI #32",
+            "owner": "Q_inka",
+            "value": 52
+        },
+        {
+            "id": 10282875,
+            "code": "GCBHYZJ",
+            "name": "Do Diabła z tym AI #91",
+            "owner": "Anderith",
+            "value": 52
+        },
+        {
+            "id": 10282410,
+            "code": "GCBHYFJ",
+            "name": "Do Diabła z tym AI #71",
+            "owner": "Anderith",
+            "value": 52
+        },
+        {
+            "id": 10282419,
+            "code": "GCBHYFW",
+            "name": "Do Diabła z tym AI #75",
+            "owner": "Anderith",
+            "value": 52
+        },
+        {
+            "id": 10283212,
+            "code": "GCBHZAE",
+            "name": "Do Diabła z tym AI #23",
+            "owner": "TomekS1976",
+            "value": 51
+        },
+        {
+            "id": 10283221,
+            "code": "GCBHZAQ",
+            "name": "Do Diabła z tym AI #26",
+            "owner": "TomekS1976",
+            "value": 51
+        },
+        {
+            "id": 10298330,
+            "code": "GCBJF24",
+            "name": "Do diabła z tym AI! #35",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298363,
+            "code": "GCBJF36",
+            "name": "Do diabła z tym AI! #67",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298364,
+            "code": "GCBJF37",
+            "name": "Do diabła z tym AI! #76",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298376,
+            "code": "GCBJF3K",
+            "name": "Do diabła z tym AI! #78",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298380,
+            "code": "GCBJF3Q",
+            "name": "Do diabła z tym AI! #81",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298385,
+            "code": "GCBJF3X",
+            "name": "Do diabła z tym AI! #83",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298387,
+            "code": "GCBJF3Z",
+            "name": "Do diabła z tym AI! #84",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10282401,
+            "code": "GCBHYF9",
+            "name": "Do Diabła z tym AI #68",
+            "owner": "Anderith",
+            "value": 51
+        },
+        {
+            "id": 10282404,
+            "code": "GCBHYFC",
+            "name": "Do Diabła z tym AI #69",
+            "owner": "Anderith",
+            "value": 51
+        },
+        {
+            "id": 10282407,
+            "code": "GCBHYFF",
+            "name": "Do Diabła z tym AI #70",
+            "owner": "Anderith",
+            "value": 51
+        },
+        {
+            "id": 10283167,
+            "code": "GCBHZ90",
+            "name": "Do Diabła z tym AI #13",
+            "owner": "TomekS1976",
+            "value": 50
+        },
+        {
+            "id": 10283215,
+            "code": "GCBHZAH",
+            "name": "Do Diabła z tym AI #24",
+            "owner": "TomekS1976",
+            "value": 50
+        },
+        {
+            "id": 10301279,
+            "code": "GCBJJ48",
+            "name": "Do diabła z tym AI #41",
+            "owner": "Q_inka",
+            "value": 50
+        },
+        {
+            "id": 10298340,
+            "code": "GCBJF2E",
+            "name": "Do diabła z tym AI! #58",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298361,
+            "code": "GCBJF34",
+            "name": "Do diabła z tym AI! #66",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298374,
+            "code": "GCBJF3H",
+            "name": "Do diabła z tym AI! #77",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298377,
+            "code": "GCBJF3M",
+            "name": "Do diabła z tym AI! #79",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298379,
+            "code": "GCBJF3P",
+            "name": "Do diabła z tym AI! #80",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10282386,
+            "code": "GCBHYET",
+            "name": "Do Diabła z tym AI #01",
+            "owner": "Anderith",
+            "value": 50
+        },
+        {
+            "id": 10282416,
+            "code": "GCBHYFR",
+            "name": "Do Diabła z tym AI #74",
+            "owner": "Anderith",
+            "value": 50
+        },
+        {
+            "id": 10587464,
+            "code": "GCBX5Y1",
+            "name": "The Lost Treasure of Błonia",
+            "owner": "Milk_Bandit",
+            "value": 49
+        },
+        {
+            "id": 10298383,
+            "code": "GCBJF3V",
+            "name": "Do diabła z tym AI! #82",
+            "owner": "Emson_",
+            "value": 49
+        },
+        {
+            "id": 10298905,
+            "code": "GCBJFMN",
+            "name": "Do diabła z tym AI #30",
+            "owner": "Q_inka",
+            "value": 49
+        },
+        {
+            "id": 10298910,
+            "code": "GCBJFMV",
+            "name": "Do diabła z tym AI #31",
+            "owner": "Q_inka",
+            "value": 49
+        },
+        {
+            "id": 10282415,
+            "code": "GCBHYFQ",
+            "name": "Do Diabła z tym AI #73",
+            "owner": "Anderith",
+            "value": 49
+        },
+        {
+            "id": 10283219,
+            "code": "GCBHZAN",
+            "name": "Do Diabła z tym AI #25",
+            "owner": "TomekS1976",
+            "value": 48
+        },
+        {
+            "id": 10301295,
+            "code": "GCBJJ4R",
+            "name": "Do diabła z tym AI #44",
+            "owner": "Q_inka",
+            "value": 48
+        },
+        {
+            "id": 10298915,
+            "code": "GCBJFN0",
+            "name": "Do diabła z tym AI #33",
+            "owner": "Q_inka",
+            "value": 48
+        },
+        {
+            "id": 10364751,
+            "code": "GCBMP5Q",
+            "name": "Niebieskim na Brzankę #1",
+            "owner": "Emson_",
+            "value": 47
+        },
+        {
+            "id": 10364763,
+            "code": "GCBMP64",
+            "name": "Niebieskim na Brzankę #2",
+            "owner": "Emson_",
+            "value": 47
+        },
+        {
+            "id": 10364798,
+            "code": "GCBMP78",
+            "name": "Niebieskim na Brzankę #7",
+            "owner": "Emson_",
+            "value": 47
+        },
+        {
+            "id": 10301282,
+            "code": "GCBJJ4B",
+            "name": "Do diabła z tym AI #42",
+            "owner": "Q_inka",
+            "value": 47
+        },
+        {
+            "id": 10217953,
+            "code": "GCBFRDA",
+            "name": "FRDA",
+            "owner": "Kosoff",
+            "value": 47
+        },
+        {
+            "id": 10402238,
+            "code": "GCBNZ60",
+            "name": "Blue #M62",
+            "owner": "najlepsi<3",
+            "value": 46
+        },
+        {
+            "id": 10402245,
+            "code": "GCBNZ67",
+            "name": "Blue #M64",
+            "owner": "najlepsi<3",
+            "value": 46
+        },
+        {
+            "id": 10364768,
+            "code": "GCBMP69",
+            "name": "Niebieskim na Brzankę #3",
+            "owner": "Emson_",
+            "value": 46
+        },
+        {
+            "id": 10364777,
+            "code": "GCBMP6J",
+            "name": "Niebieskim na Brzankę #4",
+            "owner": "Emson_",
+            "value": 46
+        },
+        {
+            "id": 10364781,
+            "code": "GCBMP6P",
+            "name": "Niebieskim na Brzankę #5",
+            "owner": "Emson_",
+            "value": 46
+        },
+        {
+            "id": 10364801,
+            "code": "GCBMP7B",
+            "name": "Niebieskim na Brzankę #8",
+            "owner": "Emson_",
+            "value": 46
+        },
+        {
+            "id": 10364805,
+            "code": "GCBMP7F",
+            "name": "Niebieskim na Brzankę #9",
+            "owner": "Emson_",
+            "value": 46
+        },
+        {
+            "id": 10364809,
+            "code": "GCBMP7K",
+            "name": "Niebieskim na Brzankę #10",
+            "owner": "Emson_",
+            "value": 46
+        },
+        {
+            "id": 10364812,
+            "code": "GCBMP7P",
+            "name": "Niebieskim na Brzankę #11",
+            "owner": "Emson_",
+            "value": 46
+        },
+        {
+            "id": 10301289,
+            "code": "GCBJJ4J",
+            "name": "Do diabła z tym AI #43",
+            "owner": "Q_inka",
+            "value": 46
+        },
+        {
+            "id": 10516249,
+            "code": "GCBTRTR",
+            "name": "Fort Borek",
+            "owner": "JAPWB",
+            "value": 45
+        },
+        {
+            "id": 10364793,
+            "code": "GCBMP73",
+            "name": "Niebieskim na Brzankę #6",
+            "owner": "Emson_",
+            "value": 45
+        },
+        {
+            "id": 10563864,
+            "code": "GCBWCBQ",
+            "name": "Log & Roll 2026 – Kranfagel Nie Ma Spania",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 44
+        },
+        {
+            "id": 10372419,
+            "code": "GCBMZ53",
+            "name": "Blue #M6",
+            "owner": "najlepsi<3",
+            "value": 44
+        },
+        {
+            "id": 10133399,
+            "code": "GCBCYDR",
+            "name": "Brzanka - Święto Tarnowskiej Turystyki 2026",
+            "owner": "Emson_",
+            "value": 43
+        },
+        {
+            "id": 10372432,
+            "code": "GCBMZ5G",
+            "name": "Blue #M8",
+            "owner": "najlepsi<3",
+            "value": 43
+        },
+        {
+            "id": 10372440,
+            "code": "GCBMZ5R",
+            "name": "Blue #M10",
+            "owner": "najlepsi<3",
+            "value": 43
+        },
+        {
+            "id": 10344030,
+            "code": "GCBM0KA",
+            "name": "Blue #K1",
+            "owner": "najlepsi<3",
+            "value": 43
+        },
+        {
+            "id": 10248099,
+            "code": "GCBGRRR",
+            "name": "Gołąb gruu-grru-grrrru",
+            "owner": "Q_inka",
+            "value": 43
+        },
+        {
+            "id": 10268391,
+            "code": "GCBHEXB",
+            "name": "Klasztor Franciszkanów",
+            "owner": "pocztapp",
+            "value": 43
+        },
+        {
+            "id": 10289453,
+            "code": "GCBJ5TR",
+            "name": "Morskie Oko Virtual Reward 5.0",
+            "owner": "Fishu",
+            "value": 42
+        },
+        {
+            "id": 10533842,
+            "code": "GCBVC49",
+            "name": "Ale jaja ! #1 #OSW",
+            "owner": "husiaxx",
+            "value": 42
+        },
+        {
+            "id": 10402217,
+            "code": "GCBNZ5A",
+            "name": "Blue #M57",
+            "owner": "najlepsi<3",
+            "value": 42
+        },
+        {
+            "id": 10372421,
+            "code": "GCBMZ55",
+            "name": "Blue #M7",
+            "owner": "najlepsi<3",
+            "value": 42
+        },
+        {
+            "id": 10372458,
+            "code": "GCBMZ6B",
+            "name": "Blue #M12",
+            "owner": "najlepsi<3",
+            "value": 42
+        },
+        {
+            "id": 10372549,
+            "code": "GCBMZ99",
+            "name": "Blue #M26",
+            "owner": "najlepsi<3",
+            "value": 42
+        },
+        {
+            "id": 10344046,
+            "code": "GCBM0KV",
+            "name": "Blue #K2",
+            "owner": "najlepsi<3",
+            "value": 42
+        },
+        {
+            "id": 10268256,
+            "code": "GCBHER0",
+            "name": "Podróże - Święto Tarnowskiej Turystyki 2026",
+            "owner": "Emson_",
+            "value": 41
+        },
+        {
+            "id": 10372386,
+            "code": "GCBMZ41",
+            "name": "Blue #M2",
+            "owner": "najlepsi<3",
+            "value": 41
+        },
+        {
+            "id": 10372436,
+            "code": "GCBMZ5M",
+            "name": "Blue #M9",
+            "owner": "najlepsi<3",
+            "value": 41
+        },
+        {
+            "id": 10372497,
+            "code": "GCBMZ7K",
+            "name": "Blue #M18",
+            "owner": "najlepsi<3",
+            "value": 41
+        },
+        {
+            "id": 10372539,
+            "code": "GCBMZ8Z",
+            "name": "Blue #M25",
+            "owner": "najlepsi<3",
+            "value": 41
+        },
+        {
+            "id": 9880857,
+            "code": "GCB4EM8",
+            "name": "Terenowela #17",
+            "owner": "Dominisia_krk",
+            "value": 41
+        },
+        {
+            "id": 10563473,
+            "code": "GCBWBZ4",
+            "name": "U Pana Łukasza",
+            "owner": "husiaxx",
+            "value": 40
+        },
+        {
+            "id": 10372395,
+            "code": "GCBMZ4A",
+            "name": "Blue #M3",
+            "owner": "najlepsi<3",
+            "value": 40
+        },
+        {
+            "id": 10372408,
+            "code": "GCBMZ4Q",
+            "name": "Blue #M5",
+            "owner": "najlepsi<3",
+            "value": 40
+        },
+        {
+            "id": 10372481,
+            "code": "GCBMZ73",
+            "name": "Blue #M14",
+            "owner": "najlepsi<3",
+            "value": 40
+        },
+        {
+            "id": 10372492,
+            "code": "GCBMZ7E",
+            "name": "Blue #M17",
+            "owner": "najlepsi<3",
+            "value": 40
+        },
+        {
+            "id": 10372531,
+            "code": "GCBMZ8P",
+            "name": "Blue #M24",
+            "owner": "najlepsi<3",
+            "value": 40
+        },
+        {
+            "id": 10321596,
+            "code": "GCBK88M",
+            "name": "Czysty Dunajec - Święto Tarnowskiej Turystyki 2026",
+            "owner": "xMt",
+            "value": 39
+        },
+        {
+            "id": 10372485,
+            "code": "GCBMZ77",
+            "name": "Blue #M15",
+            "owner": "najlepsi<3",
+            "value": 39
+        },
+        {
+            "id": 10349794,
+            "code": "GCBM6K8",
+            "name": "Blue #K21",
+            "owner": "najlepsi<3",
+            "value": 39
+        },
+        {
+            "id": 10349877,
+            "code": "GCBM6NY",
+            "name": "Blue #K36",
+            "owner": "najlepsi<3",
+            "value": 39
+        },
+        {
+            "id": 10344084,
+            "code": "GCBM0N2",
+            "name": "Blue #K9",
+            "owner": "najlepsi<3",
+            "value": 39
+        },
+        {
+            "id": 10344151,
+            "code": "GCBM0Q7",
+            "name": "Blue #K19",
+            "owner": "najlepsi<3",
+            "value": 39
+        },
+        {
+            "id": 10482677,
+            "code": "GCBRMWT",
+            "name": "Ostatnie chwile hali Fabryki Maszyn Zieleniewski",
+            "owner": "MPadison",
+            "value": 38
+        },
+        {
+            "id": 10382709,
+            "code": "GCBN9W1",
+            "name": "Blue #M31",
+            "owner": "najlepsi<3",
+            "value": 38
+        },
+        {
+            "id": 10382713,
+            "code": "GCBN9W5",
+            "name": "Blue #M32",
+            "owner": "najlepsi<3",
+            "value": 38
+        },
+        {
+            "id": 10382719,
+            "code": "GCBN9WB",
+            "name": "Blue #M33",
+            "owner": "najlepsi<3",
+            "value": 38
+        },
+        {
+            "id": 10372490,
+            "code": "GCBMZ7C",
+            "name": "Blue #M16",
+            "owner": "najlepsi<3",
+            "value": 38
+        },
+        {
+            "id": 10344056,
+            "code": "GCBM0M5",
+            "name": "Blue #K4",
+            "owner": "najlepsi<3",
+            "value": 38
+        },
+        {
+            "id": 10344144,
+            "code": "GCBM0Q0",
+            "name": "Blue #K17",
+            "owner": "najlepsi<3",
+            "value": 38
+        },
+        {
+            "id": 10402241,
+            "code": "GCBNZ63",
+            "name": "Blue #M63",
+            "owner": "najlepsi<3",
+            "value": 37
+        },
+        {
+            "id": 10372402,
+            "code": "GCBMZ4H",
+            "name": "Blue #M4",
+            "owner": "najlepsi<3",
+            "value": 37
+        },
+        {
+            "id": 10349875,
+            "code": "GCBM6NW",
+            "name": "Blue #K35",
+            "owner": "najlepsi<3",
+            "value": 37
+        },
+        {
+            "id": 10349884,
+            "code": "GCBM6P5",
+            "name": "Blue #K38",
+            "owner": "najlepsi<3",
+            "value": 37
+        },
+        {
+            "id": 10344073,
+            "code": "GCBM0MP",
+            "name": "Blue #K7",
+            "owner": "najlepsi<3",
+            "value": 37
+        },
+        {
+            "id": 10258072,
+            "code": "GCBH45F",
+            "name": "Kapliczka słupowa ",
+            "owner": "Krecik40",
+            "value": 37
+        },
+        {
+            "id": 9880815,
+            "code": "GCB4EJX",
+            "name": "Terenowela #07",
+            "owner": "Dominisia_krk",
+            "value": 37
+        },
+        {
+            "id": 10537803,
+            "code": "GCBVG82",
+            "name": "Kopiec Krakusa | Krakus Mound",
+            "owner": "elales",
+            "value": 36
+        },
+        {
+            "id": 10567762,
+            "code": "GCBWGDF",
+            "name": "Pani Florentyna i planty ",
+            "owner": "husiaxx",
+            "value": 36
+        },
+        {
+            "id": 10316057,
+            "code": "GCBK2FZ",
+            "name": "Wyruszamy! - Święto Tarnowskiej Turystyki 2026",
+            "owner": "Emson_",
+            "value": 36
+        },
+        {
+            "id": 10382729,
+            "code": "GCBN9WN",
+            "name": "Blue #M35",
+            "owner": "najlepsi<3",
+            "value": 36
+        },
+        {
+            "id": 10372445,
+            "code": "GCBMZ5Y",
+            "name": "Blue #M11",
+            "owner": "najlepsi<3",
+            "value": 36
+        },
+        {
+            "id": 10372502,
+            "code": "GCBMZ7R",
+            "name": "Blue #M20",
+            "owner": "najlepsi<3",
+            "value": 36
+        },
+        {
+            "id": 10349880,
+            "code": "GCBM6P1",
+            "name": "Blue #K37",
+            "owner": "najlepsi<3",
+            "value": 36
+        },
+        {
+            "id": 10344114,
+            "code": "GCBM0P1",
+            "name": "Blue #K12",
+            "owner": "najlepsi<3",
+            "value": 36
+        },
+        {
+            "id": 10344136,
+            "code": "GCBM0PQ",
+            "name": "Blue #K16",
+            "owner": "najlepsi<3",
+            "value": 36
+        },
+        {
+            "id": 10344145,
+            "code": "GCBM0Q1",
+            "name": "Blue #K18",
+            "owner": "najlepsi<3",
+            "value": 36
+        },
+        {
+            "id": 9880786,
+            "code": "GCB4EHZ",
+            "name": "Terenowela #01",
+            "owner": "Dominisia_krk",
+            "value": 36
+        },
+        {
+            "id": 9880819,
+            "code": "GCB4EK1",
+            "name": "Terenowela #08",
+            "owner": "Dominisia_krk",
+            "value": 36
+        },
+        {
+            "id": 9880829,
+            "code": "GCB4EKB",
+            "name": "Terenowela #11",
+            "owner": "Dominisia_krk",
+            "value": 36
+        },
+        {
+            "id": 9880900,
+            "code": "GCB4ENM",
+            "name": "Terenowela #33 - Mała oranżowa terenówka challenge",
+            "owner": "Dominisia_krk",
+            "value": 36
+        },
+        {
+            "id": 10574676,
+            "code": "GCBWQKG",
+            "name": "Dwór Lewizji #1",
+            "owner": "husiaxx",
+            "value": 35
+        },
+        {
+            "id": 10402185,
+            "code": "GCBNZ49",
+            "name": "Blue #M48",
+            "owner": "najlepsi<3",
+            "value": 35
+        },
+        {
+            "id": 10348829,
+            "code": "GCBM5K4",
+            "name": "Szlakiem Tarnowskiej Biedronki",
+            "owner": "Einsztein27",
+            "value": 35
+        },
+        {
+            "id": 10349791,
+            "code": "GCBM6K5",
+            "name": "Blue #K20",
+            "owner": "najlepsi<3",
+            "value": 35
+        },
+        {
+            "id": 10344079,
+            "code": "GCBM0MX",
+            "name": "Blue #K8",
+            "owner": "najlepsi<3",
+            "value": 35
+        },
+        {
+            "id": 9880788,
+            "code": "GCB4EJ1",
+            "name": "Terenowela #02",
+            "owner": "Dominisia_krk",
+            "value": 35
+        },
+        {
+            "id": 9880826,
+            "code": "GCB4EK8",
+            "name": "Terenowela #10",
+            "owner": "Dominisia_krk",
+            "value": 35
+        },
+        {
+            "id": 9880834,
+            "code": "GCB4EKG",
+            "name": "Terenowela #12",
+            "owner": "Dominisia_krk",
+            "value": 35
+        },
+        {
+            "id": 9880847,
+            "code": "GCB4EKY",
+            "name": "Terenowela #15",
+            "owner": "Dominisia_krk",
+            "value": 35
+        },
+        {
+            "id": 10573136,
+            "code": "GCBWP0V",
+            "name": "Park Tysiąclecia w Krakowie",
+            "owner": "husiaxx",
+            "value": 34
+        },
+        {
+            "id": 10381490,
+            "code": "GCBN8JP",
+            "name": "Elven Trail #06: Finrod",
+            "owner": "EkaSyr_Mantis",
+            "value": 34
+        },
+        {
+            "id": 10566062,
+            "code": "GCBWEMM",
+            "name": "Biedronka parking - poznajemy mistrzejowice ",
+            "owner": "husiaxx",
+            "value": 34
+        },
+        {
+            "id": 10402183,
+            "code": "GCBNZ47",
+            "name": "Blue #M46",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10402184,
+            "code": "GCBNZ48",
+            "name": "Blue #M47",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10402204,
+            "code": "GCBNZ4X",
+            "name": "Blue #M53",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10402211,
+            "code": "GCBNZ54",
+            "name": "Blue #M55",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10402215,
+            "code": "GCBNZ58",
+            "name": "Blue #M56",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10372464,
+            "code": "GCBMZ6H",
+            "name": "Blue #M13",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10349871,
+            "code": "GCBM6NQ",
+            "name": "Blue #K34",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10344125,
+            "code": "GCBM0PC",
+            "name": "Blue #K14",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 10344133,
+            "code": "GCBM0PM",
+            "name": "Blue #K15",
+            "owner": "najlepsi<3",
+            "value": 34
+        },
+        {
+            "id": 9880901,
+            "code": "GCB4ENN",
+            "name": "Terenowela #34 - Napęd to nie wszystko challenge",
+            "owner": "Dominisia_krk",
+            "value": 34
+        },
+        {
+            "id": 10324016,
+            "code": "GCBKARP",
+            "name": "Podwodny świat",
+            "owner": "kranfagel",
+            "value": 33
+        },
+        {
+            "id": 10583661,
+            "code": "GCBX1ZB",
+            "name": "NIEDŹWIEDŹ WOJTEK",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 33
+        },
+        {
+            "id": 10270939,
+            "code": "GCBHHHH",
+            "name": "Log & Roll 2026 - Hejnał",
+            "owner": "kranfagel",
+            "value": 33
+        },
+        {
+            "id": 10204762,
+            "code": "GCBFANT",
+            "name": "Log & Roll 2026 - Park Topólki",
+            "owner": "kranfagel",
+            "value": 33
+        },
+        {
+            "id": 10535022,
+            "code": "GCBVDBB",
+            "name": "Fort 48 Batowice",
+            "owner": "Gieroy",
+            "value": 33
+        },
+        {
+            "id": 10442139,
+            "code": "GCBQ9P4",
+            "name": "Strach to iluzja",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10402179,
+            "code": "GCBNZ43",
+            "name": "Blue #M45",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10402193,
+            "code": "GCBNZ4H",
+            "name": "Blue #M50",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10402218,
+            "code": "GCBNZ5B",
+            "name": "Blue #M58",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10382776,
+            "code": "GCBN9Y6",
+            "name": "Blue #M37",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10372363,
+            "code": "GCBMZ39",
+            "name": "Blue #K43",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10372376,
+            "code": "GCBMZ3P",
+            "name": "Blue #K44",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10372556,
+            "code": "GCBMZ9G",
+            "name": "Blue #M27",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 10370799,
+            "code": "GCBMXEV",
+            "name": "Dolne Koszary",
+            "owner": "Einsztein27",
+            "value": 33
+        },
+        {
+            "id": 10349867,
+            "code": "GCBM6NK",
+            "name": "Blue #K33",
+            "owner": "najlepsi<3",
+            "value": 33
+        },
+        {
+            "id": 9880823,
+            "code": "GCB4EK5",
+            "name": "Terenowela #09",
+            "owner": "Dominisia_krk",
+            "value": 33
+        },
+        {
+            "id": 10567573,
+            "code": "GCBWG7C",
+            "name": "Ale jaja! #3 #Tysiąclecia",
+            "owner": "husiaxx",
+            "value": 32
+        },
+        {
+            "id": 10260292,
+            "code": "GCBH6F3",
+            "name": "Herb Krakowa | Coat of Arms",
+            "owner": "elales",
+            "value": 32
+        },
+        {
+            "id": 10402198,
+            "code": "GCBNZ4P",
+            "name": "Blue #M51",
+            "owner": "najlepsi<3",
+            "value": 32
+        },
+        {
+            "id": 10372380,
+            "code": "GCBMZ3V",
+            "name": "Blue #M1",
+            "owner": "najlepsi<3",
+            "value": 32
+        },
+        {
+            "id": 10372516,
+            "code": "GCBMZ87",
+            "name": "Blue #M21",
+            "owner": "najlepsi<3",
+            "value": 32
+        },
+        {
+            "id": 10349832,
+            "code": "GCBM6MF",
+            "name": "Blue #K24",
+            "owner": "najlepsi<3",
+            "value": 32
+        },
+        {
+            "id": 10344100,
+            "code": "GCBM0NJ",
+            "name": "Blue #K10",
+            "owner": "najlepsi<3",
+            "value": 32
+        },
+        {
+            "id": 9880793,
+            "code": "GCB4EJ6",
+            "name": "Terenowela #03",
+            "owner": "Dominisia_krk",
+            "value": 32
+        },
+        {
+            "id": 9880810,
+            "code": "GCB4EJQ",
+            "name": "Terenowela #06",
+            "owner": "Dominisia_krk",
+            "value": 32
+        },
+        {
+            "id": 9880843,
+            "code": "GCB4EKT",
+            "name": "Terenowela #14",
+            "owner": "Dominisia_krk",
+            "value": 32
+        },
+        {
+            "id": 9880881,
+            "code": "GCB4EN1",
+            "name": "Terenowela #26 - Ulubiona terenówka challenge",
+            "owner": "Dominisia_krk",
+            "value": 32
+        },
+        {
+            "id": 9880903,
+            "code": "GCB4ENQ",
+            "name": "Terenowela #35 - Górska wyprawa challenge",
+            "owner": "Dominisia_krk",
+            "value": 32
+        },
+        {
+            "id": 10297952,
+            "code": "GCBJEMY",
+            "name": "Log & Roll 2026 - Gościu, siądź pod mym liściem",
+            "owner": "leneia",
+            "value": 31
+        },
+        {
+            "id": 10519908,
+            "code": "GCBTXKT",
+            "name": "Log & Roll 2026 - Dobre oko",
+            "owner": "Emson_",
+            "value": 31
+        },
+        {
+            "id": 10402188,
+            "code": "GCBNZ4C",
+            "name": "Blue #M49",
+            "owner": "najlepsi<3",
+            "value": 31
+        },
+        {
+            "id": 10402200,
+            "code": "GCBNZ4R",
+            "name": "Blue #M52",
+            "owner": "najlepsi<3",
+            "value": 31
+        },
+        {
+            "id": 10372499,
+            "code": "GCBMZ7N",
+            "name": "Blue #M19",
+            "owner": "najlepsi<3",
+            "value": 31
+        },
+        {
+            "id": 10157969,
+            "code": "GCBDR0B",
+            "name": "Odznaka Geocaching Kraków 🏅 ",
+            "owner": "Emson_",
+            "value": 31
+        },
+        {
+            "id": 10349836,
+            "code": "GCBM6MK",
+            "name": "Blue #K25",
+            "owner": "najlepsi<3",
+            "value": 31
+        },
+        {
+            "id": 10349855,
+            "code": "GCBM6N7",
+            "name": "Blue #K30",
+            "owner": "najlepsi<3",
+            "value": 31
+        },
+        {
+            "id": 10349863,
+            "code": "GCBM6NF",
+            "name": "Blue #K31",
+            "owner": "najlepsi<3",
+            "value": 31
+        },
+        {
+            "id": 9880808,
+            "code": "GCB4EJN",
+            "name": "Terenowela #05",
+            "owner": "Dominisia_krk",
+            "value": 31
+        },
+        {
+            "id": 9880850,
+            "code": "GCB4EM1",
+            "name": "Terenowela #16",
+            "owner": "Dominisia_krk",
+            "value": 31
+        },
+        {
+            "id": 9880866,
+            "code": "GCB4EMH",
+            "name": "Terenowela #21 - Pod gwieździstym niebem challenge",
+            "owner": "Dominisia_krk",
+            "value": 31
+        },
+        {
+            "id": 10543001,
+            "code": "GCBVNMQ",
+            "name": "Park Decjusza ",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 30
+        },
+        {
+            "id": 10466477,
+            "code": "GCBR417",
+            "name": "Ksenolity w granicie – Muzyczna Ławka w Zakopanem",
+            "owner": "Aaquist",
+            "value": 30
+        },
+        {
+            "id": 10402160,
+            "code": "GCBNZ3F",
+            "name": "Blue #M40",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10402164,
+            "code": "GCBNZ3K",
+            "name": "Blue #M41",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10402168,
+            "code": "GCBNZ3Q",
+            "name": "Blue #M42",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10402177,
+            "code": "GCBNZ41",
+            "name": "Blue #M44",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10402207,
+            "code": "GCBNZ50",
+            "name": "Blue #M54",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10402234,
+            "code": "GCBNZ5W",
+            "name": "Blue #M61",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10315474,
+            "code": "GCBK1X5",
+            "name": "Maker Magic - Piętaszkowe rocznicowanie🎉",
+            "owner": "Piętaszek",
+            "value": 30
+        },
+        {
+            "id": 10382751,
+            "code": "GCBN9XC",
+            "name": "Blue #M36",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10382779,
+            "code": "GCBN9Y9",
+            "name": "Blue #M38",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10382783,
+            "code": "GCBN9YD",
+            "name": "Blue #M39",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10372348,
+            "code": "GCBMZ2T",
+            "name": "Blue #K41",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10372520,
+            "code": "GCBMZ8B",
+            "name": "Blue #M22",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10372525,
+            "code": "GCBMZ8G",
+            "name": "Blue #M23",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10314496,
+            "code": "GCBK0WK",
+            "name": "Kolarstwo grawitacyjne: downhill",
+            "owner": "EbebPL",
+            "value": 30
+        },
+        {
+            "id": 10349853,
+            "code": "GCBM6N5",
+            "name": "Blue #K29",
+            "owner": "najlepsi<3",
+            "value": 30
+        },
+        {
+            "id": 10285351,
+            "code": "GCBJ1HE",
+            "name": "Olkuski Rynek - Lab Cache Bonus",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 30
+        },
+        {
+            "id": 10068604,
+            "code": "GCBAR0K",
+            "name": "Logo Geocaching Kraków - bluzy i koszulki",
+            "owner": "kranfagel",
+            "value": 30
+        },
+        {
+            "id": 9880837,
+            "code": "GCB4EKK",
+            "name": "Terenowela #13",
+            "owner": "Dominisia_krk",
+            "value": 30
+        },
+        {
+            "id": 9880869,
+            "code": "GCB4EMM",
+            "name": "Terenowela #22 - Auto na każde warunki challenge",
+            "owner": "Dominisia_krk",
+            "value": 30
+        },
+        {
+            "id": 9880876,
+            "code": "GCB4EMW",
+            "name": "Terenowela #25 - Różne typy terenówek challenge",
+            "owner": "Dominisia_krk",
+            "value": 30
+        },
+        {
+            "id": 9880884,
+            "code": "GCB4EN4",
+            "name": "Terenowela #28 - Poradzę sobie zawsze challenge",
+            "owner": "Dominisia_krk",
+            "value": 30
+        },
+        {
+            "id": 10234650,
+            "code": "GCBGARY",
+            "name": "Log & Roll 2026 - Ziarnko do ziarnka",
+            "owner": "kingagren22",
+            "value": 29
+        },
+        {
+            "id": 10517574,
+            "code": "GCBTV6G",
+            "name": "Wokół Błoń 360° 🌿",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 29
+        },
+        {
+            "id": 10381421,
+            "code": "GCBN8GF",
+            "name": "Elven Trail #01: Galadriel",
+            "owner": "EkaSyr_Mantis",
+            "value": 29
+        },
+        {
+            "id": 10381478,
+            "code": "GCBN8JA",
+            "name": "Elven Trail #03: Legolas",
+            "owner": "EkaSyr_Mantis",
+            "value": 29
+        },
+        {
+            "id": 10382706,
+            "code": "GCBN9VY",
+            "name": "Blue #M30",
+            "owner": "najlepsi<3",
+            "value": 29
+        },
+        {
+            "id": 10372355,
+            "code": "GCBMZ31",
+            "name": "Blue #K42",
+            "owner": "najlepsi<3",
+            "value": 29
+        },
+        {
+            "id": 10349842,
+            "code": "GCBM6MT",
+            "name": "Blue #K27",
+            "owner": "najlepsi<3",
+            "value": 29
+        },
+        {
+            "id": 10298688,
+            "code": "GCBJFDN",
+            "name": "QuickMeetGC #8 - Ognisko po CITO 🔥",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 29
+        },
+        {
+            "id": 9880882,
+            "code": "GCB4EN2",
+            "name": "Terenowela #27 - Terenowy klasyk challenge",
+            "owner": "Dominisia_krk",
+            "value": 29
+        },
+        {
+            "id": 10520037,
+            "code": "GCBTXQZ",
+            "name": "Log & Roll 2026 - Enigmatyczna enigma",
+            "owner": "marcin3243",
+            "value": 28
+        },
+        {
+            "id": 10521426,
+            "code": "GCBTZ6R",
+            "name": "Log & Roll 2026 - Między słowami",
+            "owner": "kingagren22",
+            "value": 28
+        },
+        {
+            "id": 10290085,
+            "code": "GCBJ6F5",
+            "name": "Bania w Tarnowie",
+            "owner": "Emson_",
+            "value": 28
+        }
+    ]
+}

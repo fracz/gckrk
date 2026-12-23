@@ -37,6 +37,10 @@ function statisticsDefinitions(string $dir): array {
             text($source['as_of'] ?? null, "$id.source.as_of");
             continue;
         }
+        if ($kind === 'project-gc-geocache-ranking') {
+            validateGeocacheRankingDefinition($source, $display, $id);
+            continue;
+        }
         if (!in_array($kind, ['project-gc-top-finders', 'project-gc-profile-ranking', 'project-gc-area-count'], true)) fail("Nieznany rodzaj statystyki $id");
         text($source['country'] ?? null, "$id.source.country");
         if (isset($source['region'])) text($source['region'], "$id.source.region");
@@ -284,7 +288,11 @@ function refreshStatistics(string $year, array $ids, string $config): void {
                     $pdo->rollBack();
                 } catch (Throwable $e) { fail('Nie udało się odczytać sesji Project-GC z bazy'); }
                 if (!is_string($session) || !preg_match('/^[a-zA-Z0-9,-]+$/D', $session)) fail('Brak poprawnej zapisanej sesji Project-GC');
-                $snapshot = $kind === 'project-gc-area-count' ? fetchAreaCount($source, $session) : fetchRanking($definitions[$id], $session);
+                $snapshot = match ($kind) {
+                    'project-gc-area-count' => fetchAreaCount($source, $session),
+                    'project-gc-geocache-ranking' => fetchGeocacheRanking($source, $session),
+                    default => fetchRanking($definitions[$id], $session),
+                };
                 if ($definitions[$id]['comparison'] ?? false) {
                     $previousDefinition = $definitions[$id];
                     $previousDefinition['source'] = previousYearSource($source);
@@ -325,6 +333,7 @@ function refreshStatistics(string $year, array $ids, string $config): void {
 function statisticSlide(string $dir, string $id, array $definition): string {
     validateComparison($definition, $id, basename($dir));
     $source = $definition['source'];
+    if ($source['kind'] === 'project-gc-geocache-ranking') return geocacheRankingSlide($dir, $id, $definition);
     if (in_array($source['kind'], ['project-gc-top-finders', 'project-gc-profile-ranking'], true)) return rankingSlide($dir, $id, $definition);
     $title = escape($definition['display']['title']);
     if ($source['kind'] === 'manual') {
@@ -425,6 +434,130 @@ function rankingSlide(string $dir, string $id, array $definition): string {
             $heading = $title . ($mode === 'movement' ? ' · porównanie do ' . escape(substr($previous['source']['from'], 0, 4)) : '') . $range;
             $slides .= '<section class="ranking' . ($compared ? ' ranking-comparison' : '') . '"><h2>' . $heading . '</h2>' . $unit . '<ol>' . $bars . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . $legend . '</small></section>';
         }
+    }
+    return $slides;
+}
+
+function validateGeocacheRankingDefinition(array $source, array $display, string $id): void {
+    $base = $source['base_type'] ?? null;
+    if (!in_array($base, ['TopLoggedGeocaches', 'TopFavWilson'], true)) fail("Nieznana rodzina rankingu keszy $id");
+    foreach (['country', 'region'] as $key) text($source[$key] ?? null, "$id.source.$key");
+    $period = $base === 'TopFavWilson' ? 'current-hidden-cohort' : 'log';
+    if (($source['period_semantics'] ?? null) !== $period || !is_bool($source['comparable'] ?? null) || ($base === 'TopFavWilson' && $source['comparable'])) fail("Niepoprawne metadane okresu $id");
+    foreach (['log', 'hidden'] as $type) {
+        $from = $source[$type . '_from'] ?? null;
+        $to = $source[$type . '_to'] ?? null;
+        $required = $type === 'log' ? $base === 'TopLoggedGeocaches' : $base === 'TopFavWilson';
+        if ($required || $from !== null || $to !== null) {
+            foreach (['from' => $from, 'to' => $to] as $end => $value) {
+                if (!is_string($value) || !($date = DateTimeImmutable::createFromFormat('!Y-m-d', $value)) || $date->format('Y-m-d') !== $value) fail("Niepoprawna data $id.$type" . "_$end");
+            }
+            if ($from > $to) fail("Niepoprawny okres $id.$type");
+        }
+        if ($type === 'log' && $base === 'TopFavWilson' && ($from !== null || $to !== null)) fail("Wilson nie obsługuje okresu logów $id");
+    }
+    if (!is_int($display['top'] ?? null) || $display['top'] < 1 || $display['top'] > 300) fail("Niepoprawny Top $id");
+    if (!in_array($display['style'] ?? null, ['bar', 'list'], true)) fail("Niepoprawny styl rankingu $id");
+    $perSlide = $display['per_slide'] ?? 6;
+    if (!is_int($perSlide) || $perSlide < 1 || $perSlide > 10) fail("Niepoprawna liczba keszy na slajdzie $id");
+}
+
+function fetchGeocacheRanking(array $source, string $session): array {
+    $base = $source['base_type'];
+    $filters = ['filter_crc_country' => $source['country'], 'filter_crc_region' => $source['region']];
+    foreach (['log' => 'ld', 'hidden' => 'hd'] as $type => $key) {
+        if (isset($source[$type . '_from'])) {
+            $filters["filter_{$key}_fromDate"] = $source[$type . '_from'];
+            $filters["filter_{$key}_toDate"] = $source[$type . '_to'];
+        }
+    }
+    $expected = [];
+    foreach ($filters as $key => $value) {
+        [, $group, $field] = explode('_', $key, 3);
+        $expected["filter_$group"][$field] = $value;
+    }
+    $query = http_build_query($filters + ['submit' => 'Filter']);
+    $dataset = pgcRequest('https://project-gc.com/ajax/top-lists.php', $session, ['baseType' => $base, 'args' => $query]);
+    $datasetId = $dataset['id'] ?? null;
+    if (!is_string($datasetId) && !is_int($datasetId)) fail('Project-GC nie zwrócił identyfikatora rankingu keszy');
+    $rows = [];
+    $seenIds = [];
+    $seenCodes = [];
+    $size = null;
+    $generated = null;
+    $previousRank = null;
+    do {
+        $skip = count($rows);
+        $page = pgcRequest('https://project-gc.com/ajax/top-lists.php?' . http_build_query(['datasetId' => $datasetId, 'skip' => $skip, 'take' => 30]), $session);
+        $meta = $page['metadata'] ?? null;
+        $data = $page['data'] ?? null;
+        if (!is_array($meta) || ($meta['baseType'] ?? null) !== $base || !is_int($meta['size'] ?? null) || $meta['size'] < 0 || !is_int($meta['generatedAt'] ?? null) || ($meta['skip'] ?? null) !== $skip || !is_array($data) || !array_is_list($data)) fail('Niepoprawna strona rankingu keszy Project-GC');
+        $actual = array_filter($meta['args'] ?? [], fn($key) => str_starts_with((string)$key, 'filter_'), ARRAY_FILTER_USE_KEY);
+        if ($actual != $expected) fail('Zakres odpowiedzi Project-GC nie odpowiada definicji');
+        if ($size !== null && ($size !== $meta['size'] || $generated !== $meta['generatedAt'])) fail('Ranking keszy zmienił się podczas pobierania');
+        $size = $meta['size'];
+        $generated = $meta['generatedAt'];
+        if (count($data) !== min(30, $size - $skip)) fail('Niekompletna strona rankingu keszy Project-GC');
+        foreach ($data as $row) {
+            $cache = $row['geocache'] ?? null;
+            $value = $row['cnt'] ?? null;
+            $id = $cache['id'] ?? null;
+            $code = $cache['referenceCode'] ?? null;
+            $name = $cache['name'] ?? null;
+            $owner = $cache['owner']['username'] ?? null;
+            $fp = $cache['favoritePoints']['count'] ?? null;
+            if (!is_array($row) || !is_array($cache) || !is_int($row['rank'] ?? null) || !is_int($id) || $id < 1 || !is_string($code) || !preg_match('/^GC[0-9A-Z]{1,8}$/D', $code) || !is_string($name) || trim($name) === '' || ($owner !== null && (!is_string($owner) || trim($owner) === '')) || !(is_int($value) || ($base === 'TopFavWilson' && is_float($value))) || !is_finite((float)$value) || $value < 0 || ($base === 'TopFavWilson' && ($value > 100 || !is_int($fp) || $fp < 0))) fail('Niepoprawny wiersz rankingu keszy Project-GC');
+            if (isset($seenIds[$id]) || isset($seenCodes[$code])) fail('Powtórzony kesz w rankingu');
+            $previous = $rows ? $rows[count($rows) - 1]['value'] : null;
+            $rank = $previous !== null && $previous == $value ? $previousRank : count($rows) + 1;
+            if (($previous !== null && $value > $previous) || $row['rank'] !== $rank) fail('Niepoprawna kolejność rankingu keszy Project-GC');
+            $entry = ['id' => $id, 'code' => $code, 'name' => $name, 'owner' => $owner, 'value' => $value];
+            if ($base === 'TopFavWilson') $entry['favorite_points'] = $fp;
+            $rows[] = $entry;
+            $seenIds[$id] = $seenCodes[$code] = true;
+            $previousRank = $row['rank'];
+        }
+    } while (count($rows) < 300 && count($rows) < $size);
+    if (!$rows) fail('Ranking keszy jest pusty; nie zastąpiono poprzednich danych');
+    return ['source' => $source, 'url' => 'https://project-gc.com/Statistics/' . $base . '?' . $query, 'generated_at' => gmdate('c', $generated), 'fetched_at' => gmdate('c'), 'total' => $size, 'partial' => count($rows) < $size, 'rows' => $rows];
+}
+
+function geocacheRankingSlide(string $dir, string $id, array $definition): string {
+    $path = "$dir/snapshots/$id.json";
+    $title = escape($definition['display']['title']);
+    if (!is_file($path)) {
+        fwrite(STDERR, "$id: dane niedostępne; uruchom odświeżanie\n");
+        return "<section><h2>$title</h2><p>Dane niedostępne</p></section>";
+    }
+    $snapshot = jsonFile($path);
+    if (($snapshot['source'] ?? null) !== $definition['source']) fail("Snapshot $id dotyczy innego zakresu; odśwież statystykę");
+    $rows = $snapshot['rows'] ?? null;
+    if (!is_array($rows) || !array_is_list($rows) || !$rows || !is_int($snapshot['total'] ?? null) || $snapshot['total'] < count($rows) || !is_bool($snapshot['partial'] ?? null) || $snapshot['partial'] !== (count($rows) < $snapshot['total'])) fail("Niepoprawny snapshot $id");
+    $base = $definition['source']['base_type'];
+    $url = text($snapshot['url'] ?? null, "$id.url");
+    if (!str_starts_with($url, "https://project-gc.com/Statistics/$base?")) fail("Niepoprawne źródło snapshotu $id");
+    $date = text($snapshot['generated_at'] ?? null, "$id.generated_at");
+    foreach ($rows as $row) {
+        $value = $row['value'] ?? null;
+        if (!is_array($row) || !is_int($row['id'] ?? null) || $row['id'] < 1 || !is_string($row['code'] ?? null) || !preg_match('/^GC[0-9A-Z]{1,8}$/D', $row['code']) || !is_string($row['name'] ?? null) || trim($row['name']) === '' || !array_key_exists('owner', $row) || ($row['owner'] !== null && (!is_string($row['owner']) || trim($row['owner']) === '')) || !(is_int($value) || ($base === 'TopFavWilson' && is_float($value))) || !is_finite((float)$value) || $value < 0 || ($base === 'TopFavWilson' && ($value > 100 || !is_int($row['favorite_points'] ?? null) || $row['favorite_points'] < 0))) fail("Niepoprawny wiersz snapshotu $id");
+    }
+    $selected = array_slice($rows, 0, $definition['display']['top']);
+    if (count($selected) < min($definition['display']['top'], $snapshot['total'])) fwrite(STDERR, "$id: snapshot zawiera za mało pozycji dla wybranego Top; odśwież statystykę\n");
+    $max = max(1, max(array_column($selected, 'value')));
+    $perSlide = $definition['display']['per_slide'] ?? 6;
+    $slides = '';
+    foreach (array_chunk($selected, $perSlide) as $page => $chunk) {
+        $items = '';
+        foreach ($chunk as $index => $row) {
+            $cacheUrl = 'https://coord.info/' . $row['code'];
+            $owner = $row['owner'] !== null ? '<a href="https://www.geocaching.com/p/?u=' . rawurlencode($row['owner']) . '">' . escape($row['owner']) . '</a>' : 'właściciel niedostępny';
+            $value = $base === 'TopFavWilson' ? number_format($row['value'], 2, ',', '') . '% · ' . $row['favorite_points'] . ' FP' : (string)$row['value'];
+            $bar = $definition['display']['style'] === 'bar' ? '<div class="cache-bar"><i style="width:' . round(100 * $row['value'] / $max, 2) . '%"></i></div>' : '';
+            $fragment = $definition['display']['style'] === 'list' ? ' class="fragment"' : '';
+            $items .= '<li' . $fragment . '><span class="cache-rank">' . ($page * $perSlide + $index + 1) . '.</span><span class="cache-description"><a href="' . escape($cacheUrl) . '">' . escape($row['code']) . '</a> <span class="cache-name">' . escape($row['name']) . '</span><span class="cache-owner">' . $owner . '</span>' . $bar . '</span><strong>' . $value . '</strong></li>';
+        }
+        $range = count($selected) > $perSlide ? ' · ' . ($page * $perSlide + 1) . '–' . ($page * $perSlide + count($chunk)) : '';
+        $slides .= '<section class="geocache-ranking"><h2>' . $title . $range . '</h2><p>' . escape($definition['display']['unit']) . '</p><ol>' . $items . '</ol><small><a href="' . escape($url) . '">Project-GC</a> · wygenerowano ' . escape($date) . '</small></section>';
     }
     return $slides;
 }

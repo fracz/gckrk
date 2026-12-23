@@ -1,0 +1,2119 @@
+{
+    "source": {
+        "kind": "project-gc-geocache-ranking",
+        "base_type": "TopLoggedGeocaches",
+        "country": "Poland",
+        "region": "Małopolskie",
+        "log_from": "2026-01-01",
+        "log_to": "2026-12-31",
+        "period_semantics": "log",
+        "comparable": true
+    },
+    "url": "https://project-gc.com/Statistics/TopLoggedGeocaches?filter_crc_country=Poland&filter_crc_region=Ma%C5%82opolskie&filter_ld_fromDate=2026-01-01&filter_ld_toDate=2026-12-31&submit=Filter",
+    "generated_at": "2026-12-23T19:44:30+00:00",
+    "fetched_at": "2026-12-23T19:44:32+00:00",
+    "total": 7175,
+    "partial": true,
+    "rows": [
+        {
+            "id": 10055451,
+            "code": "GCBAAAA",
+            "name": "Rynek",
+            "owner": "kranfagel",
+            "value": 2094
+        },
+        {
+            "id": 9936936,
+            "code": "GCB6B08",
+            "name": "Wieże Katedry Wawelskiej",
+            "owner": "nemrodek",
+            "value": 797
+        },
+        {
+            "id": 1822644,
+            "code": "GC2CZCX",
+            "name": "Wawel",
+            "owner": "toczygroszek",
+            "value": 776
+        },
+        {
+            "id": 7246650,
+            "code": "GC891GV",
+            "name": "2.1👻Eros bendato ▫️🗿",
+            "owner": "niuton",
+            "value": 693
+        },
+        {
+            "id": 8744531,
+            "code": "GC9XA6J",
+            "name": "Mały Rynek",
+            "owner": "kranfagel",
+            "value": 671
+        },
+        {
+            "id": 7247859,
+            "code": "GC892RV",
+            "name": "Witaj w Krakowie / Welcome to Krakow",
+            "owner": "dami70",
+            "value": 629
+        },
+        {
+            "id": 4114740,
+            "code": "GC4WXGF",
+            "name": "Stara Synagoga",
+            "owner": "dadoskawina",
+            "value": 611
+        },
+        {
+            "id": 9378243,
+            "code": "GCAJJKX",
+            "name": "Smok 🐉 The dragon",
+            "owner": "pigeox69",
+            "value": 607
+        },
+        {
+            "id": 1440726,
+            "code": "GC204ZZ",
+            "name": "Kabaret Piwnica pod Baranami",
+            "owner": "elales",
+            "value": 592
+        },
+        {
+            "id": 7247025,
+            "code": "GC891XY",
+            "name": "The Church of Saints Peter and Paul",
+            "owner": "Pogliś",
+            "value": 538
+        },
+        {
+            "id": 6390401,
+            "code": "GC7B9GX",
+            "name": "Wawelski Czakram / Wawel Chakra",
+            "owner": "Scout_RB",
+            "value": 533
+        },
+        {
+            "id": 6390881,
+            "code": "GC7BA1C",
+            "name": "Kocham Kraków",
+            "owner": "fzhut",
+            "value": 511
+        },
+        {
+            "id": 6283397,
+            "code": "GC77P65",
+            "name": "♥ Krakow: One of the Oldest Churches [PL/EN]",
+            "owner": "A&MP",
+            "value": 428
+        },
+        {
+            "id": 7247879,
+            "code": "GC892TF",
+            "name": "Okno Papieskie",
+            "owner": "Mazak4444",
+            "value": 412
+        },
+        {
+            "id": 10246807,
+            "code": "GCBGQE3",
+            "name": "Latarnia umarłych - Kapliczka św. Gertrudy",
+            "owner": "Milk_Bandit",
+            "value": 408
+        },
+        {
+            "id": 9170990,
+            "code": "GCABKZA",
+            "name": "Park Wisławy Szymborskiej ",
+            "owner": "kranfagel",
+            "value": 407
+        },
+        {
+            "id": 7246856,
+            "code": "GC891QF",
+            "name": "Welcome to Krakow ",
+            "owner": "Zator&Sak",
+            "value": 399
+        },
+        {
+            "id": 6913226,
+            "code": "GC7XVJ7",
+            "name": "Kościół św Katarzyny",
+            "owner": "dami70",
+            "value": 379
+        },
+        {
+            "id": 7728376,
+            "code": "GC8T6TC",
+            "name": "Plac Wolnica",
+            "owner": "SuperKrystian",
+            "value": 376
+        },
+        {
+            "id": 7246532,
+            "code": "GC891D1",
+            "name": "DŻOK",
+            "owner": "longmen76",
+            "value": 369
+        },
+        {
+            "id": 7246776,
+            "code": "GC891MX",
+            "name": "Auschwitz",
+            "owner": "Miszczus",
+            "value": 357
+        },
+        {
+            "id": 2181940,
+            "code": "GC2T193",
+            "name": "Plac Matejki",
+            "owner": "elales",
+            "value": 352
+        },
+        {
+            "id": 955244,
+            "code": "GC1EVT8",
+            "name": "Chairs - Ghetto Memorial",
+            "owner": "elales",
+            "value": 349
+        },
+        {
+            "id": 1401240,
+            "code": "GC1YTX7",
+            "name": "Collegium Novum",
+            "owner": "elales",
+            "value": 327
+        },
+        {
+            "id": 8527858,
+            "code": "GC9N1Q4",
+            "name": "Bazylika św. Stanisława",
+            "owner": "dami70",
+            "value": 262
+        },
+        {
+            "id": 10246154,
+            "code": "GCBGPR1",
+            "name": "MNK - Sukiennice 2.0 [PL/EN]",
+            "owner": "holdasy",
+            "value": 255
+        },
+        {
+            "id": 2258461,
+            "code": "GC2WJXG",
+            "name": "Auschwitz - The forgotten cemetery",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 248
+        },
+        {
+            "id": 9378814,
+            "code": "GCAJK7A",
+            "name": "Wieliczka (Virtual Reward 4.0) PL/EN",
+            "owner": "ptaki_polski_13",
+            "value": 245
+        },
+        {
+            "id": 4069204,
+            "code": "GC4VC4J",
+            "name": "Świnoujście",
+            "owner": "dadoskawina",
+            "value": 241
+        },
+        {
+            "id": 1521278,
+            "code": "GC22VTD",
+            "name": "Massolit",
+            "owner": "elales",
+            "value": 241
+        },
+        {
+            "id": 8495908,
+            "code": "GC9KZFF",
+            "name": "Śpiące lwy na straży geotajemnic",
+            "owner": "PIG_PIB",
+            "value": 226
+        },
+        {
+            "id": 2002213,
+            "code": "GC2K08E",
+            "name": "Wiadukt kolejowy nad Lubicz",
+            "owner": "elales",
+            "value": 212
+        },
+        {
+            "id": 5144089,
+            "code": "GC60EM9",
+            "name": "Kolor granatu",
+            "owner": "[unknown name]",
+            "value": 201
+        },
+        {
+            "id": 2929167,
+            "code": "GC3K3V6",
+            "name": "Pałac  Pana  Prezydenta / Mayor's Palace",
+            "owner": "vasco01",
+            "value": 199
+        },
+        {
+            "id": 1081148,
+            "code": "GC1K2TN",
+            "name": "Wieliczka Salt Mine",
+            "owner": "znackar_ml",
+            "value": 196
+        },
+        {
+            "id": 1525025,
+            "code": "GC22ZP9",
+            "name": "Most Piłsudskiego",
+            "owner": "elales",
+            "value": 188
+        },
+        {
+            "id": 7246531,
+            "code": "GC891D0",
+            "name": "Światowe dziedzictwo / World Heritage",
+            "owner": "Lady Murazor",
+            "value": 183
+        },
+        {
+            "id": 2195861,
+            "code": "GC2TFR5",
+            "name": "Dom z minaretem",
+            "owner": "elales",
+            "value": 180
+        },
+        {
+            "id": 2393591,
+            "code": "GC314GH",
+            "name": "Rynek Podgórski",
+            "owner": "holdasy",
+            "value": 172
+        },
+        {
+            "id": 10006145,
+            "code": "GCB8N0T",
+            "name": "Wesołe krówki / Happy cows ",
+            "owner": "EkaSyr_Mantis",
+            "value": 164
+        },
+        {
+            "id": 9349559,
+            "code": "GCAHKRK",
+            "name": "Kraków's GeoCachers Welcome You!",
+            "owner": "barucci",
+            "value": 161
+        },
+        {
+            "id": 4114697,
+            "code": "GC4WXF3",
+            "name": "Smok Wawelski",
+            "owner": "dadoskawina",
+            "value": 161
+        },
+        {
+            "id": 9680465,
+            "code": "GCAXQ40",
+            "name": "Kopalnia Soli \"Wieliczka\" #2",
+            "owner": "Leon17171717",
+            "value": 160
+        },
+        {
+            "id": 10232240,
+            "code": "GCBG896",
+            "name": "Plac Inwalidów",
+            "owner": "Milk_Bandit",
+            "value": 159
+        },
+        {
+            "id": 7851664,
+            "code": "GC8YB3D",
+            "name": "Klaudia's TB House",
+            "owner": "dami70",
+            "value": 156
+        },
+        {
+            "id": 6389737,
+            "code": "GC7B8VF",
+            "name": "Salt Mine in Wieliczka - Regis",
+            "owner": "VladMordock",
+            "value": 156
+        },
+        {
+            "id": 9602505,
+            "code": "GCAV405",
+            "name": "Piękna skała po przejściach (PL/EN)",
+            "owner": "Lucky_Luke78",
+            "value": 155
+        },
+        {
+            "id": 10270833,
+            "code": "GCBHHE4",
+            "name": "Jurajski Ocean przy Dworcu ( PL / EN )",
+            "owner": "barucci",
+            "value": 151
+        },
+        {
+            "id": 7892680,
+            "code": "GC8ZPRG",
+            "name": "Krupówki",
+            "owner": "koszar",
+            "value": 149
+        },
+        {
+            "id": 5798257,
+            "code": "GC6PDBF",
+            "name": "Si(O2)enna 1",
+            "owner": "niuton",
+            "value": 137
+        },
+        {
+            "id": 10518340,
+            "code": "GCBTW07",
+            "name": "Krakow-Poland",
+            "owner": "NarutePower",
+            "value": 133
+        },
+        {
+            "id": 9325841,
+            "code": "GCAGV3G",
+            "name": "KRAKOW AIRPORT ADVENTURE LAB - BONUS",
+            "owner": "Pelpolek",
+            "value": 131
+        },
+        {
+            "id": 6517076,
+            "code": "GC7FHB6",
+            "name": "Kaplica Piotra i Pawła",
+            "owner": "dami70",
+            "value": 129
+        },
+        {
+            "id": 9129314,
+            "code": "GCAA7JY",
+            "name": "Ciekawe miejsca Wieliczki 5 Szyb Górsko",
+            "owner": "Leon17171717",
+            "value": 127
+        },
+        {
+            "id": 7949407,
+            "code": "GC91KTD",
+            "name": "Next To Sculptures",
+            "owner": "charlosek",
+            "value": 127
+        },
+        {
+            "id": 7246713,
+            "code": "GC891JW",
+            "name": "Śpiący Rycerz / Sleeping Knight",
+            "owner": "MrDeadhead",
+            "value": 125
+        },
+        {
+            "id": 10518902,
+            "code": "GCBTWJB",
+            "name": "Auschwitz Birkenau",
+            "owner": "NarutePower",
+            "value": 124
+        },
+        {
+            "id": 4725896,
+            "code": "GC5HDF6",
+            "name": "Planty im. Floriana Nowackiego",
+            "owner": "holoskawina",
+            "value": 123
+        },
+        {
+            "id": 10291586,
+            "code": "GCBJ81J",
+            "name": "MEMORIES",
+            "owner": "Leire8",
+            "value": 122
+        },
+        {
+            "id": 9299467,
+            "code": "GCAFYMQ",
+            "name": "I ❤️ Kraków ",
+            "owner": "kranfagel",
+            "value": 122
+        },
+        {
+            "id": 1564186,
+            "code": "GC249EH",
+            "name": "Wieliczka",
+            "owner": "elales",
+            "value": 121
+        },
+        {
+            "id": 7125072,
+            "code": "GC84Z0Z",
+            "name": "MNK - Kamienica Szołayskich [PL/EN]",
+            "owner": "elales",
+            "value": 119
+        },
+        {
+            "id": 3136426,
+            "code": "GC3V2FZ",
+            "name": "Wawelskie skamieniałości / Wawel Hill fossils",
+            "owner": "Murazor",
+            "value": 119
+        },
+        {
+            "id": 9852222,
+            "code": "GCB3FVH",
+            "name": "Tarnowski Rynek",
+            "owner": "Gwiazdeczka_",
+            "value": 113
+        },
+        {
+            "id": 1430727,
+            "code": "GC1ZTJD",
+            "name": "Eyes Up",
+            "owner": "soratte",
+            "value": 109
+        },
+        {
+            "id": 9855848,
+            "code": "GCB3KKG",
+            "name": "Pomnik Tadeusza Rejtana",
+            "owner": "Krecik40",
+            "value": 107
+        },
+        {
+            "id": 4114566,
+            "code": "GC4WXAW",
+            "name": "Most Grunwaldzki",
+            "owner": "dadoskawina",
+            "value": 107
+        },
+        {
+            "id": 8985085,
+            "code": "GCA5CGC",
+            "name": "Zabytki Krakowa - Adventure Lab Bonus",
+            "owner": "Krecik40",
+            "value": 106
+        },
+        {
+            "id": 2953824,
+            "code": "GC3KYFJ",
+            "name": "Auschwitz - the rail siding (GC/TB hotel)",
+            "owner": "Sandra_Piotr_BUKOWNO",
+            "value": 104
+        },
+        {
+            "id": 10522373,
+            "code": "GCBV06A",
+            "name": "Skwer Kory",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 103
+        },
+        {
+            "id": 9586024,
+            "code": "GCATHVG",
+            "name": "Tam, gdzie stał Lenin",
+            "owner": "1990ds",
+            "value": 101
+        },
+        {
+            "id": 7389256,
+            "code": "GC8DTY1",
+            "name": "MNK - Dom Jana Matejki [PL/EN]",
+            "owner": "Bamboleon",
+            "value": 99
+        },
+        {
+            "id": 9596076,
+            "code": "GCATX9R",
+            "name": "fontanna przy rynku górnym w Wieliczce",
+            "owner": "RZZW",
+            "value": 98
+        },
+        {
+            "id": 8224508,
+            "code": "GC9AW2M",
+            "name": "RAMPA ŻYDOWSKA / Judenrampe",
+            "owner": "Sidziny",
+            "value": 98
+        },
+        {
+            "id": 7493087,
+            "code": "GC8H9ZD",
+            "name": "Bima",
+            "owner": "Abramelin",
+            "value": 98
+        },
+        {
+            "id": 7109086,
+            "code": "GC84DC9",
+            "name": "O krakowskim chłopcu i dzwonie Zygmunta",
+            "owner": "Perla09",
+            "value": 96
+        },
+        {
+            "id": 6238612,
+            "code": "GC766JF",
+            "name": "Kościół Zmartwychwstania Pańskiego  (ul.Łobzowska)",
+            "owner": "dami70",
+            "value": 96
+        },
+        {
+            "id": 8391588,
+            "code": "GC9GEYA",
+            "name": "Księżówka ",
+            "owner": "Andrzejsoon",
+            "value": 94
+        },
+        {
+            "id": 5451493,
+            "code": "GC6ARGH",
+            "name": "Ammonoidea  - Basilica Corporis Christi.",
+            "owner": "niuton",
+            "value": 94
+        },
+        {
+            "id": 4355139,
+            "code": "GC54ZN9",
+            "name": "QUEEN JADWIGA’S FOOT",
+            "owner": "semaprint",
+            "value": 93
+        },
+        {
+            "id": 3745852,
+            "code": "GC4FGMW",
+            "name": "Kasprowy Wierch - 1987m",
+            "owner": "mp.fcb",
+            "value": 92
+        },
+        {
+            "id": 8916708,
+            "code": "GCA33BN",
+            "name": "Kolorowy Spacer po Krakowie - #2 Park Jordana ",
+            "owner": "Tamara770",
+            "value": 91
+        },
+        {
+            "id": 6523273,
+            "code": "GC7FQT3",
+            "name": "Wały Wiślane #46 (2.0)",
+            "owner": "dami70",
+            "value": 88
+        },
+        {
+            "id": 9375669,
+            "code": "GCAJFYW",
+            "name": "Kopiec Krakusa",
+            "owner": "100procent",
+            "value": 87
+        },
+        {
+            "id": 9478425,
+            "code": "GCANYWJ",
+            "name": "Zalew Zakrzówek [4/7]",
+            "owner": "LeAPiMi",
+            "value": 87
+        },
+        {
+            "id": 9258962,
+            "code": "GCAEJG4",
+            "name": "Spacer koło Pustyni Błędowskiej #3",
+            "owner": "Milk_Bandit",
+            "value": 87
+        },
+        {
+            "id": 4158076,
+            "code": "GC4YBKD",
+            "name": "Following The Regal Footprints",
+            "owner": "Lady Murazor",
+            "value": 87
+        },
+        {
+            "id": 9723038,
+            "code": "GCAZ5DA",
+            "name": "Maszkaron \"Filmowiec\"",
+            "owner": "Gwiazdeczka_",
+            "value": 86
+        },
+        {
+            "id": 9258953,
+            "code": "GCAEJFV",
+            "name": "Spacer koło Pustyni Błędowskiej #2",
+            "owner": "Milk_Bandit",
+            "value": 86
+        },
+        {
+            "id": 1416374,
+            "code": "GC1ZAMD",
+            "name": "Fabryka Schindlera | Schindler Factory",
+            "owner": "elales",
+            "value": 86
+        },
+        {
+            "id": 9219529,
+            "code": "GCAD8F3",
+            "name": "Interesujące Zakopane #4",
+            "owner": "Andrzejsoon",
+            "value": 85
+        },
+        {
+            "id": 7246972,
+            "code": "GC891W7",
+            "name": "Największa łąka w mieście",
+            "owner": "najlepsi<3",
+            "value": 84
+        },
+        {
+            "id": 10048186,
+            "code": "GCBA2QZ",
+            "name": "Kościół Świętego Krzyża w Zakopanem",
+            "owner": "Andrzejsoon",
+            "value": 83
+        },
+        {
+            "id": 8259379,
+            "code": "GC9C1BG",
+            "name": "Welcome to Wieliczka!",
+            "owner": "karibud",
+            "value": 82
+        },
+        {
+            "id": 1007170,
+            "code": "GC1GJV9",
+            "name": "Wadowice Zdrój (Wadowice Spring)",
+            "owner": "nemrodek",
+            "value": 81
+        },
+        {
+            "id": 9258979,
+            "code": "GCAEJGN",
+            "name": "Spacer koło Pustyni Błędowskiej #7",
+            "owner": "Milk_Bandit",
+            "value": 80
+        },
+        {
+            "id": 7745551,
+            "code": "GC8TRND",
+            "name": "Patroni krowoderskich ulic -Zbrojowie ",
+            "owner": "Krecik40",
+            "value": 80
+        },
+        {
+            "id": 7389585,
+            "code": "GC8DV8M",
+            "name": "MNK - Muzeum XX Czartoryskich [PL/EN]",
+            "owner": "soratte",
+            "value": 80
+        },
+        {
+            "id": 6632975,
+            "code": "GC7KDYW",
+            "name": "PL/EN Legendy krakowskie #3 ZACZAROWANE GOŁĘBIE",
+            "owner": "hejgosia",
+            "value": 80
+        },
+        {
+            "id": 6390225,
+            "code": "GC7B9B7",
+            "name": "קזימיירז",
+            "owner": "Pelpolek",
+            "value": 80
+        },
+        {
+            "id": 4563263,
+            "code": "GC5BZ7Z",
+            "name": "TRZY KORONY MOUNTAIN HUT TB/GC HOTEL",
+            "owner": "Sidziny",
+            "value": 80
+        },
+        {
+            "id": 10519418,
+            "code": "GCBTX40",
+            "name": "Trakt Solny w Wieliczce / Salt Route in Wieliczka ",
+            "owner": "pocztapp",
+            "value": 78
+        },
+        {
+            "id": 6205369,
+            "code": "GC75304",
+            "name": "Kościół Wszystkich Świętych - Krościenko n/D",
+            "owner": "monikajar",
+            "value": 78
+        },
+        {
+            "id": 9990478,
+            "code": "GCB84PD",
+            "name": "#2 Trójca Wieszczów Narodowych ''Adam Mickiewicz\"",
+            "owner": "Tutmozis",
+            "value": 77
+        },
+        {
+            "id": 9365629,
+            "code": "GCAJ5G0",
+            "name": "Challenge # 1B Mastery 7 x 12 x 1",
+            "owner": "Krecik40",
+            "value": 76
+        },
+        {
+            "id": 10250004,
+            "code": "GCBGVR7",
+            "name": "Lubelska",
+            "owner": "Svarträv",
+            "value": 75
+        },
+        {
+            "id": 9931307,
+            "code": "GCB654N",
+            "name": "Artystyczny Ogród Krakowian",
+            "owner": "UnicornCacherPL",
+            "value": 75
+        },
+        {
+            "id": 9479893,
+            "code": "GCAP0CY",
+            "name": "Stopka Królowej Jadwigi",
+            "owner": "Perla09",
+            "value": 75
+        },
+        {
+            "id": 7960426,
+            "code": "GC9208W",
+            "name": "Dolina ku Dziurze",
+            "owner": "charlosek",
+            "value": 75
+        },
+        {
+            "id": 5140736,
+            "code": "GC60B54",
+            "name": "Jurassic Krakow - Alma Mater",
+            "owner": "Lady Murazor",
+            "value": 74
+        },
+        {
+            "id": 2640485,
+            "code": "GC39DDW",
+            "name": "Nano Krokiew",
+            "owner": "Kuba i Jagoda",
+            "value": 74
+        },
+        {
+            "id": 10507810,
+            "code": "GCBTG1H",
+            "name": "chodniczek górali",
+            "owner": "Blanka67_plakal",
+            "value": 73
+        },
+        {
+            "id": 8470856,
+            "code": "GC9K4DB",
+            "name": "Kościół bł. Anieli Salawy",
+            "owner": "dami70",
+            "value": 73
+        },
+        {
+            "id": 9053387,
+            "code": "GCA7NJN",
+            "name": "Kapliczka z 1853 roku",
+            "owner": "aforyzm",
+            "value": 72
+        },
+        {
+            "id": 7919335,
+            "code": "GC90KGB",
+            "name": "Smrekowa v.2 ",
+            "owner": "qba_sam",
+            "value": 72
+        },
+        {
+            "id": 7246500,
+            "code": "GC891C0",
+            "name": "Babia Góra",
+            "owner": "[unknown name]",
+            "value": 72
+        },
+        {
+            "id": 9902795,
+            "code": "GCB56EY",
+            "name": "Park miejski im. Lecha Kaczyńskiego ",
+            "owner": "qba_sam",
+            "value": 71
+        },
+        {
+            "id": 4884342,
+            "code": "GC5PQBB",
+            "name": "Lokomotywa",
+            "owner": "gooniesy",
+            "value": 71
+        },
+        {
+            "id": 10538034,
+            "code": "GCBVGFG",
+            "name": "ul. Dębnicka",
+            "owner": "michal0767",
+            "value": 69
+        },
+        {
+            "id": 9735208,
+            "code": "GCAZJ2X",
+            "name": "Kościół w Chochołowie",
+            "owner": "matiszymek",
+            "value": 69
+        },
+        {
+            "id": 9368866,
+            "code": "GCAJ8WD",
+            "name": "Kanonicza",
+            "owner": "nemrodek",
+            "value": 69
+        },
+        {
+            "id": 9258930,
+            "code": "GCAEJF3",
+            "name": "Spacer koło Pustyni Błędowskiej #1",
+            "owner": "Milk_Bandit",
+            "value": 69
+        },
+        {
+            "id": 2108717,
+            "code": "GC2PJ32",
+            "name": "Muzeum Manggha",
+            "owner": "elales",
+            "value": 69
+        },
+        {
+            "id": 4951830,
+            "code": "GC5T0JC",
+            "name": "EDK - Stacja VIII",
+            "owner": "pbklipa",
+            "value": 68
+        },
+        {
+            "id": 10040663,
+            "code": "GCB9TY9",
+            "name": "U wrót Polski.",
+            "owner": "dagon3t_PLEU",
+            "value": 66
+        },
+        {
+            "id": 7951878,
+            "code": "GC91PC4",
+            "name": "Nad Bystrą",
+            "owner": "charlosek",
+            "value": 66
+        },
+        {
+            "id": 1401965,
+            "code": "GC1YVMK",
+            "name": "Morskie Oko",
+            "owner": "Team Fährtensucher",
+            "value": 66
+        },
+        {
+            "id": 8914062,
+            "code": "GCA30KA",
+            "name": "Chlapek buduje drogę",
+            "owner": "holoskawina",
+            "value": 65
+        },
+        {
+            "id": 7103178,
+            "code": "GC8477P",
+            "name": "Ulica Grodzka",
+            "owner": "IzabelaiSzymon",
+            "value": 65
+        },
+        {
+            "id": 8053410,
+            "code": "GC9541B",
+            "name": "Teatr Witkacy",
+            "owner": "charlosek",
+            "value": 64
+        },
+        {
+            "id": 10445400,
+            "code": "GCBQD3A",
+            "name": "ul. Stroma",
+            "owner": "stara_baba",
+            "value": 63
+        },
+        {
+            "id": 10460713,
+            "code": "GCBQY19",
+            "name": "fajna pompa wodna",
+            "owner": "Kot_Kremik",
+            "value": 63
+        },
+        {
+            "id": 10443969,
+            "code": "GCBQBK5",
+            "name": "The Liberator Mural (Hetmańska 4)",
+            "owner": "MPadison",
+            "value": 63
+        },
+        {
+            "id": 10434097,
+            "code": "GCBQ1AP",
+            "name": "II LO im. Króla Jana III Sobieskiego",
+            "owner": "Tassle_hoff",
+            "value": 63
+        },
+        {
+            "id": 10155574,
+            "code": "GCBDNG3",
+            "name": "Dawniej Zakład dziś Bloki Mieszkalne ",
+            "owner": "Krecik40",
+            "value": 63
+        },
+        {
+            "id": 10052869,
+            "code": "GCBA7M1",
+            "name": "Secrets of Długa Street",
+            "owner": "Milk_Bandit",
+            "value": 63
+        },
+        {
+            "id": 9377415,
+            "code": "GCAJHR6",
+            "name": "Kopiec Kościuszki / Kosciuszko Mount",
+            "owner": "Anderith",
+            "value": 63
+        },
+        {
+            "id": 10283198,
+            "code": "GCBHZA0",
+            "name": "Do Diabła z tym AI #19",
+            "owner": "TomekS1976",
+            "value": 62
+        },
+        {
+            "id": 10057913,
+            "code": "GCBACWQ",
+            "name": "Zawodzie - Krościenko n/Dunajcem",
+            "owner": "pocztapp",
+            "value": 62
+        },
+        {
+            "id": 9077381,
+            "code": "GCA8FHN",
+            "name": "OMNOMNOMNOMNOM",
+            "owner": "MorowyDzik",
+            "value": 62
+        },
+        {
+            "id": 182922,
+            "code": "GCKY4M",
+            "name": "The Kosciuszko Mound ",
+            "owner": "elales",
+            "value": 62
+        },
+        {
+            "id": 10582905,
+            "code": "GCBX15Z",
+            "name": "Błonia Krakowskie ",
+            "owner": "jjacek_kaczmarczyk",
+            "value": 61
+        },
+        {
+            "id": 10560635,
+            "code": "GCBW90J",
+            "name": "Wapienne Zęby - Stylolit (PL/EN)",
+            "owner": "Bartek_X",
+            "value": 61
+        },
+        {
+            "id": 10283148,
+            "code": "GCBHZ8C",
+            "name": "Do Diabła z tym AI #9",
+            "owner": "TomekS1976",
+            "value": 61
+        },
+        {
+            "id": 10283196,
+            "code": "GCBHZ9Y",
+            "name": "Do Diabła z tym AI #18",
+            "owner": "TomekS1976",
+            "value": 61
+        },
+        {
+            "id": 9587038,
+            "code": "GCATJX7",
+            "name": "PETka mierząca wysoko / PETty aiming high",
+            "owner": "daksya",
+            "value": 61
+        },
+        {
+            "id": 6874162,
+            "code": "GC7WGY3",
+            "name": "GP 55 Zatorska",
+            "owner": "Byrt",
+            "value": 61
+        },
+        {
+            "id": 4982860,
+            "code": "GC5V1WB",
+            "name": "Siądź pod mym liściem",
+            "owner": "fzhut",
+            "value": 61
+        },
+        {
+            "id": 10571890,
+            "code": "GCBWMPM",
+            "name": "Kacpers carparking Paradise ",
+            "owner": "hmpsseekers",
+            "value": 60
+        },
+        {
+            "id": 8142689,
+            "code": "GC983YA",
+            "name": "MOP Zakrzów",
+            "owner": "Smerfetka1987",
+            "value": 60
+        },
+        {
+            "id": 2092634,
+            "code": "GC2P1B8",
+            "name": "Fort Benedykt (Twierdza Kraków)",
+            "owner": "elales",
+            "value": 60
+        },
+        {
+            "id": 10283152,
+            "code": "GCBHZ8G",
+            "name": "Do Diabła z tym AI #10",
+            "owner": "TomekS1976",
+            "value": 59
+        },
+        {
+            "id": 10283194,
+            "code": "GCBHZ9W",
+            "name": "Do Diabła z tym AI #17",
+            "owner": "TomekS1976",
+            "value": 59
+        },
+        {
+            "id": 9997605,
+            "code": "GCB8C4A",
+            "name": "#3Trójca Wieszczów Narodowych 'Zygmunt Krasiński'",
+            "owner": "Tutmozis",
+            "value": 59
+        },
+        {
+            "id": 7243783,
+            "code": "GC88YHB",
+            "name": "Kościół Matki Boskiej Częstochowskiej",
+            "owner": "dami70",
+            "value": 59
+        },
+        {
+            "id": 10618615,
+            "code": "GCBY7AX",
+            "name": "Save trees ",
+            "owner": "cosmic_virus",
+            "value": 58
+        },
+        {
+            "id": 10283172,
+            "code": "GCBHZ95",
+            "name": "Do Diabła z tym AI #15",
+            "owner": "TomekS1976",
+            "value": 58
+        },
+        {
+            "id": 10283176,
+            "code": "GCBHZ99",
+            "name": "Do Diabła z tym AI #16",
+            "owner": "TomekS1976",
+            "value": 58
+        },
+        {
+            "id": 10282881,
+            "code": "GCBHYZR",
+            "name": "Do Diabła z tym AI #98",
+            "owner": "Anderith",
+            "value": 58
+        },
+        {
+            "id": 9441689,
+            "code": "GCAMPMH",
+            "name": "Wieliczka #4 Ulica Henryka Sienkiewicza ",
+            "owner": "xSzaryy",
+            "value": 58
+        },
+        {
+            "id": 9340964,
+            "code": "GCAHAVB",
+            "name": "Ławeczka Poetów ",
+            "owner": "Einsztein27",
+            "value": 58
+        },
+        {
+            "id": 6387671,
+            "code": "GC7B6NV",
+            "name": "Miasto Jana Pawła II - John Paul II town",
+            "owner": "nemrodek",
+            "value": 58
+        },
+        {
+            "id": 4951834,
+            "code": "GC5T0JG",
+            "name": "EDK - Stacja IX",
+            "owner": "pbklipa",
+            "value": 58
+        },
+        {
+            "id": 10538006,
+            "code": "GCBVGEK",
+            "name": "Budowniczym mistrzejowickiego kościoła ",
+            "owner": "Gieroy",
+            "value": 57
+        },
+        {
+            "id": 10535089,
+            "code": "GCBVDDG",
+            "name": "Zielona Budka ",
+            "owner": "Gieroy",
+            "value": 57
+        },
+        {
+            "id": 10283200,
+            "code": "GCBHZA2",
+            "name": "Do Diabła z tym AI #20",
+            "owner": "TomekS1976",
+            "value": 57
+        },
+        {
+            "id": 10283209,
+            "code": "GCBHZAB",
+            "name": "Do Diabła z tym AI #22",
+            "owner": "TomekS1976",
+            "value": 57
+        },
+        {
+            "id": 10283171,
+            "code": "GCBHZ94",
+            "name": "Do Diabła z tym AI #14",
+            "owner": "TomekS1976",
+            "value": 57
+        },
+        {
+            "id": 10298918,
+            "code": "GCBJFN3",
+            "name": "Do diabła z tym AI #39",
+            "owner": "Q_inka",
+            "value": 57
+        },
+        {
+            "id": 10282882,
+            "code": "GCBHYZT",
+            "name": "Do Diabła z tym AI #99",
+            "owner": "Anderith",
+            "value": 57
+        },
+        {
+            "id": 10282391,
+            "code": "GCBHYEZ",
+            "name": "Do Diabła z tym AI #34",
+            "owner": "Anderith",
+            "value": 57
+        },
+        {
+            "id": 10183479,
+            "code": "GCBEKH8",
+            "name": "MOP Zbójecka Góra",
+            "owner": "Jaguarski",
+            "value": 57
+        },
+        {
+            "id": 10129667,
+            "code": "GCBCTHC",
+            "name": "Mozaika w kinie \"Kijów\"",
+            "owner": "pocztapp",
+            "value": 57
+        },
+        {
+            "id": 9238119,
+            "code": "GCADWTR",
+            "name": "Kamieniołom Libana PL / EN",
+            "owner": "Anderith",
+            "value": 57
+        },
+        {
+            "id": 8456393,
+            "code": "GC9JMBT",
+            "name": "Kościół Drewniany",
+            "owner": "ambjaslo",
+            "value": 57
+        },
+        {
+            "id": 10283161,
+            "code": "GCBHZ8T",
+            "name": "Do Diabła z tym AI #12",
+            "owner": "TomekS1976",
+            "value": 56
+        },
+        {
+            "id": 10315559,
+            "code": "GCBK1ZX",
+            "name": "Do diabła z tym AI #48",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10327372,
+            "code": "GCBKE8Z",
+            "name": "Do diabła z tym AI #52",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10315568,
+            "code": "GCBK206",
+            "name": "Do diabła z tym AI #50",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10298333,
+            "code": "GCBJF27",
+            "name": "Do diabła z tym AI! #54",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298336,
+            "code": "GCBJF2A",
+            "name": "Do diabła z tym AI! #55",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298337,
+            "code": "GCBJF2B",
+            "name": "Do diabła z tym AI! #56",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298338,
+            "code": "GCBJF2C",
+            "name": "Do diabła z tym AI! #57",
+            "owner": "Emson_",
+            "value": 56
+        },
+        {
+            "id": 10298921,
+            "code": "GCBJFN6",
+            "name": "Do diabła z tym AI #40",
+            "owner": "Q_inka",
+            "value": 56
+        },
+        {
+            "id": 10202450,
+            "code": "GCBF897",
+            "name": "Obok bobra",
+            "owner": "królKrak",
+            "value": 56
+        },
+        {
+            "id": 9924256,
+            "code": "GCB5XT7",
+            "name": "Park Zdrojowy #5 - Pod starą remizą",
+            "owner": "xe_vis",
+            "value": 56
+        },
+        {
+            "id": 9801223,
+            "code": "GCB1RRD",
+            "name": "Wspomnienie z Czarnogóry",
+            "owner": "Justyna94",
+            "value": 56
+        },
+        {
+            "id": 9378689,
+            "code": "GCAJK39",
+            "name": "Park Zakrzówek (Virtual Reward 4.0) 📷",
+            "owner": "yuve",
+            "value": 56
+        },
+        {
+            "id": 7953148,
+            "code": "GC91QP3",
+            "name": "Abandoned Ski Lift",
+            "owner": "charlosek",
+            "value": 56
+        },
+        {
+            "id": 10283206,
+            "code": "GCBHZA8",
+            "name": "Do Diabła z tym AI #21",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283130,
+            "code": "GCBHZ7T",
+            "name": "Do Diabła z tym AI #5",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283140,
+            "code": "GCBHZ84",
+            "name": "Do Diabła z tym AI #7",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283141,
+            "code": "GCBHZ85",
+            "name": "Do Diabła z tym AI #8",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283158,
+            "code": "GCBHZ8P",
+            "name": "Do Diabła z tym AI #11",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10283230,
+            "code": "GCBHZB1",
+            "name": "Do Diabła z tym AI #28",
+            "owner": "TomekS1976",
+            "value": 55
+        },
+        {
+            "id": 10301298,
+            "code": "GCBJJ4W",
+            "name": "Do diabła z tym AI #45",
+            "owner": "Q_inka",
+            "value": 55
+        },
+        {
+            "id": 10298342,
+            "code": "GCBJF2G",
+            "name": "Do diabła z tym AI! #59",
+            "owner": "Emson_",
+            "value": 55
+        },
+        {
+            "id": 10298898,
+            "code": "GCBJFME",
+            "name": "Do diabła z tym AI #29",
+            "owner": "Q_inka",
+            "value": 55
+        },
+        {
+            "id": 10327381,
+            "code": "GCBKE98",
+            "name": "Do diabła z tym AI #86",
+            "owner": "Q_inka",
+            "value": 55
+        },
+        {
+            "id": 10282874,
+            "code": "GCBHYZH",
+            "name": "Do Diabła z tym AI #90",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10282879,
+            "code": "GCBHYZP",
+            "name": "Do Diabła z tym AI #96",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10282880,
+            "code": "GCBHYZQ",
+            "name": "Do Diabła z tym AI #97",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10282388,
+            "code": "GCBHYEW",
+            "name": "Do Diabła z tym AI #02",
+            "owner": "Anderith",
+            "value": 55
+        },
+        {
+            "id": 10156603,
+            "code": "GCBDPJ9",
+            "name": "Park Dolina Kurczaba",
+            "owner": "bigosss",
+            "value": 55
+        },
+        {
+            "id": 3833145,
+            "code": "GC4JEFR",
+            "name": "Pijalnia \"Antoni\"",
+            "owner": "DESANTZŁY",
+            "value": 55
+        },
+        {
+            "id": 10402224,
+            "code": "GCBNZ5H",
+            "name": "Blue #M59",
+            "owner": "najlepsi<3",
+            "value": 54
+        },
+        {
+            "id": 10402229,
+            "code": "GCBNZ5P",
+            "name": "Blue #M60",
+            "owner": "najlepsi<3",
+            "value": 54
+        },
+        {
+            "id": 10373244,
+            "code": "GCBN00P",
+            "name": "Do Diabła z tym AI #100",
+            "owner": "Anderith",
+            "value": 54
+        },
+        {
+            "id": 10283226,
+            "code": "GCBHZAX",
+            "name": "Do Diabła z tym AI #27",
+            "owner": "TomekS1976",
+            "value": 54
+        },
+        {
+            "id": 10327389,
+            "code": "GCBKE9G",
+            "name": "Do diabła z tym AI #93",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10298332,
+            "code": "GCBJF26",
+            "name": "Do diabła z tym AI! #53",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298343,
+            "code": "GCBJF2H",
+            "name": "Do diabła z tym AI! #60",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298345,
+            "code": "GCBJF2K",
+            "name": "Do diabła z tym AI! #61",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298350,
+            "code": "GCBJF2R",
+            "name": "Do diabła z tym AI! #62",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298351,
+            "code": "GCBJF2T",
+            "name": "Do diabła z tym AI! #63",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298353,
+            "code": "GCBJF2W",
+            "name": "Do diabła z tym AI! #64",
+            "owner": "Emson_",
+            "value": 54
+        },
+        {
+            "id": 10298916,
+            "code": "GCBJFN1",
+            "name": "Do diabła z tym AI #38",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10315564,
+            "code": "GCBK202",
+            "name": "Do diabła z tym AI #49",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10327386,
+            "code": "GCBKE9D",
+            "name": "Do diabła z tym AI #92",
+            "owner": "Q_inka",
+            "value": 54
+        },
+        {
+            "id": 10282878,
+            "code": "GCBHYZN",
+            "name": "Do Diabła z tym AI #95",
+            "owner": "Anderith",
+            "value": 54
+        },
+        {
+            "id": 10282396,
+            "code": "GCBHYF4",
+            "name": "Do Diabła z tym AI #36",
+            "owner": "Anderith",
+            "value": 54
+        },
+        {
+            "id": 10225351,
+            "code": "GCBG13Z",
+            "name": "MOP Widoma Wschód",
+            "owner": "Piętaszek",
+            "value": 54
+        },
+        {
+            "id": 10110549,
+            "code": "GCBC5MN",
+            "name": "Trzepak koło basenu",
+            "owner": "KoderGeoCaching",
+            "value": 54
+        },
+        {
+            "id": 9936633,
+            "code": "GCB6ANF",
+            "name": "Park Zdrojowy #7 - W środku lasu",
+            "owner": "xe_vis",
+            "value": 54
+        },
+        {
+            "id": 9546301,
+            "code": "GCAR7G4",
+            "name": "Arena Kraków",
+            "owner": "falcon1984pl",
+            "value": 54
+        },
+        {
+            "id": 3820173,
+            "code": "GC4J10A",
+            "name": "W ogrodzie sensorycznym",
+            "owner": "DESANTZŁY",
+            "value": 54
+        },
+        {
+            "id": 2887350,
+            "code": "GC3HPA8",
+            "name": "Widokówka Tatr",
+            "owner": "elales",
+            "value": 54
+        },
+        {
+            "id": 10283124,
+            "code": "GCBHZ7K",
+            "name": "Do Diabła z tym AI #3",
+            "owner": "TomekS1976",
+            "value": 53
+        },
+        {
+            "id": 10283129,
+            "code": "GCBHZ7R",
+            "name": "Do Diabła z tym AI #4",
+            "owner": "TomekS1976",
+            "value": 53
+        },
+        {
+            "id": 10315555,
+            "code": "GCBK1ZR",
+            "name": "Do diabła z tym AI #47",
+            "owner": "Q_inka",
+            "value": 53
+        },
+        {
+            "id": 10327370,
+            "code": "GCBKE8X",
+            "name": "Do diabła z tym AI #51",
+            "owner": "Q_inka",
+            "value": 53
+        },
+        {
+            "id": 10298356,
+            "code": "GCBJF2Z",
+            "name": "Do diabła z tym AI! #65",
+            "owner": "Emson_",
+            "value": 53
+        },
+        {
+            "id": 10327378,
+            "code": "GCBKE95",
+            "name": "Do diabła z tym AI #85",
+            "owner": "Q_inka",
+            "value": 53
+        },
+        {
+            "id": 10282872,
+            "code": "GCBHYZF",
+            "name": "Do Diabła z tym AI #89",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282877,
+            "code": "GCBHYZM",
+            "name": "Do Diabła z tym AI #94",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282400,
+            "code": "GCBHYF8",
+            "name": "Do Diabła z tym AI #37",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282413,
+            "code": "GCBHYFN",
+            "name": "Do Diabła z tym AI #72",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282421,
+            "code": "GCBHYFY",
+            "name": "Do Diabła z tym AI #87",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10282422,
+            "code": "GCBHYFZ",
+            "name": "Do Diabła z tym AI #88",
+            "owner": "Anderith",
+            "value": 53
+        },
+        {
+            "id": 10199000,
+            "code": "GCBF4NY",
+            "name": "Gdzie dziś polecisz?",
+            "owner": "NINJA_Pro_12",
+            "value": 53
+        },
+        {
+            "id": 9951393,
+            "code": "GCB6V1K",
+            "name": "Ære til treet som forener folk og land",
+            "owner": "elales",
+            "value": 53
+        },
+        {
+            "id": 9923055,
+            "code": "GCB5WHF",
+            "name": "Park Zdrojowy #1",
+            "owner": "xe_vis",
+            "value": 53
+        },
+        {
+            "id": 10425615,
+            "code": "GCBPQG3",
+            "name": "MOP Widoma Zachód",
+            "owner": "Piętaszek",
+            "value": 52
+        },
+        {
+            "id": 10283136,
+            "code": "GCBHZ80",
+            "name": "Do Diabła z tym AI #6",
+            "owner": "TomekS1976",
+            "value": 52
+        },
+        {
+            "id": 10301303,
+            "code": "GCBJJ51",
+            "name": "Do diabła z tym AI #46",
+            "owner": "Q_inka",
+            "value": 52
+        },
+        {
+            "id": 10298913,
+            "code": "GCBJFMY",
+            "name": "Do diabła z tym AI #32",
+            "owner": "Q_inka",
+            "value": 52
+        },
+        {
+            "id": 10282875,
+            "code": "GCBHYZJ",
+            "name": "Do Diabła z tym AI #91",
+            "owner": "Anderith",
+            "value": 52
+        },
+        {
+            "id": 10282410,
+            "code": "GCBHYFJ",
+            "name": "Do Diabła z tym AI #71",
+            "owner": "Anderith",
+            "value": 52
+        },
+        {
+            "id": 10282419,
+            "code": "GCBHYFW",
+            "name": "Do Diabła z tym AI #75",
+            "owner": "Anderith",
+            "value": 52
+        },
+        {
+            "id": 9677218,
+            "code": "GCAXKQ8",
+            "name": "Kościół Dziesięciu Tysięcy Męczenników",
+            "owner": "Doctor_on_bike",
+            "value": 52
+        },
+        {
+            "id": 9558749,
+            "code": "GCARMEN",
+            "name": "Biblioteczka pod Aniołami 😇",
+            "owner": "kranfagel",
+            "value": 52
+        },
+        {
+            "id": 9258967,
+            "code": "GCAEJG9",
+            "name": "Spacer koło Pustyni Błędowskiej #4",
+            "owner": "Milk_Bandit",
+            "value": 52
+        },
+        {
+            "id": 6283826,
+            "code": "GC77PM0",
+            "name": "Anioły / Angels [PL/EN]",
+            "owner": "TheVoytekBear",
+            "value": 52
+        },
+        {
+            "id": 10283212,
+            "code": "GCBHZAE",
+            "name": "Do Diabła z tym AI #23",
+            "owner": "TomekS1976",
+            "value": 51
+        },
+        {
+            "id": 10283221,
+            "code": "GCBHZAQ",
+            "name": "Do Diabła z tym AI #26",
+            "owner": "TomekS1976",
+            "value": 51
+        },
+        {
+            "id": 10298330,
+            "code": "GCBJF24",
+            "name": "Do diabła z tym AI! #35",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298363,
+            "code": "GCBJF36",
+            "name": "Do diabła z tym AI! #67",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298364,
+            "code": "GCBJF37",
+            "name": "Do diabła z tym AI! #76",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298376,
+            "code": "GCBJF3K",
+            "name": "Do diabła z tym AI! #78",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298380,
+            "code": "GCBJF3Q",
+            "name": "Do diabła z tym AI! #81",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298385,
+            "code": "GCBJF3X",
+            "name": "Do diabła z tym AI! #83",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10298387,
+            "code": "GCBJF3Z",
+            "name": "Do diabła z tym AI! #84",
+            "owner": "Emson_",
+            "value": 51
+        },
+        {
+            "id": 10282401,
+            "code": "GCBHYF9",
+            "name": "Do Diabła z tym AI #68",
+            "owner": "Anderith",
+            "value": 51
+        },
+        {
+            "id": 10282404,
+            "code": "GCBHYFC",
+            "name": "Do Diabła z tym AI #69",
+            "owner": "Anderith",
+            "value": 51
+        },
+        {
+            "id": 10282407,
+            "code": "GCBHYFF",
+            "name": "Do Diabła z tym AI #70",
+            "owner": "Anderith",
+            "value": 51
+        },
+        {
+            "id": 9514309,
+            "code": "GCAQ574",
+            "name": "AUSCHWITZWIELICZKA",
+            "owner": "elales",
+            "value": 51
+        },
+        {
+            "id": 9237896,
+            "code": "GCADWJJ",
+            "name": "Osiedle Zachodnia",
+            "owner": "i85q",
+            "value": 51
+        },
+        {
+            "id": 9042666,
+            "code": "GCA7ADV",
+            "name": "Planty Mistrzejowickie",
+            "owner": "Kiciput",
+            "value": 51
+        },
+        {
+            "id": 10283167,
+            "code": "GCBHZ90",
+            "name": "Do Diabła z tym AI #13",
+            "owner": "TomekS1976",
+            "value": 50
+        },
+        {
+            "id": 10283215,
+            "code": "GCBHZAH",
+            "name": "Do Diabła z tym AI #24",
+            "owner": "TomekS1976",
+            "value": 50
+        },
+        {
+            "id": 10301279,
+            "code": "GCBJJ48",
+            "name": "Do diabła z tym AI #41",
+            "owner": "Q_inka",
+            "value": 50
+        },
+        {
+            "id": 10298340,
+            "code": "GCBJF2E",
+            "name": "Do diabła z tym AI! #58",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298361,
+            "code": "GCBJF34",
+            "name": "Do diabła z tym AI! #66",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298374,
+            "code": "GCBJF3H",
+            "name": "Do diabła z tym AI! #77",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298377,
+            "code": "GCBJF3M",
+            "name": "Do diabła z tym AI! #79",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10298379,
+            "code": "GCBJF3P",
+            "name": "Do diabła z tym AI! #80",
+            "owner": "Emson_",
+            "value": 50
+        },
+        {
+            "id": 10282386,
+            "code": "GCBHYET",
+            "name": "Do Diabła z tym AI #01",
+            "owner": "Anderith",
+            "value": 50
+        },
+        {
+            "id": 10282416,
+            "code": "GCBHYFR",
+            "name": "Do Diabła z tym AI #74",
+            "owner": "Anderith",
+            "value": 50
+        },
+        {
+            "id": 9080315,
+            "code": "GCA8JKA",
+            "name": "Street food in Kazimierz - Adventure Lab Bonus",
+            "owner": "kranfagel",
+            "value": 50
+        },
+        {
+            "id": 8600926,
+            "code": "GC9QFR5",
+            "name": "Pętla #3 - osiedle Piastów",
+            "owner": "udar2",
+            "value": 50
+        },
+        {
+            "id": 4038121,
+            "code": "GC4TARX",
+            "name": "Na zdrowie! [PL/EN]",
+            "owner": "[unknown name]",
+            "value": 50
+        },
+        {
+            "id": 3255032,
+            "code": "GC3Z1XZ",
+            "name": "Shelter on Hala Kondratowa",
+            "owner": "mehus-pl",
+            "value": 50
+        },
+        {
+            "id": 10587464,
+            "code": "GCBX5Y1",
+            "name": "The Lost Treasure of Błonia",
+            "owner": "Milk_Bandit",
+            "value": 49
+        },
+        {
+            "id": 10298383,
+            "code": "GCBJF3V",
+            "name": "Do diabła z tym AI! #82",
+            "owner": "Emson_",
+            "value": 49
+        },
+        {
+            "id": 10298905,
+            "code": "GCBJFMN",
+            "name": "Do diabła z tym AI #30",
+            "owner": "Q_inka",
+            "value": 49
+        },
+        {
+            "id": 10298910,
+            "code": "GCBJFMV",
+            "name": "Do diabła z tym AI #31",
+            "owner": "Q_inka",
+            "value": 49
+        },
+        {
+            "id": 10282415,
+            "code": "GCBHYFQ",
+            "name": "Do Diabła z tym AI #73",
+            "owner": "Anderith",
+            "value": 49
+        },
+        {
+            "id": 9377687,
+            "code": "GCAJJ1Z",
+            "name": "Murowaniec",
+            "owner": "Jouka01",
+            "value": 49
+        },
+        {
+            "id": 9227484,
+            "code": "GCADGQP",
+            "name": "Park Jalu Kurka v. 2",
+            "owner": "Murazor",
+            "value": 49
+        },
+        {
+            "id": 8741265,
+            "code": "GC9X6T7",
+            "name": "\"Spirala kosmiczna\"- New Huta SocArt",
+            "owner": "Piętaszek",
+            "value": 49
+        },
+        {
+            "id": 7966295,
+            "code": "GC926C6",
+            "name": "MOP Stanisławice",
+            "owner": "Smerfetka1987",
+            "value": 49
+        },
+        {
+            "id": 7395497,
+            "code": "GC8E1DB",
+            "name": "Zamek Królewski w Niepołomicach",
+            "owner": "TomPL",
+            "value": 49
+        },
+        {
+            "id": 10283219,
+            "code": "GCBHZAN",
+            "name": "Do Diabła z tym AI #25",
+            "owner": "TomekS1976",
+            "value": 48
+        },
+        {
+            "id": 10301295,
+            "code": "GCBJJ4R",
+            "name": "Do diabła z tym AI #44",
+            "owner": "Q_inka",
+            "value": 48
+        },
+        {
+            "id": 10298915,
+            "code": "GCBJFN0",
+            "name": "Do diabła z tym AI #33",
+            "owner": "Q_inka",
+            "value": 48
+        },
+        {
+            "id": 10200288,
+            "code": "GCBF61F",
+            "name": "Ciepło w Krakowie#1",
+            "owner": "posukiwacze_skarbow",
+            "value": 48
+        },
+        {
+            "id": 10151061,
+            "code": "GCBDGTG",
+            "name": "Pętla autobusowa Nowy Bieżanów Południe",
+            "owner": "psycha_siada",
+            "value": 48
+        },
+        {
+            "id": 8522814,
+            "code": "GC9MWFD",
+            "name": "Śladami S. Wyspiańskiego - Adwenture Lab- Bonus",
+            "owner": "dami70",
+            "value": 48
+        },
+        {
+            "id": 7493117,
+            "code": "GC8HA0C",
+            "name": "MOP Komorów",
+            "owner": "Abramelin",
+            "value": 48
+        },
+        {
+            "id": 6285391,
+            "code": "GC77R8F",
+            "name": "karmel",
+            "owner": "ravpawlisz",
+            "value": 48
+        }
+    ]
+}
