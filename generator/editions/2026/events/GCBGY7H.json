@@ -1,5 +1,8 @@
 {
     "code": "GCBGY7H",
+    "header_position": "bottom",
+    "source_start_date": "2026-01-20 18:00:00",
+    "attended_count": 14,
     "title": "Żółty ser? Tak, poproszę :)",
     "date": "2026-01-20",
     "organizers": [
@@ -9,5 +12,47 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBGY7H",
-    "source_end_date": "2026-01-20 18:30:00"
+    "source_end_date": "2026-01-20 18:30:00",
+    "cover": {
+        "path": "media/events/GCBGY7H/06f6e4bdd2511097829323697c2ad6a4fce91ba2d49f672e819c0e33f0a43c2c.jpg",
+        "id": "b5e754a6-fae8-4fa8-aa10-7060cb2d44bd",
+        "source": "https://img.geocaching.com/cache/log/large/b5e754a6-fae8-4fa8-aa10-7060cb2d44bd.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=a81479e3-c4f0-41f7-ac97-eabfddec7db3",
+        "description": "fishu 5",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBGY7H/9b969d6773e8f8b9ea9dfa5a6c9f3d706fdbea8ade5429c7bcf1816ad7902dc3.jpg",
+                "id": "55c6a19d-2a40-4a20-8655-a39b0652c612",
+                "source": "https://img.geocaching.com/cache/log/large/55c6a19d-2a40-4a20-8655-a39b0652c612.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d58e73db-8062-4722-85fa-fbbdf7dd80b4",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBGY7H/e9c1c479f152b2364c8250da7c3655416a643b4bccd834848108fe928868daaf.jpg",
+                "id": "90e7924f-d6f0-4a43-af40-ce182573e46c",
+                "source": "https://img.geocaching.com/cache/log/large/90e7924f-d6f0-4a43-af40-ce182573e46c.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=0fcde903-a28e-4a52-b0bb-8ca30e6aab1b",
+                "description": "Logbook"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "werka_keszerka",
+            "text": "Pobłogosławione i pojedzone. Bardzo smaczna podróż po serowych zakątkach świata.",
+            "log": "https://coord.info/GL1FX4327"
+        },
+        {
+            "author": "pocztapp",
+            "text": "Czy ser był mrożony? Nie... Wszystkie serki nadawały się do spożycia choć na polu było mroźno!",
+            "log": "https://coord.info/GL1FX45PT"
+        }
+    ],
+    "mniam_count": 1
 }

@@ -1,13 +1,59 @@
 {
     "code": "GCBAR0K",
+    "source_start_date": "2026-01-18 16:00:00",
+    "attended_count": 24,
     "title": "Logo Geocaching Kraków - bluzy i koszulki",
     "date": "2026-01-18",
     "organizers": [
-        "kranfagel"
+        "kranfagel",
+        "leneia",
+        "marcin3243"
     ],
     "description": "",
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBAR0K",
-    "source_end_date": "2026-01-18 16:30:00"
+    "source_end_date": "2026-01-18 16:30:00",
+    "cover": {
+        "path": "media/events/GCBAR0K/6136d089cfbab2c117c65965fc6a759162599ebcaef5a7a52c63705bf3572f37.jpg",
+        "id": "7003cd94-b9f6-413b-8ece-16bc80f11508",
+        "source": "https://img.geocaching.com/cache/log/large/7003cd94-b9f6-413b-8ece-16bc80f11508.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=e32476d8-57a2-4e88-9539-29cd14f705a8",
+        "description": "Image",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBAR0K/69037958510a31c65eb6fb32b86b9754834a5032bf0328637aeda6e548e438d1.jpg",
+                "id": "74d934c7-d9e0-497d-869a-5bdfa2942be7",
+                "source": "https://img.geocaching.com/cache/log/large/74d934c7-d9e0-497d-869a-5bdfa2942be7.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=17a6162b-91df-4155-a794-ffc06957eef3",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBAR0K/1292b71696deaae2e8bcf8ae97feb33d02f8149172263aca7850e993a7b268ce.jpg",
+                "id": "ee54763a-1f18-4955-87b9-6b26568920c9",
+                "source": "https://img.geocaching.com/cache/log/large/ee54763a-1f18-4955-87b9-6b26568920c9.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=361ea5cb-0833-442a-90db-1c0669f7ae00",
+                "description": "Image"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "barucci",
+            "text": "Bluzy i koszulki sztos, bedzie noszone! Dzieki za ogarniecie calego zamowienia i logistyki!",
+            "log": "https://coord.info/GL1FWW4RK"
+        },
+        {
+            "author": "Perla09",
+            "text": "Dziękuję leneia i kranfagel za realizację zamówienia \"od A do Zet\", dzięki któremu będzie widoczna nasza geo- społeczność.",
+            "log": "https://coord.info/GL1FWW6PX"
+        }
+    ],
+    "mniam_count": 0
 }

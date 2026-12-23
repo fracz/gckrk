@@ -36,10 +36,10 @@ function downloadAvatar(string $url): ?string {
     return null;
 }
 
-function refreshAvatars(string $year, string $config, bool $memoriesOnly = false): void {
+function refreshAvatars(string $year, string $config, bool $memoriesOnly = false, ?string $eventCode = null): void {
     [$dir] = edition($year);
     $people = [];
-    foreach ($memoriesOnly ? [] : statisticsDefinitions($dir) as $id => $definition) {
+    foreach (($memoriesOnly || $eventCode !== null) ? [] : statisticsDefinitions($dir) as $id => $definition) {
         if ($definition['source']['kind'] !== 'project-gc-top-finders') continue;
         $path = "$dir/snapshots/$id.json";
         if (!is_file($path)) {
@@ -55,10 +55,23 @@ function refreshAvatars(string $year, string $config, bool $memoriesOnly = false
             $people[$row['id']] = $row['name'];
         }
     }
-    foreach (memorySnapshot($dir) as $memory) {
-        $people['memory-' . hash('sha256', $memory['nickname'])] = $memory['nickname'];
+    if ($eventCode !== null) {
+        $gc = code($eventCode);
+        $event = jsonFile("$dir/events/$gc.json");
+        foreach (strings($event['organizers'] ?? null, "$gc.organizers") as $nickname) $people['memory-' . hash('sha256', $nickname)] = $nickname;
+        $quotes = $event['quotes'] ?? [];
+        if (!is_array($quotes) || !array_is_list($quotes)) fail("$gc.quotes musi być tablicą cytatów");
+        foreach ($quotes as $quote) {
+            if (!is_array($quote)) fail("Niepoprawny cytat $gc");
+            $nickname = text($quote['author'] ?? null, "$gc.quotes.author");
+            $people['memory-' . hash('sha256', $nickname)] = $nickname;
+        }
+    } else {
+        foreach (memorySnapshot($dir) as $memory) {
+            $people['memory-' . hash('sha256', $memory['nickname'])] = $memory['nickname'];
+        }
     }
-    if (!$people) fail('Brak osób w zapisanych rankingach i wspomnieniach');
+    if (!$people) fail('Brak osób do pobrania avatarów');
     $pdo = db($config);
     $urls = [];
     try {

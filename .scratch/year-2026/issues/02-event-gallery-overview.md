@@ -4,7 +4,7 @@
 
 **Blocked by:** 01.
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] CLI pobiera materiały tylko wskazanego eventu. Nie pobiera przy okazji zdjęć pozostałych wydarzeń.
 - [ ] Sposób uwierzytelnienia jest zgodny z dostępnym mechanizmem GeoPulse, bez uruchamiania jego poleceń, zmieniania bazy ani dodawania nowego procesu automatycznego logowania.

@@ -1,5 +1,7 @@
 {
     "code": "GCBH44G",
+    "source_start_date": "2026-01-19 17:15:00",
+    "attended_count": 9,
     "title": "Pierwszy Dzień Popcornu w Bolesławiu ",
     "date": "2026-01-19",
     "organizers": [
@@ -9,5 +11,38 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBH44G",
-    "source_end_date": "2026-01-19 17:45:00"
+    "source_end_date": "2026-01-19 17:45:00",
+    "cover": {
+        "path": "media/events/GCBH44G/fdf07c006e01b541d145dd9e9b07a834efc4c51cd9f900dae56054ad2ff7c775.jpg",
+        "id": "b3616620-e8b1-4ce5-a50f-266b87144c86",
+        "source": "https://img.geocaching.com/cache/log/large/b3616620-e8b1-4ce5-a50f-266b87144c86.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5df49e1e-dd17-44cd-bfa7-56075ed0911f",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBH44G/04942a5c38fdfae57bce7728393be2b807962ea02313d446777b01817804575c.jpg",
+                "id": "232d4de0-04e0-4f5f-b7bd-2cd07e12ea4e",
+                "source": "https://img.geocaching.com/cache/log/large/232d4de0-04e0-4f5f-b7bd-2cd07e12ea4e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e19d5829-b948-486b-96ef-11c6c60afc3f",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "WUJCIAS",
+            "text": "Bardzo miłe spotkanie, rozmowy na tematy keszerskie i okołokeszerskie z pewnością zaowocują w przyszłości.",
+            "log": "https://coord.info/GL1FX1366"
+        },
+        {
+            "author": "Sandra_Piotr_BUKOWNO",
+            "text": "Dziękujemy za spotkanie, które przedłużyło się z regulaminowych 30 minut, do prawie dwóch godzin.",
+            "log": "https://coord.info/GL1FX1P1M"
+        }
+    ],
+    "mniam_count": 0
 }

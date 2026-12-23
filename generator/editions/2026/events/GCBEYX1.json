@@ -1,5 +1,7 @@
 {
     "code": "GCBEYX1",
+    "source_start_date": "2026-01-07 18:00:00",
+    "attended_count": 15,
     "title": "Czytasz, słuchasz czy oglądasz? ",
     "date": "2026-01-07",
     "organizers": [
@@ -9,5 +11,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBEYX1",
-    "source_end_date": "2026-01-07 18:30:00"
+    "source_end_date": "2026-01-07 18:30:00",
+    "cover": {
+        "path": "media/events/GCBEYX1/3e8570a96091e2b83e51cc91dae36aa4bfe0c046784f8369bf5c117d29bdc924.jpg",
+        "id": "17eb6b3d-5b20-43cf-9f3e-5e169a360abd",
+        "source": "https://img.geocaching.com/cache/log/large/17eb6b3d-5b20-43cf-9f3e-5e169a360abd.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=2bb9c5ce-d7da-4df8-894d-d5ba2ce52333",
+        "description": "Image 1",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBEYX1/62984f05e32186efe6f374257de6e82f6d4aeff6d1a679801a32120997509d18.jpg",
+                "id": "147d9b02-3280-4e12-97f8-b069c414396b",
+                "source": "https://img.geocaching.com/cache/log/large/147d9b02-3280-4e12-97f8-b069c414396b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=6ca308f7-75a0-40da-a64b-df2df99c46a3",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBEYX1/e4cac407cba52d330fa88dd6ead0e43b74ac035359f0f35cb43d2021fde44b32.jpg",
+                "id": "395b5fbf-0800-4e0e-bb8d-c67af53d51d6",
+                "source": "https://img.geocaching.com/cache/log/large/395b5fbf-0800-4e0e-bb8d-c67af53d51d6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=97beed30-28ac-4c1d-bacf-3d8c89169a28",
+                "description": "Książki które obecnie czytam :)"
+            },
+            {
+                "path": "media/events/GCBEYX1/4470605b94b9a56caf45a039ee169b52125fd4053390ffc80a33ab0f374f3ba5.jpg",
+                "id": "4e07083e-66ba-4155-afb1-25195ce18f54",
+                "source": "https://img.geocaching.com/cache/log/large/4e07083e-66ba-4155-afb1-25195ce18f54.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=d078c6be-8979-4042-a4e0-d2999bdb8135",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Pogliś",
+            "text": "Zastanawiałem się jak bardzo będziemy aktywni i kto coś opowie, ale na szczęście logbook pomógł i Qinka wycisnęła z nas trochę odwagi do opowiadania, sam też miałem okazję 😂",
+            "log": "https://coord.info/GL1FVT7PC"
+        },
+        {
+            "author": "TomekS1976",
+            "text": "Chętnie przysłuchiwałem się wypowiedziom uczestników, fajnie było sobie przypomnieć, że jakiś twórca i dzieło istnieją i dowiedzieć o dotąd mi nieznanych.",
+            "log": "https://coord.info/GL1FVTCYE"
+        }
+    ],
+    "mniam_count": 0
 }

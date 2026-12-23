@@ -33,6 +33,14 @@ Polecenia poniżej uruchamiaj z katalogu repozytorium:
 
    Podgląd jest dostępny pod `http://127.0.0.1:8080/`; opcjonalny trzeci argument zmienia port. Po edycji JSON ponownie uruchom `build` i odśwież przeglądarkę. Podgląd nie pobiera danych.
 
+`collect` zapisuje też `attended_count`, `mniam_count` oraz `source_start_date` i `source_end_date`. Aby odświeżyć te pola dla wszystkich eventów z listy edycji, bez zmieniania ich opracowania, użyj:
+
+```sh
+php generator/cli.php refresh-event-details 2026
+```
+
+Opcjonalny argument po roku wskazuje plik konfiguracji bazy. Dane pochodzą z GeoPulse, z transakcji tylko do odczytu. `attended_count` to liczba dostępnych logów Attended w tabeli `geopulse_log_malopolska`, nie liczba uczestników ani gwarancja kompletności źródła; brak pola oznacza brak danych, nie zero. `mniam_count` to liczba logów dowolnego typu, których treść zawiera dokładny znacznik `{MNIAM}` (z uwzględnieniem wielkości liter); wielokrotne wystąpienie w jednym logu liczy się raz. `source_start_date` i `source_end_date` przechowują daty i godziny źródłowe w UTC; na slajdzie godziny są przeliczane na `Europe/Warsaw`. Dane zapisane w JSON nie odświeżają się podczas budowania.
+
 Gotowy wynik to samodzielny plik `2026.html` w katalogu głównym repozytorium: zawiera lokalne zasoby i wybrane zdjęcia, więc można go otworzyć lub opublikować bez dodatkowych plików. Jest on zastępowany przy każdym poprawnym budowaniu edycji 2026. Alternatywny wynik to `generator/output/2026/current/`: otwórz `index.html` bezpośrednio lub opublikuj **zawartość** tego katalogu jako statyczną stronę. Budowanie nie łączy się z bazą ani siecią. Każdy poprawny build tworzy nową wersję i atomowo przełącza `current`; błędne dane nie zastępują poprzedniej wersji. Stare wersje i nieudane próby pozostają w ignorowanym katalogu `output/` i można je usuwać ręcznie.
 
 Konfiguracja edycji, pliki eventów i wybrane zdjęcia są trwałymi danymi do wersjonowania. `output/`, `cache/` i `config.local.php` są ignorowane przez Git; nie umieszczaj haseł w JSON ani zdjęciach. Surowe zdjęcia, inne niewybrane materiały i konfiguracja bazy nie są kopiowane do wyniku.
@@ -105,4 +113,33 @@ Opcjonalny ostatni argument wskazuje plik konfiguracji bazy GeoPulse, tak jak w 
 
 Otwórz `generator/cache/galleries/2026/GCB2GBZ/index.html` w przeglądarce. `manifest.json` zawiera identyfikatory zdjęć, adresy źródłowe, dostępne odnośniki do logów i sumy kontrolne; widok galerii nie udostępnia autorów. Komenda przechodzi przez strony galerii, która zawiera zdjęcia logów, i podaje liczbę zdjęć oraz stron. Dostęp jest ograniczony uprawnieniami użytej sesji; usunięte lub niedostępne materiały mogą nie pojawić się w źródle. W razie błędu raport oznacza wynik jako niepełny, a poprawnie pobrane zdjęcia pozostają w cache. Ponowienie sprawdza istniejące pliki i pobiera brakujące lub uszkodzone. Starsze pobrane materiały pozostają w cache także po zniknięciu ze źródła; po pełnym pobraniu są oznaczane w przeglądzie i w polu `source_current` manifestu.
 
-Cache nie jest wersjonowany ani publikowany, a polecenie nie zmienia konfiguracji eventu i nie wybiera zdjęć do prezentacji. Przed wykorzystaniem zdjęć sprawdź prawa, zgodę na publikację i metadane; wybrane materiały należy zapisać osobno jako trwałe zasoby.
+Cache nie jest wersjonowany ani publikowany, a polecenie nie zmienia konfiguracji eventu i nie wybiera zdjęć do prezentacji. Pobierana jest dostępna większa wersja bez sufiksu miniatury; przy pierwszym ponowieniu starszy cache z pomniejszonymi obrazami zostanie odświeżony. Nie zmienia to już przygotowanych kopii w edycji: ich wymiana wymaga ponownego przygotowania i jawnej edycji JSON. Przed wykorzystaniem zdjęć sprawdź prawa, zgodę na publikację i metadane; wybrane materiały należy zapisać osobno jako trwałe zasoby.
+
+### Selekcja zdjęć z agentem
+
+1. Otwórz przegląd galerii lub poproś agenta o obejrzenie zdjęć w `cache/galleries/ROK/KOD/`; identyfikatory znajdują się w przeglądzie i `manifest.json`. Własne pliki można obejrzeć bezpośrednio. Agent proponuje różnorodną historię: ludzi, aktywność, miejsce i detal, uwzględnia jakość i unika identycznych lub podobnych kadrów. Nie identyfikuje osób. Organizator decyduje o wyborze, prawach i zgodach.
+2. Dla każdego wybranego zdjęcia przygotuj trwałą kopię i skopiuj wypisany obiekt do JSON eventu:
+
+   ```sh
+   php generator/cli.php prepare-event-photo 2026 GCB2GBZ gallery ID_Z_MANIFESTU
+   php generator/cli.php prepare-event-photo 2026 GCB2GBZ local /ścieżka/własne.jpg
+   ```
+
+   Kopia w `editions/2026/media/events/` to JPEG o boku do 2000 px, z uwzględnioną orientacją EXIF; metadane EXIF są usuwane, przezroczystość zamieniana na białe tło, GIF spłaszczany. Identyfikator, adres źródła, log, opis i autor są wypisywane, o ile źródło je udostępnia. Własne `author` i `source` można dopisać do obiektu. Nie umieszczaj w nich danych uwierzytelniających. Zapisz zdjęcia razem z JSON w Git.
+3. Ustaw `cover` jako obiekt zdjęcia, a `photo_sequence` jako uporządkowaną tablicę grup po 1–3 obiekty. Okładka jest pełnoekranowym tłem; kolejne kliknięcia odsłaniają grupy zdjęć, pozostawiając nagłówek eventu na miejscu. Przykład:
+
+   ```json
+   "cover": {"path": "media/events/GCXXXX/okladka.jpg", "fit": "cover", "position": "50% 40%"},
+   "photo_sequence": [
+     [{"path": "media/events/GCXXXX/widok.jpg"}],
+     [{"path": "media/events/GCXXXX/pion.jpg", "fit": "contain"},
+      {"path": "media/events/GCXXXX/detal.jpg", "fit": "cover", "position": "70% 50%"}]
+   ]
+   ```
+
+   `fit` to `contain` (domyślnie dla sekwencji, całe zdjęcie) lub `cover` (domyślnie dla okładki, wypełnienie z kadrowaniem). `position` to dwie wartości procentowe 0–100, domyślnie `50% 50%`. Pole eventu `"header_position": "top"` (domyślne) lub `"bottom"` umieszcza nagłówek okładki odpowiednio u góry albo u dołu. Przy zdjęciach i cytatach nagłówek jest zawsze u góry. `author`, jeśli podany, jest wyświetlany na zdjęciu. Kolejność i usunięcie obiektów oznaczają odpowiednio zmianę kolejności i wykluczenie. Gdy `cover` jest ustawione, starsze pole `photo` nie jest używane.
+4. Uruchom `build` i `preview`, a następnie obejrzyj okładkę i kolejne slajdy, także zdjęcia pionowe. Zmiany w JSON wymagają ponownego budowania. Pierwszy zapis jest trwały: odświeżenie galerii nie modyfikuje JSON ani przygotowanych kopii, a build nie korzysta z cache. Niewybrane i wcześniej usunięte z konfiguracji zdjęcia nie trafiają do wyniku.
+
+Opcjonalna tablica `quotes` w JSON eventu wyświetla po zdjęciach grupy do trzech cytatów z nieruchomym nagłówkiem, np. `{"author": "Nick", "text": "Oryginalny fragment logu", "log": "https://coord.info/GL123"}`. Tekst i autor są zapisywane lokalnie, a odnośnik prowadzi do oryginalnego logu. Polecenie `refresh-event-avatars` pobiera również avatary autorów cytatów.
+
+Avatar organizatora wskazanego eventu można pobrać osobno poleceniem `php generator/cli.php refresh-event-avatars 2026 GCB2GBZ`. Używa ono tej samej bazy i archiwalnych adresów co avatary wspomnień; istniejąca kopia zostaje zachowana, gdy pobranie się nie powiedzie. Build korzysta wyłącznie z lokalnej kopii; przy jej braku pokazuje neutralny symbol. Kod GC i nick organizatora są odnośnikami do Geocaching.com.

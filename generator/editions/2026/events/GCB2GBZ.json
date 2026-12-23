@@ -1,5 +1,8 @@
 {
     "code": "GCB2GBZ",
+    "source_start_date": "2026-01-01 06:00:00",
+    "source_end_date": "2026-01-01 06:30:00",
+    "attended_count": 4,
     "title": "Pierwszy w 2026",
     "date": "2026-01-01",
     "organizers": [
@@ -8,5 +11,54 @@
     "description": "",
     "points": [],
     "photo": "",
-    "source": "https://www.geocaching.com/geocache/GCB2GBZ"
+    "cover": {
+        "path": "media/events/GCB2GBZ/fee4abbdb7a59c30ca756df7851048e46774829caa6424f64c938320c445917f.jpg",
+        "id": "e2d1cfd9-bda4-4833-a858-d35b32ba5249",
+        "source": "https://img.geocaching.com/cache/log/large/e2d1cfd9-bda4-4833-a858-d35b32ba5249.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=36ddf1c5-3ee6-477a-b7b1-1f2de4c3d041",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCB2GBZ/43590eef19a3c3c2bb960fa543227d71d8497bcbcb6748ba01108c5e9065c573.jpg",
+                "id": "9e3b2cb4-d6c3-42bc-8d5d-ff9787797ad9",
+                "source": "https://img.geocaching.com/cache/log/large/9e3b2cb4-d6c3-42bc-8d5d-ff9787797ad9.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7c04006f-2537-4975-8bef-e434e64641c8",
+                "description": "Image 3"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCB2GBZ/7f0a968ac9aa96a0705ec017f8ff054ded06c7939f063c7f776265e3bdc3412f.jpg",
+                "id": "ae8a05d1-814a-4c18-b436-57fe50dfee9e",
+                "source": "https://img.geocaching.com/cache/log/large/ae8a05d1-814a-4c18-b436-57fe50dfee9e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7c04006f-2537-4975-8bef-e434e64641c8",
+                "description": "Image 2"
+            },
+            {
+                "path": "media/events/GCB2GBZ/11bc7d4a42f4fc821ce29b6d2345b44711aa2fb4e4561c64f752dca0a1b6e126.jpg",
+                "id": "55a9e2b0-5a0c-4a65-9b15-36d145ec8454",
+                "source": "https://img.geocaching.com/cache/log/large/55a9e2b0-5a0c-4a65-9b15-36d145ec8454.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=436212f2-5ff8-4c18-8fbc-acb26d5a564d",
+                "description": "Zdjęcie 3"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "EkaSyr_Mantis",
+            "text": "Pierwszy kesz! Pierwszy event! Dobry początek 2026 roku!\nWszyscy uczestnicy otrzymali kartki do planowania swojego geokeszroku 2026.",
+            "log": "https://coord.info/GL1FTT6E5"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Efektownego wschodu słońca nie było, były jednak ładne widoki i ciekawe rozmowy, a na koniec Owner zachęcił nas do wyznaczenia sobie celów na ten rok, rozdając specjalne formularze.",
+            "log": "https://coord.info/GL1FTT6VM"
+        }
+    ],
+    "source": "https://www.geocaching.com/geocache/GCB2GBZ",
+    "mniam_count": 0
 }

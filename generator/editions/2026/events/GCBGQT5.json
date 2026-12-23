@@ -1,5 +1,8 @@
 {
     "code": "GCBGQT5",
+    "header_position": "bottom",
+    "source_start_date": "2026-01-15 17:45:00",
+    "attended_count": 18,
     "title": "Christmas Jigsaw - rewanż",
     "date": "2026-01-15",
     "organizers": [
@@ -9,5 +12,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBGQT5",
-    "source_end_date": "2026-01-15 20:00:00"
+    "source_end_date": "2026-01-15 20:00:00",
+    "cover": {
+        "path": "media/events/GCBGQT5/aac606845e224e177cfb116d032393ed2846894972575a85b01317014dd1b453.jpg",
+        "id": "19c9bbe2-21ed-4499-82de-78cdade268db",
+        "source": "https://img.geocaching.com/cache/log/large/19c9bbe2-21ed-4499-82de-78cdade268db.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=c4709980-8330-4def-9c5a-23dc5e698d0c",
+        "description": "Image 6",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBGQT5/899eeef3be349152c5ca825ab1d11ee81a02d1ac70d11f94036a804ea769a388.jpg",
+                "id": "a2b4729f-d432-44fc-a832-01e9a29d2e64",
+                "source": "https://img.geocaching.com/cache/log/large/a2b4729f-d432-44fc-a832-01e9a29d2e64.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=38f95ee8-b119-4ac6-8843-daafd092d854",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBGQT5/fcf60066de89e2ed36adc16f50f4868c775ef4d76149d3322a77264cd102c771.jpg",
+                "id": "d023bca7-74ce-46d8-b0b2-073eb340db63",
+                "source": "https://img.geocaching.com/cache/log/large/d023bca7-74ce-46d8-b0b2-073eb340db63.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=33adeaa7-54be-402d-ac9a-7ee63eed9bdd",
+                "description": "Zdjęcie 1"
+            },
+            {
+                "path": "media/events/GCBGQT5/74e146a62f3332430221cf3b29b6d60a4a066f15d793a2ae3a42f2b773945957.jpg",
+                "id": "7c9168cf-bcc7-419d-b735-1e4505a3ebd5",
+                "source": "https://img.geocaching.com/cache/log/large/7c9168cf-bcc7-419d-b735-1e4505a3ebd5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=ac8f7594-0370-40ad-9250-c14bec5d730f",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "kranfagel",
+            "text": "Jeeej! Ułożone. Ułożyłem DWA. I jestem z tego dumny. Małe puzzle dla człowieka, duże dla układanki. Uf.",
+            "log": "https://coord.info/GL1FWEMN4"
+        },
+        {
+            "author": "barucci",
+            "text": "Tym razem puzzle w końcu padły — w większym składzie i z dobrą energią udało się je ułożyć w całości.",
+            "log": "https://coord.info/GL1FWEVQZ"
+        }
+    ],
+    "mniam_count": 0
 }

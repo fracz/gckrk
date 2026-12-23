@@ -1,5 +1,7 @@
 {
     "code": "GCBGZRD",
+    "source_start_date": "2026-01-22 19:00:00",
+    "attended_count": 12,
     "title": "Dzień Ostrego Sosu 🌶️🔥🥵",
     "date": "2026-01-22",
     "organizers": [
@@ -9,5 +11,47 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBGZRD",
-    "source_end_date": "2026-01-22 19:30:00"
+    "source_end_date": "2026-01-22 19:30:00",
+    "cover": {
+        "path": "media/events/GCBGZRD/ee052e62cdf905c5594f5ecfbfc980a7166424ec02f7d0a321d818f60dceef56.jpg",
+        "id": "3f6fda61-38a9-4aaa-b77e-2c10dc9c4e9f",
+        "source": "https://img.geocaching.com/cache/log/large/3f6fda61-38a9-4aaa-b77e-2c10dc9c4e9f.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5172e1bd-96d8-43fa-b470-ddcb5035edbd",
+        "description": "Event (2) / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBGZRD/76b0034167e29eb3beaf78d03b7002e1bd6aadd45a8d814705095507927bf053.jpg",
+                "id": "528cb731-0fb0-434b-95e9-422b39fb5bb3",
+                "source": "https://img.geocaching.com/cache/log/large/528cb731-0fb0-434b-95e9-422b39fb5bb3.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=49c41a45-cb79-4499-9e11-c17b7a16e1e5",
+                "description": "Organizator eventu i ostre przysmaki"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBGZRD/cd8b3ef93b4f599f480710b8baf7c472d3a6b8ebca40b253064eb3d5c06a1769.jpg",
+                "id": "d870e8ff-5c35-4805-a5d4-baddfde2857f",
+                "source": "https://img.geocaching.com/cache/log/large/d870e8ff-5c35-4805-a5d4-baddfde2857f.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=49c41a45-cb79-4499-9e11-c17b7a16e1e5",
+                "description": "Ostry zestaw"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "falcon1984pl",
+            "text": "Ciekawa dawka teorii a potem próbowanie przeróżnych sosów. Niektóre nieco dawały w kość więc kubeczek mleka był naprawdę pomocny ;)",
+            "log": "https://coord.info/GL1FX95NE"
+        },
+        {
+            "author": "Emson_",
+            "text": "A co do samego wydarzenia, to było chyba wszystko. Mnóstwo sosów, trochę teorii, nachosy, sporo mleka, a nawet pieczywo i oliwa.",
+            "log": "https://coord.info/GL1FX9719"
+        }
+    ],
+    "mniam_count": 1
 }

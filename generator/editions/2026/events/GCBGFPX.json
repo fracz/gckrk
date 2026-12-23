@@ -1,5 +1,7 @@
 {
     "code": "GCBGFPX",
+    "source_start_date": "2026-01-10 17:30:00",
+    "attended_count": 14,
     "title": "Zróbmy 2026 rokiem wspaniałych wspomnień!",
     "date": "2026-01-10",
     "organizers": [
@@ -9,5 +11,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBGFPX",
-    "source_end_date": "2026-01-10 19:00:00"
+    "source_end_date": "2026-01-10 19:00:00",
+    "cover": {
+        "path": "media/events/GCBGFPX/2a4ffe73aba33f469d60ff495460c7deadd840a0774964b53beb0271b173d440.jpg",
+        "id": "2c26d48e-9588-4303-9918-e68ef4020b88",
+        "source": "https://img.geocaching.com/cache/log/large/2c26d48e-9588-4303-9918-e68ef4020b88.png",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=5f72b69c-2ef2-4903-be63-edd786da5caa",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBGFPX/737aade6a1086df06f438c8870b73225cdffd16290d003e37d410f083ed3b162.jpg",
+                "id": "495b2725-0b6a-4f76-bc05-1fa1b8481fe6",
+                "source": "https://img.geocaching.com/cache/log/large/495b2725-0b6a-4f76-bc05-1fa1b8481fe6.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=fb807895-c8e7-49b4-bae4-4b057f073b46",
+                "description": "Zdjęcie 5"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBGFPX/37f2e1ba96766a0cc0ffb9d6b38646a21f595f8d72f02177e3cae92a94997413.jpg",
+                "id": "2f01c95f-0c87-4646-8c13-82a6f3f4711f",
+                "source": "https://img.geocaching.com/cache/log/large/2f01c95f-0c87-4646-8c13-82a6f3f4711f.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=35467e93-4144-4eac-afbc-31304614f03f",
+                "description": "Zdjęcie 1"
+            },
+            {
+                "path": "media/events/GCBGFPX/7a5472cdbd42be93e11c729aa131716ee76d7d44ae2239f9c034f027d76b0aa7.jpg",
+                "id": "b19fb824-4e04-4583-9f23-bd1849950832",
+                "source": "https://img.geocaching.com/cache/log/large/b19fb824-4e04-4583-9f23-bd1849950832.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=69f1f816-9e33-4fac-bf46-a3c723081399",
+                "description": "Zdjęcie 5"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Fishu",
+            "text": "10 stycznia 2026 to był zdecydowanie kreatywny wieczór, powstały cuda cudeńka.",
+            "log": "https://coord.info/GL1FW16RQ"
+        },
+        {
+            "author": "kranfagel",
+            "text": "Dzienniki i spisywanie wspomnień w tej formie zupełnie nie dla mnie, ale podziwiam zapał i pomysłowość wszystkich zaangażowanych osób.",
+            "log": "https://coord.info/GL1FW0Z1B"
+        }
+    ],
+    "mniam_count": 0
 }

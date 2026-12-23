@@ -1,5 +1,7 @@
 {
     "code": "GCBG386",
+    "source_start_date": "2026-01-01 18:30:00",
+    "attended_count": 2,
     "title": "Ciekawe, czy ktoś przyjdzie #2026",
     "date": "2026-01-01",
     "organizers": [
@@ -8,6 +10,29 @@
     "description": "",
     "points": [],
     "photo": "",
+    "cover": {
+        "path": "media/events/GCBG386/6038f2477073827393f898f713b7ad00c273755d5cf31f7e26e596478167c771.jpg",
+        "id": "7d0481db-728e-4c82-88fe-f36dbd1c07bc",
+        "source": "https://img.geocaching.com/cache/log/large/7d0481db-728e-4c82-88fe-f36dbd1c07bc.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=94b060c8-cb6b-48a8-a37c-9521474217f5",
+        "description": "Zdjęcie",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [],
+    "quotes": [
+        {
+            "author": "xMt",
+            "text": "I takich było trzeba, żeby otworzyć zaklejoną na amen paczkę migdałów w czekoladzie, ale wspólny wysiłek doprowadził do zwycięstwa. Oby we wszystkich wyzwaniach nowego roku udawało się tak samo.",
+            "log": "https://coord.info/GL1FTZ5RA"
+        },
+        {
+            "author": "Abramelin",
+            "text": "Mimo atmosferycznego chłodu było ciepło i sympatycznie, udało się zwięźle podsumować miniony rok i wstępnie zaplanować następny a nawet lekko zahaczyć o 2027 ;)",
+            "log": "https://coord.info/GL1FV9CM3"
+        }
+    ],
     "source": "https://www.geocaching.com/geocache/GCBG386",
-    "source_end_date": "2026-01-01 19:00:00"
+    "source_end_date": "2026-01-01 19:00:00",
+    "mniam_count": 0
 }

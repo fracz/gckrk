@@ -1,5 +1,8 @@
 {
     "code": "GCBH6J4",
+    "header_position": "bottom",
+    "source_start_date": "2026-01-30 15:00:00",
+    "attended_count": 19,
     "title": "Rok Jubileuszowy - pierwszy event w Polsce",
     "date": "2026-01-30",
     "organizers": [
@@ -9,5 +12,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBH6J4",
-    "source_end_date": "2026-01-30 16:00:00"
+    "source_end_date": "2026-01-30 16:00:00",
+    "cover": {
+        "path": "media/events/GCBH6J4/c1567a49d44e87d39803d07b7039b4e7c050cbd9d7bfe9695c60462aee8049f5.jpg",
+        "id": "cd569a71-dc2a-4d0a-a15b-6166679b7bd7",
+        "source": "https://img.geocaching.com/cache/log/large/cd569a71-dc2a-4d0a-a15b-6166679b7bd7.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=a3c2bb80-9d82-4231-a1c1-0eb1d18f1cbc",
+        "description": "Event jubileuszowy - Koliba 2026",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBH6J4/9fa930097bd5d4edec4d3f26ec4c824ad94672c92ebd814b7e18d49413c1d122.jpg",
+                "id": "75c4d15b-da35-4685-b62f-665d18aa0e90",
+                "source": "https://img.geocaching.com/cache/log/large/75c4d15b-da35-4685-b62f-665d18aa0e90.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7485bbfc-5a62-49a8-9e2b-5fb78cecc753",
+                "description": ""
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBH6J4/49b056c7f907da7abdf027037c8215c20b13630361b24226bd747f27b5c65730.jpg",
+                "id": "8a70d1a3-72fe-4646-b986-01fb60953d64",
+                "source": "https://img.geocaching.com/cache/log/large/8a70d1a3-72fe-4646-b986-01fb60953d64.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=16afad19-b177-4a3d-b809-1f82459c738f",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBH6J4/0286d06a8e6606051ba7ad987e0b787443ef4580f3a72775e78ae357abca74f8.jpg",
+                "id": "0ea2e293-c995-41e1-b982-3edf48564f9e",
+                "source": "https://img.geocaching.com/cache/log/large/0ea2e293-c995-41e1-b982-3edf48564f9e.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=a3c2bb80-9d82-4231-a1c1-0eb1d18f1cbc",
+                "description": "Event jubileuszowy - Koliba 2026"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "nemrodek",
+            "text": "Po sprawdzeniu zdjęć z pierwszego eventu okazało się, że siedzimy dokładnie w tym samym miejscu co 16 lat temu podczas pierwszego eventu.",
+            "log": "https://coord.info/GL1FY24P3"
+        },
+        {
+            "author": "m2mPL",
+            "text": "Historyczne miejsce, historyczny event sprzed lat i nowa okazja, świętowanie takiego okrągłego jubileuszu :)",
+            "log": "https://coord.info/GL1FY24NM"
+        }
+    ],
+    "mniam_count": 0
 }

@@ -1,5 +1,8 @@
 {
     "code": "GCBGBAT",
+    "source_start_date": "2026-01-01 12:00:00",
+    "source_end_date": "2026-01-01 13:00:00",
+    "attended_count": 19,
     "title": "Nie ma to jak zacząć rok od sprzątania",
     "date": "2026-01-01",
     "organizers": [
@@ -8,6 +11,55 @@
     "description": "",
     "points": [],
     "photo": "",
+    "header_position": "bottom",
+    "cover": {
+        "path": "media/events/GCBGBAT/6e2f98826c7850449a7402df53528b6aa8dbe58a57cd4773a94fb03dabb52b00.jpg",
+        "id": "df10b935-92b5-431a-9224-af121196a161",
+        "source": "https://img.geocaching.com/cache/log/large/df10b935-92b5-431a-9224-af121196a161.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=7801de2e-f1eb-480e-85f2-fc130aca9881",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBGBAT/a7e6c13949f37fcb8f2b708dd9b532df24b26c6dae7610c0fce65d06ebe5a904.jpg",
+                "id": "4d02c383-9751-4e02-b4b6-822c87f4e1b1",
+                "source": "https://img.geocaching.com/cache/log/large/4d02c383-9751-4e02-b4b6-822c87f4e1b1.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=ee7716e3-b3f6-4561-9654-b49ef20938ad",
+                "description": "Zdjęcie 1"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBGBAT/9aff0425ec14960aaa21677d95b98bbee39e200dbd61a625f790044362334daf.jpg",
+                "id": "fa8d8eb0-8925-4cf5-ba8e-740998898f72",
+                "source": "https://img.geocaching.com/cache/log/large/fa8d8eb0-8925-4cf5-ba8e-740998898f72.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=40691887-cf6d-4a0c-8b05-0039f076de66",
+                "description": "Góra śmieci"
+            },
+            {
+                "path": "media/events/GCBGBAT/6c7155443e0a005bb8244a76e2744da7ad4645b6e9d3c993b7c752aa2bd158fc.jpg",
+                "id": "75a9bacd-eaf6-48e6-8132-f627006b3958",
+                "source": "https://img.geocaching.com/cache/log/large/75a9bacd-eaf6-48e6-8132-f627006b3958.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=7801de2e-f1eb-480e-85f2-fc130aca9881",
+                "description": "Logbook"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Majki_Obbi",
+            "text": "Ale Holdas powierzył mi jeszcze zadanie dotargania długiej, niebieskiej rury na miejsce zbiórki i przynajmniej tym sposobem zwróciłem na siebie uwagę ;)",
+            "log": "https://coord.info/GL1FTWP85"
+        },
+        {
+            "author": "piechurek7",
+            "text": "Bardzo dobrze, że pojawiliśmy się tutaj zimą, kiedy roślinność przygruntowa jest w fazie uśpienia. Wiele śmieci skrywało się bowiem pod kłączami i zapewne latem nie mielibyśmy szans ich dostrzec i wydobyć.",
+            "log": "https://coord.info/GL1FTXX6K"
+        }
+    ],
     "source": "https://www.geocaching.com/geocache/GCBGBAT",
-    "source_end_date": "2026-01-01 13:00:00"
+    "mniam_count": 0
 }

@@ -126,27 +126,32 @@ function collectGallery(string $year, string $gc, string $config): void {
                 $seen[$id] = true;
                 $descriptionNode = $xp->query('.//*[contains(concat(" ", normalize-space(@class), " "), " image-description ")]', $anchor->parentNode)->item(0);
                 $item = ['id' => $id, 'source' => $source, 'description' => trim($descriptionNode?->textContent ?? '')];
+                // The gallery's /log/large/ URL redirects to a 640px "_l" image.
+                // The unsuffixed image is available through the canonical cache URL.
+                $downloadSource = 'https://img.geocaching.com/cache/' . $im[1] . '.' . strtolower($im[2]);
                 if (preg_match('~https://www\\.geocaching\\.com/seek/log\\.aspx\\?LUID=([0-9a-f-]{36})~i', $anchor->getAttribute('data-title'), $log)) $item['log'] = 'https://www.geocaching.com/seek/log.aspx?LUID=' . strtolower($log[1]);
                 $file = $id . '.' . strtolower($im[2]);
                 $existing = "$dir/$file";
                 $priorHash = $items[$id]['sha256'] ?? null;
-                $valid = is_file($existing) && @getimagesize($existing) !== false
+                $valid = ($items[$id]['download_source'] ?? null) === $downloadSource
+                    && is_file($existing) && @getimagesize($existing) !== false
                     && ($priorHash === null || (is_string($priorHash) && hash_file('sha256', $existing) === $priorHash));
                 if (!$valid) {
                     try {
-                        $body = galleryRequest($source, $cookie, null, true);
+                        $body = galleryRequest($downloadSource, $cookie, null, true);
                         if (@getimagesizefromstring($body) === false) fail('Odpowiedź nie jest poprawnym zdjęciem');
                         $temp = tempnam($dir, '.photo-');
                         if ($temp === false || file_put_contents($temp, $body) !== strlen($body) || !rename($temp, $existing)) fail('Nie można zapisać zdjęcia');
                     } catch (Throwable $e) {
                         $errors++;
                         fwrite(STDERR, "Nie pobrano zdjęcia $id: " . $e->getMessage() . "\n");
-                        $items[$id] = $item;
+                        if (!isset($items[$id])) $items[$id] = $item;
                         gallerySave($dir, $items, $gc, false, 'Pobieranie w toku lub niepełne.');
                         continue;
                     }
                 }
                 $item['file'] = $file;
+                $item['download_source'] = $downloadSource;
                 $item['sha256'] = hash_file('sha256', $existing);
                 $items[$id] = $item;
                 gallerySave($dir, $items, $gc, false, 'Pobieranie w toku lub niepełne.');

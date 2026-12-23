@@ -1,5 +1,7 @@
 {
     "code": "GCBH2QF",
+    "source_start_date": "2026-01-27 18:00:00",
+    "attended_count": 17,
     "title": "Chodź, opowiem Ci o Polsce - Chrzanów",
     "date": "2026-01-27",
     "organizers": [
@@ -9,5 +11,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBH2QF",
-    "source_end_date": "2026-01-27 18:30:00"
+    "source_end_date": "2026-01-27 18:30:00",
+    "cover": {
+        "path": "media/events/GCBH2QF/d9a9800b56a76fa922fbd26335ed7c6db2a43d4a3920c5a591b243e2cccb836f.jpg",
+        "id": "add982ba-d42c-4ed2-b162-6d3a476be9a6",
+        "source": "https://img.geocaching.com/cache/log/large/add982ba-d42c-4ed2-b162-6d3a476be9a6.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=c867eeed-e880-4efe-90cb-333af3894421",
+        "description": "Event / Majki_Obbi",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBH2QF/6af197d722390ce40ed17a156f95530e2758dee0176a0755964bedc4c7756a72.jpg",
+                "id": "29e0acca-ed1a-4ef2-a7af-2e0d6e7211da",
+                "source": "https://img.geocaching.com/cache/log/large/29e0acca-ed1a-4ef2-a7af-2e0d6e7211da.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=5326b170-be0f-46c8-a414-32ab60c0a082",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBH2QF/b3867866a082699166fb5021647ac958c6fcbbb8020a686d389e105cf882cdb3.jpg",
+                "id": "b18f9dfe-f87c-4545-ac1a-414da2469fc7",
+                "source": "https://img.geocaching.com/cache/log/large/b18f9dfe-f87c-4545-ac1a-414da2469fc7.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=3bddf70d-115d-4ebf-b872-56ca2456fa21",
+                "description": ""
+            },
+            {
+                "path": "media/events/GCBH2QF/ce674298cd58e7a778cb0f5f5d64deee217d2631d436474ca1bea561c8768211.jpg",
+                "id": "1a8d0d7e-5c2f-4184-9043-ba4cf49785ef",
+                "source": "https://img.geocaching.com/cache/log/large/1a8d0d7e-5c2f-4184-9043-ba4cf49785ef.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=c867eeed-e880-4efe-90cb-333af3894421",
+                "description": "Logbook / Majki_Obbi"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Pogliś",
+            "text": "Wiedziałem, że będzie dużo ciekawych informacji o Chrzanowie, ale że aż tak dużo? No jednak się nie spodziewałem 🙂",
+            "log": "https://coord.info/GL1FXV9A6"
+        },
+        {
+            "author": "falcon1984pl",
+            "text": "Przed Majkim chylę czoła za super przygotowanie eventu: gadżety, ciasta, zdjęcia - to wszystko jego zasługa :)",
+            "log": "https://coord.info/GL1FXVAG5"
+        }
+    ],
+    "mniam_count": 0
 }

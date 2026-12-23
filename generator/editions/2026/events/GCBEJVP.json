@@ -1,5 +1,7 @@
 {
     "code": "GCBEJVP",
+    "source_start_date": "2026-01-19 18:00:00",
+    "attended_count": 11,
     "title": "KSzK #14 - Kopiec Piłsudskiego",
     "date": "2026-01-19",
     "organizers": [
@@ -9,5 +11,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBEJVP",
-    "source_end_date": "2026-01-19 18:30:00"
+    "source_end_date": "2026-01-19 18:30:00",
+    "cover": {
+        "path": "media/events/GCBEJVP/0794aba6826e88e462e062551bafac4dc411bef995e32ed3b5270885bb9d7865.jpg",
+        "id": "37127558-42c1-41ae-9313-30e4dfa19482",
+        "source": "https://img.geocaching.com/cache/log/large/37127558-42c1-41ae-9313-30e4dfa19482.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=d434a9a3-f888-465a-9309-72ac25d4beb8",
+        "description": "fishu 4",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBEJVP/5bbeefd6017739607bd819aa97422d1fc8c83e0682489cbc2f966529e0a50b6a.jpg",
+                "id": "ee3b0d8b-71a5-4743-bb83-ad276593a667",
+                "source": "https://img.geocaching.com/cache/log/large/ee3b0d8b-71a5-4743-bb83-ad276593a667.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=e3ef0a58-d2a6-4333-a663-5e850bdf914f",
+                "description": "Zdjęcie"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBEJVP/7f2b87fb47bc5e47203cac575bcd40661580d6f96aa06e9192eae4a85fe92e74.jpg",
+                "id": "5f97b8d7-7aea-4389-933e-4e32cb8b88a5",
+                "source": "https://img.geocaching.com/cache/log/large/5f97b8d7-7aea-4389-933e-4e32cb8b88a5.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=98f7a8da-569d-46fb-961e-7d3b00591be6",
+                "description": "Widok / Majki_Obbi"
+            },
+            {
+                "path": "media/events/GCBEJVP/cfb8beff9f7cb2268a95b92a297dddb19fa33c8f16bb0d3842716bfb8e03f0a1.jpg",
+                "id": "f70f3ece-5b76-41da-95a9-b393c525984f",
+                "source": "https://img.geocaching.com/cache/log/large/f70f3ece-5b76-41da-95a9-b393c525984f.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=c8f26a92-c830-4266-b125-8b0a1ced8234",
+                "description": ""
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Quard32",
+            "text": "No to można w końcu ogłosić wszem i wobec - Korona Szczytów Krakowa zdobyta!",
+            "log": "https://coord.info/GL1FX18EC"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Nadeszło długo wyczekiwane zwieńczenie serii KSzK - w mroźny wieczór, w prawdziwej, zimowej scenerii, z niebanalną trasą dojścia, ciekawymi widokami ze szczytu i w świetnym towarzystwie.",
+            "log": "https://coord.info/GL1FX1A8Q"
+        }
+    ],
+    "mniam_count": 0
 }

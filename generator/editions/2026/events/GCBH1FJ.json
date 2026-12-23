@@ -1,5 +1,7 @@
 {
     "code": "GCBH1FJ",
+    "source_start_date": "2026-01-17 09:30:00",
+    "attended_count": 22,
     "title": "⛪️Ale Szopka - Bonus Wieliczka A.D. 2025 - 2026✨",
     "date": "2026-01-17",
     "organizers": [
@@ -9,5 +11,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBH1FJ",
-    "source_end_date": "2026-01-17 10:00:00"
+    "source_end_date": "2026-01-17 10:00:00",
+    "cover": {
+        "path": "media/events/GCBH1FJ/f7df2fd9fa45dcb8c057727913114176321720c769f8f56a9ce2b95c4f825e82.jpg",
+        "id": "63115523-5410-4839-9ab2-b14387c81f40",
+        "source": "https://img.geocaching.com/cache/log/large/63115523-5410-4839-9ab2-b14387c81f40.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=055ab6ba-a38c-4624-bbaa-354531444786",
+        "description": "fishu 3",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBH1FJ/55f1bc607042b6cc1c5971530ac7f819dd5386cbf523b625376b811c534edd36.jpg",
+                "id": "31690fa3-ab2b-48e4-a37f-93939d4e5474",
+                "source": "https://img.geocaching.com/cache/log/large/31690fa3-ab2b-48e4-a37f-93939d4e5474.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b691e5d0-b797-49a6-9990-63878e15d44a",
+                "description": "Szopka - krakowska czy wielicka?"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBH1FJ/0919a6d221cba27b01df959fe378bc1a78df442909a4f5edd85d5d387ce9217e.jpg",
+                "id": "a3ba4cc6-ce89-4481-bf33-b32759493b6a",
+                "source": "https://img.geocaching.com/cache/log/large/a3ba4cc6-ce89-4481-bf33-b32759493b6a.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=b691e5d0-b797-49a6-9990-63878e15d44a",
+                "description": "Szopka - detal: podziemia kopalni"
+            },
+            {
+                "path": "media/events/GCBH1FJ/e77e05469ddde661f60c17edca7f8a14a816eddc2deea9a633ad20198d8f4e5f.jpg",
+                "id": "ffa0e384-97e2-41fa-ba2a-a71fdf79763b",
+                "source": "https://img.geocaching.com/cache/log/large/ffa0e384-97e2-41fa-ba2a-a71fdf79763b.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=bf4c03b6-782a-4325-961e-af3c1577ac85",
+                "description": "Zdjęcie 1"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Anestezja",
+            "text": "Bardzo ciekawy event o szopce krakowskiej. Przypomniało mi się, jak my kilka lat temu robiliśmy szopkę na konkurs szopek krakowskich. Może czas do tego wrócić…",
+            "log": "https://coord.info/GL1FWJQXK"
+        },
+        {
+            "author": "Fedechko",
+            "text": "Dziękuję za pięknie przygotowany event, za poeventowy multak i przemiłą atmosferę.",
+            "log": "https://coord.info/GL1FWJQN7"
+        }
+    ],
+    "mniam_count": 0
 }

@@ -1,5 +1,7 @@
 {
     "code": "GCBGZZG",
+    "source_start_date": "2026-01-28 17:30:00",
+    "attended_count": 14,
     "title": "🥂🎂🍾Czwarte GeoUrodziny 🟥🟨🟦Pixel'ooza#2🟪🟩🟧",
     "date": "2026-01-28",
     "organizers": [
@@ -9,5 +11,54 @@
     "points": [],
     "photo": "",
     "source": "https://www.geocaching.com/geocache/GCBGZZG",
-    "source_end_date": "2026-01-28 19:00:00"
+    "source_end_date": "2026-01-28 19:00:00",
+    "cover": {
+        "path": "media/events/GCBGZZG/3e42cfd33288087a2666f20fdb3435942f8dc97d7d0c6648c3747ceafbc0631b.jpg",
+        "id": "74a52791-fe70-488e-8e85-34e388a35224",
+        "source": "https://img.geocaching.com/cache/log/large/74a52791-fe70-488e-8e85-34e388a35224.jpg",
+        "log": "https://www.geocaching.com/seek/log.aspx?LUID=8c384a17-ec34-498b-830d-c6c22ceba3bd",
+        "description": "",
+        "fit": "cover",
+        "position": "50% 50%"
+    },
+    "photo_sequence": [
+        [
+            {
+                "path": "media/events/GCBGZZG/e7db298a1eae3644bf38ef0a9ea197fc9064042db0da388d31f93e8897ba6f7b.jpg",
+                "id": "3cc3828e-c508-4214-adb4-6463e7937eca",
+                "source": "https://img.geocaching.com/cache/log/large/3cc3828e-c508-4214-adb4-6463e7937eca.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=f4018790-15bb-4f27-a9ba-b8c79a4dea1b",
+                "description": "fishu 2"
+            }
+        ],
+        [
+            {
+                "path": "media/events/GCBGZZG/06d3739ddc5f536326b82feb3e1c40646655ed508fed1cfe4a3fe792d3598ad3.jpg",
+                "id": "23c71e80-0007-406c-9405-7add7266cd58",
+                "source": "https://img.geocaching.com/cache/log/large/23c71e80-0007-406c-9405-7add7266cd58.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=bef4fb72-311a-458a-967e-7a276f3a5fe2",
+                "description": "Zdjęcie 5"
+            },
+            {
+                "path": "media/events/GCBGZZG/b02abad6765f3f054e56522b53d26c9b2fee506fc4c04374b3abe4cfdc444bb6.jpg",
+                "id": "746b139a-5cef-4f57-959f-2a7f8e80489d",
+                "source": "https://img.geocaching.com/cache/log/large/746b139a-5cef-4f57-959f-2a7f8e80489d.jpg",
+                "log": "https://www.geocaching.com/seek/log.aspx?LUID=bef4fb72-311a-458a-967e-7a276f3a5fe2",
+                "description": "Zdjęcie 4"
+            }
+        ]
+    ],
+    "quotes": [
+        {
+            "author": "Emson_",
+            "text": "Mimo spokojnego początku, potem zebrała się spora ekipa z którą raźno mogliśmy poskakać i dać sobie mały wycisk.",
+            "log": "https://coord.info/GL1FXXQX4"
+        },
+        {
+            "author": "Majki_Obbi",
+            "text": "Fajne i przestronne miejsce, dużo urozmaiconych {PIXEL}owych gier na dwóch salach, super by było mieć coś takiego w domu lub w firmie na przerwy od pracy (lub sprawdzania GeoPulse) przy komputerze.",
+            "log": "https://coord.info/GL1FXXQY6"
+        }
+    ],
+    "mniam_count": 0
 }
