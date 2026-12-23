@@ -75,7 +75,7 @@ W `editions/2026/statistics.json` część `source` definiuje ranking mieszkańc
 
 `project-gc-profile-ranking` obsługuje rodziny `TopFinders`, `TopHidden` i `TopFTF`. `country` i `region` oznaczają miejsce zamieszkania profilu, a opcjonalne `filter_crc_country`, `filter_crc_region` i `filter_crc_county` w `source.filters` — położenie kesza. Okres `from`–`to` dotyczy odpowiednio daty logu, ukrycia lub **publikacji kesza** (`period_semantics`: `log`, `hidden`, `published`). FTF-y z poprzedniej edycji filtrowano po dacie publikacji, nie dacie FTF. Typy i rozmiary używają aktualnych nazw Project-GC; filtr starszych keszy zachowuje historyczną granicę `2005-01-01`. Odpowiedź jest sprawdzana względem wszystkich żądanych filtrów. `comparable` opisuje przydatność danych do porównania, ale nie uruchamia go; automatyczne porównania nowych rodzin nie są obecnie obsługiwane.
 
-`znalezienia-krowy` wskazuje filtr własny nr 4 zalogowanego konta, nazwany „Krowy” w sprawdzonym formularzu. Jego identyfikator i nazwa nie gwarantują niezmiennej zawartości: przed publikacją sprawdź filtr na używanym koncie. Jeśli filtr jest niedostępny, odświeżanie zgłosi błąd. Pusty ranking również jest zgłaszany jako niedostępny i nie zastępuje wcześniejszego snapshotu; dotyczy to obecnie m.in. niektórych rzadkich rodzajów eventów.
+`znalezienia-krowy` wskazuje filtr własny „Krowy” nr 4 zalogowanego konta. Jeśli filtr jest niedostępny, odświeżanie zgłosi błąd. Pusty ranking również jest zgłaszany jako niedostępny i nie zastępuje wcześniejszego snapshotu.
 
 ### Porównanie z poprzednim rokiem
 

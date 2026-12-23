@@ -56,14 +56,6 @@
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_crc_country":"Poland","filter_crc_region":"Małopolskie","filter_crc_county":"Kraków","filter_ts_type":["Cache In Trash Out Event","Event Cache","Geocaching HQ Block Party","Community Celebration Event","Mega-Event Cache"]}},
     "display": {"title":"Attendy (Kraków)","unit":"","top":10}
   },
-  "attendy-block-party": {
-    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_type":["Geocaching HQ Block Party"]}},
-    "display": {"title":"Attendy (Block Party)","unit":"","top":10}
-  },
-  "attendy-cce": {
-    "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_ts_type":["Community Celebration Event"]}},
-    "display": {"title":"Attendy (CCE)","unit":"","top":10}
-  },
   "stare-kesze": {
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":true,"filters":{"filter_hd_toDate":"2005-01-01"}},
     "display": {"title":"Znalezione stare kesze","unit":"ukryte do 1 stycznia 2005","top":10}
@@ -90,7 +82,7 @@
   },
   "znalezienia-krowy": {
     "source": {"kind":"project-gc-profile-ranking","base_type":"TopFinders","country":"Poland","region":"Małopolskie","from":"2026-01-01","to":"2026-12-31","period_semantics":"log","comparable":false,"filters":{"filter_cf_customFilter":"4"}},
-    "display": {"title":"Znalezienia — filtr własny 4","unit":"Sprawdź zawartość filtra własnego Project-GC (dawniej Krowy)","top":10}
+    "display": {"title":"Znalezienia — Krowy","unit":"","top":10}
   },
   "eventy-region": {
     "comparison": true,
